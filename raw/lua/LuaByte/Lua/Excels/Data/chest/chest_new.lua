@@ -1,0 +1,1 @@
+local a=require("ExcelTool")local b=a.Pack;local c=a.Sub;local d=a.PackGet;local e=a.Dmap;local f={["activity_id"]=1,["avaliable_chest"]=2,["up_pool_id"]=3,["new_count"]=4,["new_loop_count"]=5,["guarantee_pool_id"]=6}local g={nil,nil,nil,nil,nil,nil}local h=function(i,j)return d(i,j,f,g)end;local k={}k[261240]=b({261240,c({2001,2002}),261201,50,1,261201},h)return{tb=k}

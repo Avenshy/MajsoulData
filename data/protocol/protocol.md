@@ -197,6 +197,7 @@
     - [ReqChangeMainCharacter](#lq-ReqChangeMainCharacter)
     - [ReqCheckPrivacy](#lq-ReqCheckPrivacy)
     - [ReqCheckPrivacy.Versions](#lq-ReqCheckPrivacy-Versions)
+    - [ReqChestNewActivitySelect](#lq-ReqChestNewActivitySelect)
     - [ReqClientMessage](#lq-ReqClientMessage)
     - [ReqCombiningRecycleCraft](#lq-ReqCombiningRecycleCraft)
     - [ReqCommonViews](#lq-ReqCommonViews)
@@ -403,6 +404,7 @@
     - [ReqOpenRandomRewardItem](#lq-ReqOpenRandomRewardItem)
     - [ReqOpenidCheck](#lq-ReqOpenidCheck)
     - [ReqPayMonthTicket](#lq-ReqPayMonthTicket)
+    - [ReqPeakSeasonConfirm](#lq-ReqPeakSeasonConfirm)
     - [ReqPlatformBillingProducts](#lq-ReqPlatformBillingProducts)
     - [ReqPrepareLogin](#lq-ReqPrepareLogin)
     - [ReqProgressRewardActivityReceive](#lq-ReqProgressRewardActivityReceive)
@@ -450,6 +452,8 @@
     - [ReqSearchAccountByEidLobby](#lq-ReqSearchAccountByEidLobby)
     - [ReqSearchAccountById](#lq-ReqSearchAccountById)
     - [ReqSearchAccountByPattern](#lq-ReqSearchAccountByPattern)
+    - [ReqSeasonInfo](#lq-ReqSeasonInfo)
+    - [ReqSeasonLeaderboard](#lq-ReqSeasonLeaderboard)
     - [ReqSelectChestChooseGroupActivity](#lq-ReqSelectChestChooseGroupActivity)
     - [ReqSelectChestChooseUp](#lq-ReqSelectChestChooseUp)
     - [ReqSellItem](#lq-ReqSellItem)
@@ -465,6 +469,7 @@
     - [ReqSetHiddenCharacter](#lq-ReqSetHiddenCharacter)
     - [ReqSetHiddenHandsView](#lq-ReqSetHiddenHandsView)
     - [ReqSetLoadingImage](#lq-ReqSetLoadingImage)
+    - [ReqSetRankDisplayPreference](#lq-ReqSetRankDisplayPreference)
     - [ReqSetVerifiedHidden](#lq-ReqSetVerifiedHidden)
     - [ReqSetVillageWorker](#lq-ReqSetVillageWorker)
     - [ReqShootActivityAttackEnemies](#lq-ReqShootActivityAttackEnemies)
@@ -650,6 +655,7 @@
     - [ResFetchBannerActivityData](#lq-ResFetchBannerActivityData)
     - [ResFetchBingoActivityData](#lq-ResFetchBingoActivityData)
     - [ResFetchChallengeInfo](#lq-ResFetchChallengeInfo)
+    - [ResFetchChestInfo](#lq-ResFetchChestInfo)
     - [ResFetchCommentContent](#lq-ResFetchCommentContent)
     - [ResFetchCommentList](#lq-ResFetchCommentList)
     - [ResFetchContestPlayerRank](#lq-ResFetchContestPlayerRank)
@@ -777,7 +783,6 @@
     - [ResMarathonActivityFinishRace](#lq-ResMarathonActivityFinishRace)
     - [ResMarathonActivityStartRace](#lq-ResMarathonActivityStartRace)
     - [ResMisc](#lq-ResMisc)
-    - [ResMisc.MiscFaithData](#lq-ResMisc-MiscFaithData)
     - [ResModNicknameTime](#lq-ResModNicknameTime)
     - [ResMonthTicketInfo](#lq-ResMonthTicketInfo)
     - [ResMoveCombiningCraft](#lq-ResMoveCombiningCraft)
@@ -797,6 +802,8 @@
     - [ResOpenPreChestItem](#lq-ResOpenPreChestItem)
     - [ResOpenRandomRewardItem](#lq-ResOpenRandomRewardItem)
     - [ResPayMonthTicket](#lq-ResPayMonthTicket)
+    - [ResPeakSeasonData](#lq-ResPeakSeasonData)
+    - [ResPeakSeasonData.PeakMrEntry](#lq-ResPeakSeasonData-PeakMrEntry)
     - [ResPlatformBillingProducts](#lq-ResPlatformBillingProducts)
     - [ResProgressRewardActivityReceive](#lq-ResProgressRewardActivityReceive)
     - [ResQuestCrewActivityFeed](#lq-ResQuestCrewActivityFeed)
@@ -842,6 +849,10 @@
     - [ResSearchAccountById](#lq-ResSearchAccountById)
     - [ResSearchAccountByPattern](#lq-ResSearchAccountByPattern)
     - [ResSearchAccountbyEidLobby](#lq-ResSearchAccountbyEidLobby)
+    - [ResSeasonInfo](#lq-ResSeasonInfo)
+    - [ResSeasonInfo.SeasonInfo](#lq-ResSeasonInfo-SeasonInfo)
+    - [ResSeasonLeaderboard](#lq-ResSeasonLeaderboard)
+    - [ResSeasonLeaderboard.Item](#lq-ResSeasonLeaderboard-Item)
     - [ResSelfRoom](#lq-ResSelfRoom)
     - [ResSendActivityGiftToFriend](#lq-ResSendActivityGiftToFriend)
     - [ResSendGiftToCharacter](#lq-ResSendGiftToCharacter)
@@ -904,6 +915,7 @@
     - [Account.AchievementCount](#lq-Account-AchievementCount)
     - [Account.Badge](#lq-Account-Badge)
     - [Account.ChallengeLevel](#lq-Account-ChallengeLevel)
+    - [Account.PeakMrEntry](#lq-Account-PeakMrEntry)
     - [Account.PlatformDiamond](#lq-Account-PlatformDiamond)
     - [Account.PlatformSkinTicket](#lq-Account-PlatformSkinTicket)
     - [AccountAchievementSnapshot](#lq-AccountAchievementSnapshot)
@@ -1100,8 +1112,15 @@
     - [BuyRecord](#lq-BuyRecord)
     - [ChangeNicknameRecord](#lq-ChangeNicknameRecord)
     - [Character](#lq-Character)
+    - [ChestBindData](#lq-ChestBindData)
     - [ChestData](#lq-ChestData)
     - [ChestDataV2](#lq-ChestDataV2)
+    - [ChestDiscountActivityData](#lq-ChestDiscountActivityData)
+    - [ChestInfoDataV3](#lq-ChestInfoDataV3)
+    - [ChestNewActivityData](#lq-ChestNewActivityData)
+    - [ChestNewActivityData.ChestNewRecord](#lq-ChestNewActivityData-ChestNewRecord)
+    - [ChestShopBoughtRecordData](#lq-ChestShopBoughtRecordData)
+    - [ChestShopDiscountActivityData](#lq-ChestShopDiscountActivityData)
     - [ClientDeviceInfo](#lq-ClientDeviceInfo)
     - [ClientDeviceInfoLog](#lq-ClientDeviceInfoLog)
     - [ClientVersionInfo](#lq-ClientVersionInfo)
@@ -1188,6 +1207,7 @@
     - [PaymentSettingV2](#lq-PaymentSettingV2)
     - [PaymentSettingV2.PaymentMaintain](#lq-PaymentSettingV2-PaymentMaintain)
     - [PaymentSettingV2.PaymentSettingUnit](#lq-PaymentSettingV2-PaymentSettingUnit)
+    - [PeakMrItem](#lq-PeakMrItem)
     - [PlayerBaseView](#lq-PlayerBaseView)
     - [PlayerGameView](#lq-PlayerGameView)
     - [Point](#lq-Point)
@@ -1656,6 +1676,7 @@
     - [NotifyGameFinishRewardV2.LevelChange](#lq-NotifyGameFinishRewardV2-LevelChange)
     - [NotifyGameFinishRewardV2.MainCharacter](#lq-NotifyGameFinishRewardV2-MainCharacter)
     - [NotifyGameFinishRewardV2.MatchChest](#lq-NotifyGameFinishRewardV2-MatchChest)
+    - [NotifyGameFinishRewardV2.MrChange](#lq-NotifyGameFinishRewardV2-MrChange)
     - [NotifyGiftSendRefresh](#lq-NotifyGiftSendRefresh)
     - [NotifyIntervalUpdate](#lq-NotifyIntervalUpdate)
     - [NotifyLeaderboardPointV2](#lq-NotifyLeaderboardPointV2)
@@ -1664,6 +1685,7 @@
     - [NotifyMaintainNotice](#lq-NotifyMaintainNotice)
     - [NotifyMatchFailed](#lq-NotifyMatchFailed)
     - [NotifyMatchGameStart](#lq-NotifyMatchGameStart)
+    - [NotifyMatchGameStart.MrItem](#lq-NotifyMatchGameStart-MrItem)
     - [NotifyMatchTimeout](#lq-NotifyMatchTimeout)
     - [NotifyNewComment](#lq-NotifyNewComment)
     - [NotifyNewFriendApply](#lq-NotifyNewFriendApply)
@@ -4778,6 +4800,7 @@
 | ----- | ---- | ----- | ----------- |
 | goods_id | [uint32](#uint32) |  |  |
 | count | [uint32](#uint32) |  |  |
+| price | [uint32](#uint32) |  |  |
 
 
 
@@ -5046,6 +5069,22 @@
 | ----- | ---- | ----- | ----------- |
 | version | [string](#string) |  |  |
 | type | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ReqChestNewActivitySelect"></a>
+
+### ReqChestNewActivitySelect
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| activity_id | [uint32](#uint32) |  |  |
+| chest_id | [uint32](#uint32) |  |  |
 
 
 
@@ -8396,6 +8435,7 @@
 | use_ticket | [bool](#bool) |  |  |
 | choose_up_activity_id | [uint32](#uint32) |  |  |
 | choose_group_activity_id | [uint32](#uint32) |  |  |
+| chest_new_activity_id | [uint32](#uint32) |  |  |
 
 
 
@@ -8492,6 +8532,21 @@
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
 | ticket_id | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ReqPeakSeasonConfirm"></a>
+
+### ReqPeakSeasonConfirm
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| season_id | [uint32](#uint32) |  |  |
 
 
 
@@ -9225,6 +9280,38 @@
 
 
 
+<a name="lq-ReqSeasonInfo"></a>
+
+### ReqSeasonInfo
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| season_type | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ReqSeasonLeaderboard"></a>
+
+### ReqSeasonLeaderboard
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| season_type | [uint32](#uint32) |  |  |
+| season_id | [uint32](#uint32) |  |  |
+| dimension | [uint32](#uint32) |  |  |
+
+
+
+
+
+
 <a name="lq-ReqSelectChestChooseGroupActivity"></a>
 
 ### ReqSelectChestChooseGroupActivity
@@ -9463,6 +9550,21 @@
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
 | images | [uint32](#uint32) | repeated |  |
+
+
+
+
+
+
+<a name="lq-ReqSetRankDisplayPreference"></a>
+
+### ReqSetRankDisplayPreference
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| type | [uint32](#uint32) |  |  |
 
 
 
@@ -10553,6 +10655,7 @@
 | marathon_data | [ActivityMarathonData](#lq-ActivityMarathonData) | repeated |  |
 | choose_group_up_data | [ActivityChooseGroupData](#lq-ActivityChooseGroupData) | repeated |  |
 | mmo_data | [ActivityMMOData](#lq-ActivityMMOData) | repeated |  |
+| chest_shop_discount_data | [ChestShopDiscountActivityData](#lq-ChestShopDiscountActivityData) | repeated |  |
 
 
 
@@ -11035,9 +11138,7 @@
 | Field | Type | Label | Description |
 | ----- | ---- | ----- | ----------- |
 | error | [Error](#lq-Error) |  |  |
-| chest_id | [uint32](#uint32) |  |  |
-| consume_count | [uint32](#uint32) |  |  |
-| faith_count | [int32](#int32) |  |  |
+| chest_discount_activity | [ChestShopDiscountActivityData](#lq-ChestShopDiscountActivityData) | repeated |  |
 
 
 
@@ -12363,6 +12464,10 @@
 | seat | [uint32](#uint32) |  |  |
 | level | [AccountLevel](#lq-AccountLevel) |  |  |
 | level3 | [AccountLevel](#lq-AccountLevel) |  |  |
+| origin_mr | [uint32](#uint32) |  |  |
+| final_mr | [uint32](#uint32) |  |  |
+| origin_mr_rank | [uint32](#uint32) |  |  |
+| peak_template_id | [uint32](#uint32) |  |  |
 
 
 
@@ -12581,6 +12686,22 @@
 | match_count | [uint32](#uint32) |  |  |
 | ticket_id | [uint32](#uint32) |  |  |
 | rewarded_season | [uint32](#uint32) | repeated |  |
+
+
+
+
+
+
+<a name="lq-ResFetchChestInfo"></a>
+
+### ResFetchChestInfo
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| error | [Error](#lq-Error) |  |  |
+| chest_info | [ChestInfoDataV3](#lq-ChestInfoDataV3) |  |  |
 
 
 
@@ -13088,6 +13209,8 @@
 | seer_info | [ResFetchSeerInfo](#lq-ResFetchSeerInfo) |  |  |
 | annual_report_info | [ResFetchAnnualReportInfo](#lq-ResFetchAnnualReportInfo) |  |  |
 | recharge_info | [ResFetchRechargeInfo](#lq-ResFetchRechargeInfo) |  |  |
+| peak_season_data | [ResPeakSeasonData](#lq-ResPeakSeasonData) |  |  |
+| chest_info | [ResFetchChestInfo](#lq-ResFetchChestInfo) |  |  |
 
 
 
@@ -14783,26 +14906,9 @@
 | ----- | ---- | ----- | ----------- |
 | error | [Error](#lq-Error) |  |  |
 | recharged_list | [uint32](#uint32) | repeated |  |
-| faiths | [ResMisc.MiscFaithData](#lq-ResMisc-MiscFaithData) | repeated |  |
 | verified_hidden | [uint32](#uint32) |  |  |
 | verified_value | [uint32](#uint32) |  |  |
 | disable_room_random_bot_char | [uint32](#uint32) |  |  |
-
-
-
-
-
-
-<a name="lq-ResMisc-MiscFaithData"></a>
-
-### ResMisc.MiscFaithData
-
-
-
-| Field | Type | Label | Description |
-| ----- | ---- | ----- | ----------- |
-| faith_id | [uint32](#uint32) |  |  |
-| count | [int32](#int32) |  |  |
 
 
 
@@ -15033,8 +15139,8 @@
 | error | [Error](#lq-Error) |  |  |
 | results | [OpenResult](#lq-OpenResult) | repeated |  |
 | total_open_count | [uint32](#uint32) |  |  |
-| faith_count | [uint32](#uint32) |  |  |
 | chest_replace_up | [ResOpenChest.ChestReplaceCountData](#lq-ResOpenChest-ChestReplaceCountData) | repeated |  |
+| chest_info | [ChestInfoDataV3](#lq-ChestInfoDataV3) |  |  |
 
 
 
@@ -15119,6 +15225,43 @@
 | error | [Error](#lq-Error) |  |  |
 | resource_id | [uint32](#uint32) |  |  |
 | resource_count | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ResPeakSeasonData"></a>
+
+### ResPeakSeasonData
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| error | [Error](#lq-Error) |  |  |
+| peak_mr_list | [ResPeakSeasonData.PeakMrEntry](#lq-ResPeakSeasonData-PeakMrEntry) | repeated |  |
+| rank_display_preference | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ResPeakSeasonData-PeakMrEntry"></a>
+
+### ResPeakSeasonData.PeakMrEntry
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| category | [uint32](#uint32) |  |  |
+| season_id | [uint32](#uint32) |  |  |
+| mr | [uint32](#uint32) |  |  |
+| game_count | [uint32](#uint32) |  |  |
+| invitation_confirmed | [bool](#bool) |  |  |
+| rank | [uint32](#uint32) |  |  |
 
 
 
@@ -15875,6 +16018,77 @@
 | ----- | ---- | ----- | ----------- |
 | error | [Error](#lq-Error) |  |  |
 | account_id | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ResSeasonInfo"></a>
+
+### ResSeasonInfo
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| error | [Error](#lq-Error) |  |  |
+| season_list | [ResSeasonInfo.SeasonInfo](#lq-ResSeasonInfo-SeasonInfo) | repeated |  |
+
+
+
+
+
+
+<a name="lq-ResSeasonInfo-SeasonInfo"></a>
+
+### ResSeasonInfo.SeasonInfo
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| season_type | [uint32](#uint32) |  |  |
+| season_id | [uint32](#uint32) |  |  |
+| start_time | [uint32](#uint32) |  |  |
+| end_time | [uint32](#uint32) |  |  |
+| state | [uint32](#uint32) |  |  |
+| template_id | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ResSeasonLeaderboard"></a>
+
+### ResSeasonLeaderboard
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| error | [Error](#lq-Error) |  |  |
+| items | [ResSeasonLeaderboard.Item](#lq-ResSeasonLeaderboard-Item) | repeated |  |
+| self_rank | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ResSeasonLeaderboard-Item"></a>
+
+### ResSeasonLeaderboard.Item
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| account_id | [uint32](#uint32) |  |  |
+| score | [int64](#int64) |  |  |
+| count | [uint32](#uint32) |  |  |
+| data | [string](#string) |  |  |
 
 
 
@@ -16876,6 +17090,9 @@
 | loading_image | [uint32](#uint32) | repeated |  |
 | favorite_hu | [FavoriteHu](#lq-FavoriteHu) | repeated |  |
 | badges | [Account.Badge](#lq-Account-Badge) | repeated |  |
+| peak_mr_list | [Account.PeakMrEntry](#lq-Account-PeakMrEntry) | repeated |  |
+| rank_display_preference | [uint32](#uint32) |  |  |
+| faith | [int32](#int32) |  |  |
 
 
 
@@ -16925,6 +17142,26 @@
 | ----- | ---- | ----- | ----------- |
 | season | [uint32](#uint32) |  |  |
 | level | [uint32](#uint32) |  |  |
+| rank | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-Account-PeakMrEntry"></a>
+
+### Account.PeakMrEntry
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| category | [uint32](#uint32) |  |  |
+| season_id | [uint32](#uint32) |  |  |
+| mr | [uint32](#uint32) |  |  |
+| game_count | [uint32](#uint32) |  |  |
+| invitation_confirmed | [bool](#bool) |  |  |
 | rank | [uint32](#uint32) |  |  |
 
 
@@ -17061,6 +17298,7 @@
 | mmo_data | [ActivityMMODataChanges](#lq-ActivityMMODataChanges) | repeated |  |
 | activity_buff | [AccountActivityUpdate.ActivityBuffDataArrayDirty](#lq-AccountActivityUpdate-ActivityBuffDataArrayDirty) |  |  |
 | work_shop_data | [ActivityMajWorkshopChanges](#lq-ActivityMajWorkshopChanges) | repeated |  |
+| chest_shop_discount_data | [ChestShopDiscountActivityData](#lq-ChestShopDiscountActivityData) | repeated |  |
 
 
 
@@ -17109,6 +17347,8 @@
 | ban_deadline | [uint32](#uint32) |  |  |
 | comment_ban | [uint32](#uint32) |  |  |
 | ban_state | [uint32](#uint32) |  |  |
+| peak_mr_list | [PeakMrItem](#lq-PeakMrItem) | repeated |  |
+| rank_display_preference | [uint32](#uint32) |  |  |
 
 
 
@@ -20378,6 +20618,23 @@
 
 
 
+<a name="lq-ChestBindData"></a>
+
+### ChestBindData
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| bind_id | [uint32](#uint32) |  |  |
+| total_open_count | [uint32](#uint32) |  |  |
+| face_black_count | [uint32](#uint32) |  |  |
+
+
+
+
+
+
 <a name="lq-ChestData"></a>
 
 ### ChestData
@@ -20408,6 +20665,107 @@
 | total_open_count | [uint32](#uint32) |  |  |
 | face_black_count | [uint32](#uint32) |  |  |
 | ticket_face_black_count | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ChestDiscountActivityData"></a>
+
+### ChestDiscountActivityData
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| activity_id | [uint32](#uint32) |  |  |
+| open_count | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ChestInfoDataV3"></a>
+
+### ChestInfoDataV3
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| version | [uint32](#uint32) |  |  |
+| bind_data | [ChestBindData](#lq-ChestBindData) | repeated |  |
+| chest_new_activity | [ChestNewActivityData](#lq-ChestNewActivityData) | repeated |  |
+| chest_discount_activity | [ChestDiscountActivityData](#lq-ChestDiscountActivityData) | repeated |  |
+
+
+
+
+
+
+<a name="lq-ChestNewActivityData"></a>
+
+### ChestNewActivityData
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| activity_id | [uint32](#uint32) |  |  |
+| new_records | [ChestNewActivityData.ChestNewRecord](#lq-ChestNewActivityData-ChestNewRecord) | repeated |  |
+| open_count | [uint32](#uint32) |  |  |
+| chest_id | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ChestNewActivityData-ChestNewRecord"></a>
+
+### ChestNewActivityData.ChestNewRecord
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| resource_id | [uint32](#uint32) |  |  |
+| resource_count | [uint32](#uint32) |  |  |
+| time | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ChestShopBoughtRecordData"></a>
+
+### ChestShopBoughtRecordData
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| group_id | [uint32](#uint32) |  |  |
+| bought_count | [uint32](#uint32) |  |  |
+
+
+
+
+
+
+<a name="lq-ChestShopDiscountActivityData"></a>
+
+### ChestShopDiscountActivityData
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| activity_id | [uint32](#uint32) |  |  |
+| bought_record | [ChestShopBoughtRecordData](#lq-ChestShopBoughtRecordData) | repeated |  |
 
 
 
@@ -21223,6 +21581,8 @@
 | part_point_2 | [int32](#int32) |  |  |
 | grading_score | [int32](#int32) |  |  |
 | gold | [int32](#int32) |  |  |
+| origin_mr | [uint32](#uint32) |  |  |
+| final_mr | [uint32](#uint32) |  |  |
 
 
 
@@ -21306,6 +21666,8 @@
 | part_point_2 | [int32](#int32) |  |  |
 | grading_score | [int32](#int32) |  |  |
 | gold | [int32](#int32) |  |  |
+| origin_mr | [uint32](#uint32) |  |  |
+| final_mr | [uint32](#uint32) |  |  |
 
 
 
@@ -21410,6 +21772,9 @@
 | mode_id | [uint32](#uint32) |  |  |
 | contest_uid | [uint32](#uint32) |  |  |
 | contest_info | [ContestGameMetaData](#lq-ContestGameMetaData) |  |  |
+| peak_season_id | [uint32](#uint32) |  |  |
+| peak_category | [uint32](#uint32) |  |  |
+| peak_mr_list | [PeakMrItem](#lq-PeakMrItem) | repeated |  |
 
 
 
@@ -22093,6 +22458,26 @@
 
 
 
+<a name="lq-PeakMrItem"></a>
+
+### PeakMrItem
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| category | [uint32](#uint32) |  |  |
+| season_id | [uint32](#uint32) |  |  |
+| mr | [uint32](#uint32) |  |  |
+| game_count | [uint32](#uint32) |  |  |
+| rank | [uint32](#uint32) |  |  |
+| account_id | [uint32](#uint32) |  |  |
+
+
+
+
+
+
 <a name="lq-PlayerBaseView"></a>
 
 ### PlayerBaseView
@@ -22110,6 +22495,8 @@
 | avatar_frame | [uint32](#uint32) |  |  |
 | verified | [uint32](#uint32) |  |  |
 | is_banned | [uint32](#uint32) |  |  |
+| peak_mr_list | [PeakMrItem](#lq-PeakMrItem) | repeated |  |
+| rank_display_preference | [uint32](#uint32) |  |  |
 
 
 
@@ -22136,6 +22523,9 @@
 | views | [ViewSlot](#lq-ViewSlot) | repeated |  |
 | team_id | [uint32](#uint32) |  |  |
 | team_name | [string](#string) |  |  |
+| peak_mr_list | [PeakMrItem](#lq-PeakMrItem) | repeated |  |
+| rank_display_preference | [uint32](#uint32) |  |  |
+| peak_template_id | [uint32](#uint32) |  |  |
 
 
 
@@ -22716,6 +23106,10 @@
 | action_zimo | [uint32](#uint32) |  |  |
 | action_chong | [uint32](#uint32) |  |  |
 | verified | [uint32](#uint32) |  |  |
+| origin_mr | [uint32](#uint32) |  |  |
+| final_mr | [uint32](#uint32) |  |  |
+| origin_mr_rank | [uint32](#uint32) |  |  |
+| peak_template_id | [uint32](#uint32) |  |  |
 
 
 
@@ -31601,6 +31995,8 @@
 | main_character | [NotifyGameFinishRewardV2.MainCharacter](#lq-NotifyGameFinishRewardV2-MainCharacter) |  |  |
 | character_gift | [NotifyGameFinishRewardV2.CharacterGift](#lq-NotifyGameFinishRewardV2-CharacterGift) |  |  |
 | badges | [BadgeAchieveProgress](#lq-BadgeAchieveProgress) | repeated |  |
+| mr_change_list | [NotifyGameFinishRewardV2.MrChange](#lq-NotifyGameFinishRewardV2-MrChange) | repeated |  |
+| peak_template_id | [uint32](#uint32) |  |  |
 
 
 
@@ -31672,6 +32068,26 @@
 | final | [uint32](#uint32) |  |  |
 | is_graded | [bool](#bool) |  |  |
 | rewards | [RewardSlot](#lq-RewardSlot) | repeated |  |
+
+
+
+
+
+
+<a name="lq-NotifyGameFinishRewardV2-MrChange"></a>
+
+### NotifyGameFinishRewardV2.MrChange
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| account_id | [uint32](#uint32) |  |  |
+| category | [uint32](#uint32) |  |  |
+| origin | [uint32](#uint32) |  |  |
+| final | [uint32](#uint32) |  |  |
+| origin_rank | [uint32](#uint32) |  |  |
+| final_rank | [uint32](#uint32) |  |  |
 
 
 
@@ -31777,6 +32193,25 @@
 | game_uuid | [string](#string) |  |  |
 | match_mode_id | [uint32](#uint32) |  |  |
 | location | [string](#string) |  |  |
+| mr_list | [NotifyMatchGameStart.MrItem](#lq-NotifyMatchGameStart-MrItem) | repeated |  |
+
+
+
+
+
+
+<a name="lq-NotifyMatchGameStart-MrItem"></a>
+
+### NotifyMatchGameStart.MrItem
+
+
+
+| Field | Type | Label | Description |
+| ----- | ---- | ----- | ----------- |
+| account_id | [uint32](#uint32) |  |  |
+| mr | [uint32](#uint32) |  |  |
+| category | [uint32](#uint32) |  |  |
+| rank | [uint32](#uint32) |  |  |
 
 
 
@@ -32173,6 +32608,7 @@
 | changeCommonView | [ReqChangeCommonView](#lq-ReqChangeCommonView) | [ResCommon](#lq-ResCommon) |  |
 | changeMainCharacter | [ReqChangeMainCharacter](#lq-ReqChangeMainCharacter) | [ResCommon](#lq-ResCommon) |  |
 | checkPrivacy | [ReqCheckPrivacy](#lq-ReqCheckPrivacy) | [ResCommon](#lq-ResCommon) |  |
+| chestNewActivitySelect | [ReqChestNewActivitySelect](#lq-ReqChestNewActivitySelect) | [ResCommon](#lq-ResCommon) |  |
 | clientMessage | [ReqClientMessage](#lq-ReqClientMessage) | [ResCommon](#lq-ResCommon) |  |
 | combiningRecycleCraft | [ReqCombiningRecycleCraft](#lq-ReqCombiningRecycleCraft) | [ResCombiningRecycleCraft](#lq-ResCombiningRecycleCraft) |  |
 | completeActivityFlipTask | [ReqCompleteActivityTask](#lq-ReqCompleteActivityTask) | [ResCommon](#lq-ResCommon) |  |
@@ -32186,6 +32622,7 @@
 | completeSegmentTaskReward | [ReqCompleteSegmentTaskReward](#lq-ReqCompleteSegmentTaskReward) | [ResCompleteSegmentTaskReward](#lq-ResCompleteSegmentTaskReward) |  |
 | completeVillageTask | [ReqCompleteVillageTask](#lq-ReqCompleteVillageTask) | [ResCompleteVillageTask](#lq-ResCompleteVillageTask) |  |
 | composeShard | [ReqComposeShard](#lq-ReqComposeShard) | [ResCommon](#lq-ResCommon) |  |
+| confirmPeakSeason | [ReqPeakSeasonConfirm](#lq-ReqPeakSeasonConfirm) | [ResCommon](#lq-ResCommon) |  |
 | createAlipayAppOrder | [ReqCreateAlipayAppOrder](#lq-ReqCreateAlipayAppOrder) | [ResCreateAlipayAppOrder](#lq-ResCreateAlipayAppOrder) |  |
 | createAlipayOrder | [ReqCreateAlipayOrder](#lq-ReqCreateAlipayOrder) | [ResCreateAlipayOrder](#lq-ResCreateAlipayOrder) |  |
 | createAlipayScanOrder | [ReqCreateAlipayScanOrder](#lq-ReqCreateAlipayScanOrder) | [ResCreateAlipayScanOrder](#lq-ResCreateAlipayScanOrder) |  |
@@ -32275,6 +32712,7 @@
 | fetchChallengeLeaderboard | [ReqChallangeLeaderboard](#lq-ReqChallangeLeaderboard) | [ResChallengeLeaderboard](#lq-ResChallengeLeaderboard) |  |
 | fetchChallengeSeason | [ReqCommon](#lq-ReqCommon) | [ResChallengeSeasonInfo](#lq-ResChallengeSeasonInfo) |  |
 | fetchCharacterInfo | [ReqCommon](#lq-ReqCommon) | [ResCharacterInfo](#lq-ResCharacterInfo) |  |
+| fetchChestInfo | [ReqCommon](#lq-ReqCommon) | [ResFetchChestInfo](#lq-ResFetchChestInfo) |  |
 | fetchClientValue | [ReqCommon](#lq-ReqCommon) | [ResClientValue](#lq-ResClientValue) |  |
 | fetchCollectedGameRecordList | [ReqCommon](#lq-ReqCommon) | [ResCollectedGameRecordList](#lq-ResCollectedGameRecordList) |  |
 | fetchCommentContent | [ReqFetchCommentContent](#lq-ReqFetchCommentContent) | [ResFetchCommentContent](#lq-ResFetchCommentContent) |  |
@@ -32327,6 +32765,7 @@
 | fetchNextGameRecordList | [ReqNextGameRecordList](#lq-ReqNextGameRecordList) | [ResNextGameRecordList](#lq-ResNextGameRecordList) |  |
 | fetchOBToken | [ReqFetchOBToken](#lq-ReqFetchOBToken) | [ResFetchOBToken](#lq-ResFetchOBToken) |  |
 | fetchOauth2Info | [ReqFetchOauth2](#lq-ReqFetchOauth2) | [ResFetchOauth2](#lq-ResFetchOauth2) |  |
+| fetchPeakSeasonData | [ReqCommon](#lq-ReqCommon) | [ResPeakSeasonData](#lq-ResPeakSeasonData) |  |
 | fetchPhoneLoginBind | [ReqCommon](#lq-ReqCommon) | [ResFetchPhoneLoginBind](#lq-ResFetchPhoneLoginBind) |  |
 | fetchPlatformProducts | [ReqPlatformBillingProducts](#lq-ReqPlatformBillingProducts) | [ResPlatformBillingProducts](#lq-ResPlatformBillingProducts) |  |
 | fetchProgressRewardActivityInfo | [ReqFetchProgressRewardActivityInfo](#lq-ReqFetchProgressRewardActivityInfo) | [ResFetchProgressRewardActivityInfo](#lq-ResFetchProgressRewardActivityInfo) |  |
@@ -32344,6 +32783,8 @@
 | fetchReviveCoinInfo | [ReqCommon](#lq-ReqCommon) | [ResReviveCoinInfo](#lq-ResReviveCoinInfo) |  |
 | fetchRollingNotice | [ReqFetchRollingNotice](#lq-ReqFetchRollingNotice) | [ResFetchRollingNotice](#lq-ResFetchRollingNotice) |  |
 | fetchRoom | [ReqCommon](#lq-ReqCommon) | [ResSelfRoom](#lq-ResSelfRoom) |  |
+| fetchSeasonInfo | [ReqSeasonInfo](#lq-ReqSeasonInfo) | [ResSeasonInfo](#lq-ResSeasonInfo) |  |
+| fetchSeasonLeaderboard | [ReqSeasonLeaderboard](#lq-ReqSeasonLeaderboard) | [ResSeasonLeaderboard](#lq-ResSeasonLeaderboard) |  |
 | fetchSeerInfo | [ReqCommon](#lq-ReqCommon) | [ResFetchSeerInfo](#lq-ResFetchSeerInfo) |  |
 | fetchSeerReport | [ReqFetchSeerReport](#lq-ReqFetchSeerReport) | [ResFetchSeerReport](#lq-ResFetchSeerReport) |  |
 | fetchSeerReportList | [ReqCommon](#lq-ReqCommon) | [ResFetchSeerReportList](#lq-ResFetchSeerReportList) |  |
@@ -32508,6 +32949,7 @@
 | setHiddenHandsView | [ReqSetHiddenHandsView](#lq-ReqSetHiddenHandsView) | [ResSetHiddenHandsView](#lq-ResSetHiddenHandsView) |  |
 | setLoadingImage | [ReqSetLoadingImage](#lq-ReqSetLoadingImage) | [ResCommon](#lq-ResCommon) |  |
 | setRandomCharacter | [ReqRandomCharacter](#lq-ReqRandomCharacter) | [ResCommon](#lq-ResCommon) |  |
+| setRankDisplayPreference | [ReqSetRankDisplayPreference](#lq-ReqSetRankDisplayPreference) | [ResCommon](#lq-ResCommon) |  |
 | setVerifiedHidden | [ReqSetVerifiedHidden](#lq-ReqSetVerifiedHidden) | [ResCommon](#lq-ResCommon) |  |
 | setVillageWorker | [ReqSetVillageWorker](#lq-ReqSetVillageWorker) | [ResSetVillageWorker](#lq-ResSetVillageWorker) |  |
 | shootActivityAttackEnemies | [ReqShootActivityAttackEnemies](#lq-ReqShootActivityAttackEnemies) | [ResShootActivityAttackEnemies](#lq-ResShootActivityAttackEnemies) |  |

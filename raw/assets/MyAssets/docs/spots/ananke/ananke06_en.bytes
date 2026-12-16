@@ -1,0 +1,243 @@
+
+256:player
+511:6. Twin Stars of Destiny
+512:After sampling all sorts of Northland dishes with Ananke, I've started to get a real feel for what she likes.
+513:Maybe it's finally time she got a taste of my own cooking.
+514:I went all out picking up the best ingredients I could find, even heading down to the docks at dawn for seafood fresh off the boats. That's sure to catch her by surprise.
+515:News
+516:Here's the news on the hour. Algal blooms have spread off our coast after sudden changes in water temperature. Schools of golden-eyed barracuda have also been observed in the area. Local ecologists are urging residents to...
+517:Is it that late already?
+518:I haven't even prepped the seafood yet. Ugh...
+519:???
+520:Knock, knock.
+521:Just then, a steady knock sounds at the door.
+522:Odd. Who could that be at this hour?
+523:Ananke?!
+524:Wait, I don't think I even told you about...
+525:Ananke
+526:{var:player_nickname}, it is fate that brings us together at this exact hour.
+527:Don't tell me you already guessed – no, foresaw this?
+528:Yes. While I deeply regret this "ending," you need not be afraid. No matter what happens, I will stay right by your side.
+529:Trying to pull off a surprise for the future-seeing Saint of the Star, of all people, really is a losing battle...
+530:More importantly, is there anything you wish for me to do for you?
+531:In the name of Ananke, the Saint of the Star, I will do everything in my power to grant whatever you ask.
+533:Nothing in particular...
+535:Actually, I wanted to invite you to dinner.
+536:Understood. In that case, please allow me to cook for you.
+537:You're the type to cook for yourself?
+538:No. Back at the Tower of Stars, Siel always took care of my daily needs.
+539:Have no fear, however. Before coming here, I foresaw the future of someone skilled in the culinary arts to learn how to cook. I am thoroughly prepared.
+540:Well, if you insist...
+541:All right, then...
+542:Having Ananke, one of the Three Saints of the Church of the Holy Decretum, cook for me... Word of this getting back to the Northland would probably cause an uproar.
+543:Still, seeing how dead set she is on this, turning her down flat feels a bit harsh.
+544:Anyway, all the ingredients are right here. Let's do this together.
+545:...I shall do my utmost.
+546:Ananke works with grave focus and crisp precision, though the way she grips and swings those kitchen utensils reminds me of a certain old friend...
+547:Mind if I ask who this culinary master you studied was?
+548:Eve Krist. Even back in the Northland, I heard Siel speak of her and her unforgettable slicing technique.
+549:Everyone at the monastery says that knife work is the soul of cooking. Naturally, that makes her a culinary master of the highest caliber.
+550:Hm? Judging by that look on your face, have I misunderstood something?
+551:Her "knife work" is certainly unforgettable.
+552:I've got a bad feeling about this...
+553:Worry not. I shall strive to replicate the essence of her blade work.
+554:Ah... a "feeling." Could it be that you sense it too?
+555:Yes. I will not let you leave with any regrets.
+556:Ananke's been acting off for a while now, almost like she's hiding something. And on top of that...
+557:Why do you look so sad?
+558:...I cannot say.
+559:Whatever leaves the lips of the Star is taken as a divine oracle – an unalterable decree of the future.
+560:Yet this time, I... despise that future.
+561:Ananke?
+562:O Divine, why of all things did You show me this?
+563:Earlier that day...
+564:A cold stone slab, dim candlelight, wreaths of pure white flowers, and bowed monks murmuring prayers.
+565:A weeping "me," and a "you" who will never answer again.
+566:(Why did I see {var:player_nickname}'s "end"?)
+567:It wasn't like this before.
+568:{var:player_nickname} is the one cherished by the Divine. The true vision showed him standing beside me in the heart of a sacred hall, bathed in praise and blessings.
+569:Why are two completely opposite futures overlapping before my eyes?
+570:I hate this.
+571:Kaavi
+572:The High Priestess upright, The Hanged Man reversed, The Tower reversed... Heh, intriguing.
+573:"Though well aware of the looming peril, one clings stubbornly to hollow obsessions, leaving the ice unthawed." That lines up completely with your vision, doesn't it?
+574:If you want me to read deeper, it's not beyond my reach, though my fee might be a bit...
+575:Take this as collateral for now.
+576:If it helps me glimpse another facet of {var:player_nickname}'s future, I am willing to pay even more.
+577:Hold on, you mean that one? The stars barely pointed to anything worse than love trouble. How could it...
+578:...In that case, I'll help you – and that wildcard who always manages to pull off the unexpected.
+579:Even if the final outcome cannot be changed, let's turn over the next card of fate.
+580:I want to see how all of this plays out, too.
+581:The fortune-telling witch turns over the bottom card: The Fool, upright.
+582:And what does this catalyst reveal...?
+583:Fu Ji
+584:Oh, so that's why the magpies have been chattering away all morning!
+585:The Saint of the Star from the North has graced my dojo with her presence. What an extraordinary omen.
+586:Judging by that look on your face, you've come to ask a favor of me, haven't you?
+587:It concerns {var:player_nickname}'s sunset – the fated hour.
+588:I tried to weed out the variables disrupting fate, yet no matter how many times I look, the outcome remains unchanged.
+589:{var:player_nickname} once told me I might be turning a blind eye to what is already right in front of me.
+590:So I need help to see more.
+591:That certainly sounds like something that fated soul would say.
+592:Unfortunately, though, this is one thing I can't help you with.
+593:Hm?
+594:We may both read fate, but unlike your foresight that gazes upon its "form," my craft reads its "flow."
+595:I can trace the currents of destiny and fortune, but I can't just wave a wand and fill in the whole picture for you.
+596:...
+597:Hey, don't you want to ask how things will unfold for the two of you?
+598:I...
+599:Yes. Please tell me. I beg of you.
+600:My, my. If the Saint of the Star is willing to go this far, I suppose I can give things a little nudge!
+601:It is a tale like the setting sun and evening glow – destined to draw its curtain, yet endlessly beautiful.
+602:And of course, just like every tale, {var:player_nickname} will eventually meet an "end."
+603:Now you get it, right, Miss Star? Whatever it is you want to do, hurry up and do it before it's too late!
+604:So you foresaw two overlapping visions, with completely opposite outcomes for the future?
+605:Yes.
+606:One is a wonderful "ceremony," while the other is a cold, bleak "end" meant for me?
+607:Yes.
+608:So... you came all this way to be with me just so there wouldn't be any regrets?
+609:I had no wish to say such things, nor did I want you to hear an ill omen from my lips.
+610:Had I seen it sooner, we would have had more time to do so much more together.
+611:To be the Saint of the Star, yet commit such a sin of pride...
+612:Ananke.
+613:This isn't your fault.
+614:Thank you for telling me.
+615:{var:player_nickname}?
+616:I don't know what's going to happen, but...
+617:Good things always happen when I'm with you.
+618:Besides, I wanted to spend today with you anyway.
+619:Let's stop worrying about things that haven't even happened yet and eat, okay?
+620:...Yes. Let's eat first.
+621:The Northland-style seafood dish Ananke and I made together actually looks the part, at least when it comes to the plating and knife work.
+622:Over these past few days, she really has started trying to think like an ordinary person.
+623:Come to think of it, in a situation like this, it is better if I "feed" you, correct?
+624:Say "ah"–
+625:Ananke picks up a piece of golden-eyed barracuda belly drizzled with sauce and holds it up to my lips.
+626:Being fussed over like this actually leaves me a little flustered.
+627:Ahh – mph?!
+628:A wave of pure bitterness floods my mouth, nearly making me spit the fish right back out in front of her.
+629:Once I manage to swallow the urge to do something so rude, a bigger realization hits me.
+630:Wait a second, this sauce tastes like...
+631:It is chikorai. I added chikorai.
+632:I originally meant to give it to you as a gift, but before I knew it, I had mixed it into the dish...
+633:So that's what it is!
+634:That distinct bitterness rings a bell. Looks like she wasn't kidding when she promised to get her hands on authentic Northland plants.
+635:Still, given how aggressively bitter this is, calling it my "end" wouldn't feel entirely out of place.
+636:Is it not to your taste?
+637:In the Northland, preparing it this way is widely favored... yet you dislike it.
+638:Failing to understand you better is not merely pride, but sloth.
+639:Such a sin admits no excuse.
+640:Ananke picks up the plate, looking ready to dump the whole thing out.
+641:Purely from a taste-bud perspective, that would obviously be a massive relief.
+642:On an emotional level, though, trampling over all her sincerity doesn't sit right with me.
+643:What should I do...
+644:(Stop Ananke and eat the dish as is)
+645:(Toss it out and remake the dish myself)
+646:It's fine. If it's a specialty from your homeland, I have to try that bittersweet flavor for myself.
+647:Generations of Northlanders preferred it bitter – surely they had their reasons.
+648:My time with Ananke has always brought its share of inexplicable hardships, yet somehow it always ends on a sweet note.
+649:Maybe it's just my imagination, but after chewing a bit longer, I find it isn't actually that hard to swallow.
+650:The roasted bitterness cuts right through the richness of the fat, the fish is firm and springy, and the chikorai leaves this unique floral sweetness afterward...
+651:Thank you. It's really delicious.
+652:...I am glad to hear it.
+653:Is there anything else you wish to do next?
+654:Whatever your heart desires, I will make it happen.
+655:Even if you put it like that...
+656:An unprecedented wave of relaxation washes over me – half-tipsy, half-asleep, my mind floating weightlessly without a trace of fatigue.
+657:Before I know it, my head is resting in Ananke's lap, her hand stroking my hair with the gentle grace of a god tending to her lamb.
+658:Wrapped in pure serenity, even my heartbeat seems to slow.
+659:The sanctuary, the bouquets, and "her" from my dreams surface one by one.
+660:(Oh right, Ananke mentioned that she'd adjusted her ascetic training and meditation, so it shouldn't look so grueling anymore.)
+661:(If that's true... joining her for training again to cleanse mind and body actually sounds pretty nice.)
+662:I'm not sure if I ever spoke those thoughts aloud before dream and reality blurred together.
+663:What I know for certain is that in that single instant, a warm droplet fell onto my cheek.
+664:Is this the fated hour waiting for me?
+665:{var:player_nickname}, dear {var:player_nickname}.
+666:You have finally arrived.
+667:...?
+668:{var:player_nickname}, can you hear me?
+669:Ananke?! Wait, where am I...
+670:I wake up on a cold stone slab, surrounded by scattered, delicate white petals of an unfamiliar flower.
+671:Kind Nun
+672:You're awake! Praise the Divine...
+673:Cautious Monk
+675:What on earth is going on?
+676:I've been blacking out way too often lately...
+677:Do you recall what you ate earlier?
+678:...A seafood dish made with golden-eyed barracuda?
+679:You poor soul, you've been through quite an ordeal.
+680:As a matter of fact, the golden-eyed barracuda you ate is native to the Northland and can acquire toxins through its diet.
+681:That is to say, it isn't inherently toxic, but at certain stages of its life cycle, its diet and environment can cause it to accumulate substances harmful to humans.
+682:Come to think of it, the morning news mentioned...
+683:...Algal blooms have spread off our coast after sudden changes in water temperature. Schools of golden-eyed barracuda have also been observed in the area. Laboratory tests have found toxin levels well above normal in the fish.
+684:Local ecologists are urging residents to prepare and cook these fish only under professional guidance to reduce the risk of food poisoning.
+685:The city will also work with the Church of the Holy Decretum to introduce safety measures for freshly caught fish, including golden-eyed barracuda. These measures will help keep potentially unsafe seafood off the market and protect public health...
+686:It is fortunate you did not prepare the entire meal on your own.
+687:Back in the Northland, to prevent this very danger, people have been serving this fish with toxin-neutralizing chikorai sauce for centuries.
+688:So this was the "end" Ananke foresaw?
+689:No, actually... this exact scene never appeared in my vision.
+690:Had I seen the entire picture beforehand, I never would have let you suffer such torment.
+691:Even if it were a divine revelation or a fated conclusion, this is not what you deserve.
+692:Lady Star?
+693:Does that mean...
+694:This time, I shall interpret the oracle the way you taught me.
+695:If the foretold "vision of the end" has already come to pass once, then whatever follows is no longer set in stone.
+696:So that's why you arranged the prayer room like this.
+697:Without even realizing it, Ananke and I teamed up to outsmart fate itself?
+698:To think the Saint of the Star, who once treated every prophecy as absolute truth, has changed this much.
+699:Still, I have one more question.
+700:What was up with those two overlapping visions you saw earlier?
+701:Did that other vision come true?
+702:The words are barely out of my mouth when a flicker of hesitation crosses Ananke's face for the first time – even a hint of...
+703:Blushing?
+704:She glances over at the monks and nuns standing respectfully nearby, biting back whatever she was about to say.
+705:Fate is absolute. What has been seen shall surely be seen again.
+706:I saw a wondrous "ceremony," filled with blessings, meant for the two of us... Therefore, it will come to pass.
+707:That future is certain to come true.
+708:Ever since becoming the Saint of the Star, I have not dreamed as ordinary people do.
+709:Only this once, after staying by your side as you slept, did I reclaim that gift the Divine bestowed upon humanity long ago.
+710:The vision I foresaw was my own dream all along.
+711:Why I was granted such a dream, and what it truly signifies...
+712:As I am now, I cannot answer.
+713:Yet another prophecy has been added to those that cannot be recorded in the Decretum.
+714:No matter what, however, I will walk step by step toward that fated hour.
+715:Together with "you."
+716:Either way, pouring bitter sauce all over fish is way too out there.
+717:Ananke really does still have a lot of common sense to learn.
+718:Take a rest, Ananke.
+719:I'll take over from here and show off my cooking skills a little.
+720:I've never worked with this kind of barracuda before, sure, but compared with Ananke – who's always had her meals prepared for her – I'm still feeling pretty confident.
+721:A short while later...
+722:It smells wonderful.
+723:Even though she says that, Ananke doesn't make a move to touch the fish in front of her.
+724:Maybe seeing me throw out her dish left her feeling a little awkward after all.
+725:Not knowing what else to do, I keep my head down and mechanically fork food into my mouth to hide my embarrassment.
+726:Urgh–!
+727:{var:player_nickname}?
+728:Barely moments after I swallow the fish, a violent cramp twists through my stomach.
+729:As Ananke calls out for me in a panic, I lose consciousness all over again.
+730:Wait – why did I just think "all over again"?
+731:Ngh, it hurts!
+732:Another sharp cramp shoots through my gut, nearly knocking me right back out.
+733:What on earth is going on?
+734:Do you recall what you ate earlier?
+735:...A seafood dish made with golden-eyed barracuda?
+736:...Algal blooms have spread off our coast after sudden changes in water temperature. Schools of golden-eyed barracuda have also been observed in the area. Laboratory tests have found toxin levels well above normal in the fish.
+737:Local ecologists are urging residents to prepare and cook these fish only under professional guidance to reduce the risk of food poisoning.
+739:Ananke...
+740:My stomach still aches, yet seeing Ananke so weighed down with guilt hurts even worse.
+741:I am sorry. This is all my fault.
+742:To fail to foresee the crucial fate of someone so dear to me... The Divine will never forgive my shortsighted folly...
+743:Lady Star... Sigh, given your lofty station, it is hardly surprising you lack everyday practical knowledge.
+744:Back in the Northland, to prevent this very danger, people have been serving this fish with toxin-neutralizing chikorai sauce for centuries.
+745:...So that's why.
+746:By a cruel twist of fate, if I hadn't turned down Ananke's kindness back then, things might have gone completely differently.
+747:Think nothing of it, {var:player_nickname}. I will take full responsibility for this.
+748:Hm?
+749:From this day forward, we shall drink chikorai together every single day.
+751:And so, in that very moment, fate changed course –
+752:To everyone else, I look like the luckiest person alive, sharing daily tea breaks with the Saint of the Star herself.
+753:Only someone who has lived through it knows how bittersweet that really is... literally.
+756:Take it slow. The healing miracle worked, though you haven't fully recovered yet.
+757:Thank goodness Lady Star brought you here in time, and both the traditional Northland remedy and the healing miracle proved effective.
+758:For the sake of your health and your future, every variable that could cause harm must be thoroughly eliminated.

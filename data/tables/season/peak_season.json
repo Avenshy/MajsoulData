@@ -1,0 +1,18 @@
+[
+  {
+    "template_id": 1001,
+    "mr_init": 1500,
+    "mr_reset_ratio": 8000,
+    "mr_min": 0,
+    "mr_max": 3000,
+    "param_4_east": 5334,
+    "param_4_south": 8000,
+    "param_3_east": 5334,
+    "param_3_south": 8000,
+    "level_limit": 10701,
+    "level_limit_3": 20701,
+    "no": 1,
+    "invitation_item_id": 30900113,
+    "name_str": 26121006
+  }
+]

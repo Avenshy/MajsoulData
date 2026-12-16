@@ -38,6 +38,15 @@ message Account {
     uint32 achieved_counter = 3;
   }
 
+  message PeakMrEntry {
+    uint32 category = 1;
+    uint32 season_id = 2;
+    uint32 mr = 3;
+    uint32 game_count = 4;
+    bool invitation_confirmed = 5;
+    uint32 rank = 6;
+  }
+
   uint32 account_id = 1;
   string nickname = 2;
   uint32 login_time = 3;
@@ -68,6 +77,9 @@ message Account {
   repeated uint32 loading_image = 30;
   repeated .lq.FavoriteHu favorite_hu = 34;
   repeated .lq.Account.Badge badges = 35;
+  repeated .lq.Account.PeakMrEntry peak_mr_list = 36;
+  uint32 rank_display_preference = 37;
+  int32 faith = 38;
 }
 
 message AccountAchievementSnapshot {
@@ -123,6 +135,7 @@ message AccountActivityUpdate {
   repeated .lq.ActivityMMODataChanges mmo_data = 22;
   .lq.AccountActivityUpdate.ActivityBuffDataArrayDirty activity_buff = 23;
   repeated .lq.ActivityMajWorkshopChanges work_shop_data = 24;
+  repeated .lq.ChestShopDiscountActivityData chest_shop_discount_data = 25;
 }
 
 message AccountCacheView {
@@ -144,6 +157,8 @@ message AccountCacheView {
   uint32 ban_deadline = 16;
   uint32 comment_ban = 17;
   uint32 ban_state = 18;
+  repeated .lq.PeakMrItem peak_mr_list = 19;
+  uint32 rank_display_preference = 20;
 }
 
 message AccountCharacterSnapshot {
@@ -1394,6 +1409,12 @@ message Character {
   repeated uint32 enabled_emoji = 9;
 }
 
+message ChestBindData {
+  uint32 bind_id = 1;
+  uint32 total_open_count = 2;
+  uint32 face_black_count = 3;
+}
+
 message ChestData {
   uint32 chest_id = 1;
   uint32 total_open_count = 2;
@@ -1406,6 +1427,42 @@ message ChestDataV2 {
   uint32 total_open_count = 2;
   uint32 face_black_count = 3;
   uint32 ticket_face_black_count = 4;
+}
+
+message ChestDiscountActivityData {
+  uint32 activity_id = 1;
+  uint32 open_count = 2;
+}
+
+message ChestInfoDataV3 {
+  uint32 version = 1;
+  repeated .lq.ChestBindData bind_data = 3;
+  repeated .lq.ChestNewActivityData chest_new_activity = 4;
+  repeated .lq.ChestDiscountActivityData chest_discount_activity = 5;
+}
+
+message ChestNewActivityData {
+
+  message ChestNewRecord {
+    uint32 resource_id = 1;
+    uint32 resource_count = 2;
+    uint32 time = 3;
+  }
+
+  uint32 activity_id = 1;
+  repeated .lq.ChestNewActivityData.ChestNewRecord new_records = 2;
+  uint32 open_count = 3;
+  uint32 chest_id = 4;
+}
+
+message ChestShopBoughtRecordData {
+  uint32 group_id = 1;
+  uint32 bought_count = 2;
+}
+
+message ChestShopDiscountActivityData {
+  uint32 activity_id = 1;
+  repeated .lq.ChestShopBoughtRecordData bought_record = 2;
 }
 
 message ClientDeviceInfo {
@@ -1806,6 +1863,8 @@ message GameEndResult {
     int32 part_point_2 = 4;
     int32 grading_score = 5;
     int32 gold = 6;
+    uint32 origin_mr = 7;
+    uint32 final_mr = 8;
   }
 
   repeated .lq.GameEndResult.PlayerItem players = 1;
@@ -1834,6 +1893,8 @@ message GameFinalSnapshot {
     int32 part_point_2 = 4;
     int32 grading_score = 5;
     int32 gold = 6;
+    uint32 origin_mr = 7;
+    uint32 final_mr = 8;
   }
 
   message AFKInfo {
@@ -1887,6 +1948,9 @@ message GameMetaData {
   uint32 mode_id = 2;
   uint32 contest_uid = 3;
   .lq.ContestGameMetaData contest_info = 4;
+  uint32 peak_season_id = 5;
+  uint32 peak_category = 6;
+  repeated .lq.PeakMrItem peak_mr_list = 7;
 }
 
 message GameMode {
@@ -2155,6 +2219,15 @@ message PaymentSettingV2 {
   repeated .lq.PaymentSettingV2.PaymentSettingUnit payment_platforms = 2;
 }
 
+message PeakMrItem {
+  uint32 category = 1;
+  uint32 season_id = 2;
+  uint32 mr = 3;
+  uint32 game_count = 4;
+  uint32 rank = 5;
+  uint32 account_id = 6;
+}
+
 message PlayerBaseView {
   uint32 account_id = 1;
   uint32 avatar_id = 2;
@@ -2165,6 +2238,8 @@ message PlayerBaseView {
   uint32 avatar_frame = 7;
   uint32 verified = 8;
   uint32 is_banned = 9;
+  repeated .lq.PeakMrItem peak_mr_list = 10;
+  uint32 rank_display_preference = 11;
 }
 
 message PlayerGameView {
@@ -2180,6 +2255,9 @@ message PlayerGameView {
   repeated .lq.ViewSlot views = 10;
   uint32 team_id = 11;
   string team_name = 12;
+  repeated .lq.PeakMrItem peak_mr_list = 13;
+  uint32 rank_display_preference = 14;
+  uint32 peak_template_id = 15;
 }
 
 message Point {
@@ -2418,6 +2496,10 @@ message RecordPlayerResult {
   uint32 action_zimo = 12;
   uint32 action_chong = 13;
   uint32 verified = 14;
+  uint32 origin_mr = 15;
+  uint32 final_mr = 16;
+  uint32 origin_mr_rank = 17;
+  uint32 peak_template_id = 18;
 }
 
 message RecordRoundInfo {

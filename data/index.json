@@ -645,6 +645,30 @@
   },
   {
     "TableName": "chest",
+    "SheetName": "chest_bind"
+  },
+  {
+    "TableName": "chest",
+    "SheetName": "chest_new"
+  },
+  {
+    "TableName": "chest",
+    "SheetName": "chest_shop_discount"
+  },
+  {
+    "TableName": "chest",
+    "SheetName": "chest_shop_discount_limit"
+  },
+  {
+    "TableName": "chest",
+    "SheetName": "chest_new_up_pool"
+  },
+  {
+    "TableName": "chest",
+    "SheetName": "chest_discount"
+  },
+  {
+    "TableName": "chest",
     "SheetName": "chest_shop",
     "chs": [
       "Excels.Langs.chest_chest_shop_name_chs"
@@ -1566,6 +1590,14 @@
   {
     "TableName": "season",
     "SheetName": "season_reward"
+  },
+  {
+    "TableName": "season",
+    "SheetName": "peak_season"
+  },
+  {
+    "TableName": "season",
+    "SheetName": "peak_season_ranking"
   },
   {
     "TableName": "shoot",

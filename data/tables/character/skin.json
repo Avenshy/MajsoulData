@@ -12,6 +12,18 @@
     "celebrate_delay": null
   },
   {
+    "skinid": 400108,
+    "spine_layers": 1,
+    "has_effect": null,
+    "audio_celebrate": "YJ_SE_400108/celebrate",
+    "audio_celebrate_idle": null,
+    "audio_idle": null,
+    "audio_greeting": "YJ_SE_400108/greeting",
+    "audio_click": "YJ_SE_400108/click",
+    "audio_click2": null,
+    "celebrate_delay": null
+  },
+  {
     "skinid": 400305,
     "spine_layers": 1,
     "has_effect": null,
@@ -240,6 +252,18 @@
     "celebrate_delay": null
   },
   {
+    "skinid": 401908,
+    "spine_layers": 1,
+    "has_effect": null,
+    "audio_celebrate": "XNYCT_SE_401908/celebrate",
+    "audio_celebrate_idle": null,
+    "audio_idle": null,
+    "audio_greeting": "XNYCT_SE_401908/greeting",
+    "audio_click": "XNYCT_SE_401908/click",
+    "audio_click2": null,
+    "celebrate_delay": null
+  },
+  {
     "skinid": 402005,
     "spine_layers": 1,
     "has_effect": null,
@@ -454,6 +478,18 @@
     "audio_click": "A37_SE_404505/click",
     "audio_click2": null,
     "celebrate_delay": 1
+  },
+  {
+    "skinid": 404506,
+    "spine_layers": 1,
+    "has_effect": null,
+    "audio_celebrate": "A37_SE_404506/celebrate",
+    "audio_celebrate_idle": null,
+    "audio_idle": null,
+    "audio_greeting": "A37_SE_404506/greeting",
+    "audio_click": "A37_SE_404506/click",
+    "audio_click2": null,
+    "celebrate_delay": null
   },
   {
     "skinid": 404603,
@@ -920,6 +956,18 @@
     "audio_idle": null,
     "audio_greeting": "my_se_40011903/greeting",
     "audio_click": "my_se_40011903/click",
+    "audio_click2": null,
+    "celebrate_delay": null
+  },
+  {
+    "skinid": 40012003,
+    "spine_layers": 1,
+    "has_effect": null,
+    "audio_celebrate": "JW_SE_40012003/celebrate",
+    "audio_celebrate_idle": null,
+    "audio_idle": null,
+    "audio_greeting": "JW_SE_40012003/greeting",
+    "audio_click": "JW_SE_40012003/click",
     "audio_click2": null,
     "celebrate_delay": null
   },

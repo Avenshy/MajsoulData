@@ -14621,5 +14621,201 @@
     "type": 38,
     "path": "audio/sound/youbeier/spot/youbeier24",
     "type_desc": "打招呼2"
+  },
+  {
+    "id": 13201,
+    "character": 20000132,
+    "type": 1,
+    "path": "audio/sound/ananke/spot/jtm_ank_232",
+    "type_desc": "表示惊讶"
+  },
+  {
+    "id": 13202,
+    "character": 20000132,
+    "type": 2,
+    "path": "audio/sound/ananke/spot/jtm_ank_233",
+    "type_desc": "表示肯定"
+  },
+  {
+    "id": 13203,
+    "character": 20000132,
+    "type": 3,
+    "path": "audio/sound/ananke/spot/jtm_ank_234",
+    "type_desc": "表示否定"
+  },
+  {
+    "id": 13204,
+    "character": 20000132,
+    "type": 4,
+    "path": "audio/sound/ananke/spot/jtm_ank_235",
+    "type_desc": "早上打招呼"
+  },
+  {
+    "id": 13205,
+    "character": 20000132,
+    "type": 5,
+    "path": "audio/sound/ananke/spot/jtm_ank_236",
+    "type_desc": "中午打招呼"
+  },
+  {
+    "id": 13206,
+    "character": 20000132,
+    "type": 6,
+    "path": "audio/sound/ananke/spot/jtm_ank_237",
+    "type_desc": "晚上打招呼"
+  },
+  {
+    "id": 13207,
+    "character": 20000132,
+    "type": 7,
+    "path": "audio/sound/ananke/spot/jtm_ank_238",
+    "type_desc": "告别"
+  },
+  {
+    "id": 13208,
+    "character": 20000132,
+    "type": 8,
+    "path": "audio/sound/ananke/spot/jtm_ank_239",
+    "type_desc": "承接"
+  },
+  {
+    "id": 13209,
+    "character": 20000132,
+    "type": 9,
+    "path": "audio/sound/ananke/spot/jtm_ank_240",
+    "type_desc": "叹气"
+  },
+  {
+    "id": 13210,
+    "character": 20000132,
+    "type": 10,
+    "path": "audio/sound/ananke/spot/jtm_ank_241",
+    "type_desc": "高兴"
+  },
+  {
+    "id": 13211,
+    "character": 20000132,
+    "type": 11,
+    "path": "audio/sound/ananke/spot/jtm_ank_242",
+    "type_desc": "生气"
+  },
+  {
+    "id": 13212,
+    "character": 20000132,
+    "type": 12,
+    "path": "audio/sound/ananke/spot/jtm_ank_243",
+    "type_desc": "递进"
+  },
+  {
+    "id": 13213,
+    "character": 20000132,
+    "type": 13,
+    "path": "audio/sound/ananke/spot/jtm_ank_244",
+    "type_desc": "转折"
+  },
+  {
+    "id": 13214,
+    "character": 20000132,
+    "type": 14,
+    "path": "audio/sound/ananke/spot/jtm_ank_245",
+    "type_desc": "疑惑"
+  },
+  {
+    "id": 13301,
+    "character": 20000133,
+    "type": 1,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_232",
+    "type_desc": "表示惊讶"
+  },
+  {
+    "id": 13302,
+    "character": 20000133,
+    "type": 2,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_233",
+    "type_desc": "表示肯定"
+  },
+  {
+    "id": 13303,
+    "character": 20000133,
+    "type": 3,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_234",
+    "type_desc": "表示否定"
+  },
+  {
+    "id": 13304,
+    "character": 20000133,
+    "type": 4,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_235",
+    "type_desc": "打招呼"
+  },
+  {
+    "id": 13305,
+    "character": 20000133,
+    "type": 5,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_236",
+    "type_desc": "告别"
+  },
+  {
+    "id": 13306,
+    "character": 20000133,
+    "type": 6,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_237",
+    "type_desc": "承接"
+  },
+  {
+    "id": 13307,
+    "character": 20000133,
+    "type": 7,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_238",
+    "type_desc": "叹气"
+  },
+  {
+    "id": 13308,
+    "character": 20000133,
+    "type": 8,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_239",
+    "type_desc": "高兴"
+  },
+  {
+    "id": 13309,
+    "character": 20000133,
+    "type": 9,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_240",
+    "type_desc": "生气"
+  },
+  {
+    "id": 13310,
+    "character": 20000133,
+    "type": 10,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_241",
+    "type_desc": "其他1"
+  },
+  {
+    "id": 13311,
+    "character": 20000133,
+    "type": 11,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_242",
+    "type_desc": "其他2"
+  },
+  {
+    "id": 13312,
+    "character": 20000133,
+    "type": 12,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_243",
+    "type_desc": "疑惑"
+  },
+  {
+    "id": 13313,
+    "character": 20000133,
+    "type": 13,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_244",
+    "type_desc": "角色特有1"
+  },
+  {
+    "id": 13314,
+    "character": 20000133,
+    "type": 14,
+    "path": "audio/sound/boliang/spot/jtm_kmtk_245",
+    "type_desc": "角色特有2"
   }
 ]

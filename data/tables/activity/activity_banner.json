@@ -647,5 +647,38 @@
     "banner_left_selected": null,
     "banner_left_icon": null,
     "time_remind": null
+  },
+  {
+    "id": 261201,
+    "sort": 148,
+    "banner_type": 2,
+    "enter_icon": "ui/activity/lobby/banner_lobby/pic/26dongri_0.png",
+    "banner_big": "ui/activity/lobby/banner_tab/pic/26dongri_b.jpg",
+    "banner_left": "ui/activity/lobby/banner_tab/pic/26dongri.png",
+    "banner_left_selected": null,
+    "banner_left_icon": null,
+    "time_remind": null
+  },
+  {
+    "id": 261240,
+    "sort": 150,
+    "banner_type": 2,
+    "enter_icon": null,
+    "banner_big": "ui/activity/lobby/banner_tab/pic/26dongri_shop1_b.jpg",
+    "banner_left": "ui/activity/lobby/banner_tab/pic/26dongri_shop1.png",
+    "banner_left_selected": null,
+    "banner_left_icon": null,
+    "time_remind": null
+  },
+  {
+    "id": 261242,
+    "sort": 149,
+    "banner_type": 2,
+    "enter_icon": null,
+    "banner_big": "ui/activity/lobby/banner_tab/pic/26dongri_shop2_b.jpg",
+    "banner_left": "ui/activity/lobby/banner_tab/pic/26dongri_shop2.png",
+    "banner_left_selected": null,
+    "banner_left_icon": null,
+    "time_remind": null
   }
 ]

@@ -1,33 +1,33 @@
 {
   "client_url": "https://game.maj-soul.com/1/",
   "issuer": "chs_t",
-  "product_version": "4.0.51",
-  "loader": "chs_t-WebGL-release-4.0.51(51).loader.js",
+  "product_version": "4.0.52",
+  "loader": "chs_t-WebGL-release-4.0.52(52).loader.js",
   "bundle_profile": "ASTC",
-  "bundle_hash": "4deaa586c80456db196c92ccda9d52c937dff000",
+  "bundle_hash": "8167a30cb9fd1e6bc7fb32f27c766d8f3f725068",
   "raw_dir": "raw",
-  "tables": 288,
-  "rows": 76443,
+  "tables": 296,
+  "rows": 75451,
   "locale_sources": 461,
   "skipped_modules": 0,
   "protocol": {
     "modules": 11,
-    "messages": 1657,
+    "messages": 1679,
     "enums": 2,
-    "fields": 7063,
+    "fields": 7168,
     "proto_files": 11,
     "services": 3,
-    "rpcs": 483,
+    "rpcs": 490,
     "unresolved_rpcs": 28,
     "doc": "protoc-gen-doc"
   },
   "client_data": {
-    "docs_json": 203,
+    "docs_json": 206,
     "docs_version_json": 2,
-    "spot_scripts": 837,
-    "deco_illust_json": 466,
+    "spot_scripts": 852,
+    "deco_illust_json": 477,
     "deco_character_json": 35,
     "spine_info_csv": 32,
-    "ui_atlas_json": 343
+    "ui_atlas_json": 356
   }
 }

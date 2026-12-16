@@ -1174,6 +1174,30 @@
     "args": null
   },
   {
+    "id": 261201,
+    "img_path": "deco/loading_cg/261201/main/261201.jpg",
+    "thumb_path": "deco/loading_cg/261201/thumb/261201_thumb.jpg",
+    "sort": 1099,
+    "unlock_items": [
+      307499,
+      307299,
+      0
+    ],
+    "args": null
+  },
+  {
+    "id": 261202,
+    "img_path": "deco/loading_cg/261202/main/261202.jpg",
+    "thumb_path": "deco/loading_cg/261202/thumb/261202_thumb.jpg",
+    "sort": 1100,
+    "unlock_items": [
+      307500,
+      307300,
+      0
+    ],
+    "args": null
+  },
+  {
     "id": 30740001,
     "img_path": "deco/loading_cg/CG200001/main/CG200001.jpg",
     "thumb_path": "deco/loading_cg/CG200001/thumb/CG200001_thumb.jpg",
@@ -1456,6 +1480,18 @@
     "sort": 24,
     "unlock_items": [
       30740024,
+      0,
+      0
+    ],
+    "args": null
+  },
+  {
+    "id": 30740025,
+    "img_path": "deco/loading_cg/CG20000132/main/CG20000132.jpg",
+    "thumb_path": "deco/loading_cg/CG20000132/thumb/CG20000132_thumb.jpg",
+    "sort": 25,
+    "unlock_items": [
+      30740025,
       0,
       0
     ],

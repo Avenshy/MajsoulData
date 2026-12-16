@@ -2832,6 +2832,12 @@
     "type": "effect"
   },
   {
+    "id": 30520016,
+    "path": "deco/effect_hupai/ron_26dongri/3d/audio/ron_26dongri",
+    "time_length": null,
+    "type": "effect"
+  },
+  {
     "id": 30530001,
     "path": "deco/effect_lizhi/effect_liqi_23wansheng/3d/audio/effect_liqi_23wansheng",
     "time_length": null,
@@ -2918,6 +2924,12 @@
   {
     "id": 30530015,
     "path": "deco/effect_lizhi/effect_liqi_26shuiyi/3d/audio/effect_liqi_26shuiyi",
+    "time_length": null,
+    "type": "effect"
+  },
+  {
+    "id": 30530016,
+    "path": "deco/effect_lizhi/effect_liqi_26dongri/3d/audio/effect_liqi_26dongri",
     "time_length": null,
     "type": "effect"
   }

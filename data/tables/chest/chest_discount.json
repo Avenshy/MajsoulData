@@ -1,0 +1,22 @@
+[
+  {
+    "activity_id": 261241,
+    "chest_id": 2001,
+    "price": null,
+    "price10": 1440,
+    "ticket_price": null,
+    "ticket_price10": null,
+    "max_count": 50,
+    "over_max_behavior": 1
+  },
+  {
+    "activity_id": 261241,
+    "chest_id": 2002,
+    "price": null,
+    "price10": 1440,
+    "ticket_price": null,
+    "ticket_price10": null,
+    "max_count": 50,
+    "over_max_behavior": 1
+  }
+]

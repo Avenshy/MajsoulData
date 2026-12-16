@@ -219,12 +219,23 @@ message NotifyGameFinishRewardV2 {
     bool is_graded = 4;
   }
 
+  message MrChange {
+    uint32 account_id = 1;
+    uint32 category = 2;
+    uint32 origin = 3;
+    uint32 final = 4;
+    uint32 origin_rank = 5;
+    uint32 final_rank = 6;
+  }
+
   uint32 mode_id = 1;
   .lq.NotifyGameFinishRewardV2.LevelChange level_change = 2;
   .lq.NotifyGameFinishRewardV2.MatchChest match_chest = 3;
   .lq.NotifyGameFinishRewardV2.MainCharacter main_character = 4;
   .lq.NotifyGameFinishRewardV2.CharacterGift character_gift = 5;
   repeated .lq.BadgeAchieveProgress badges = 6;
+  repeated .lq.NotifyGameFinishRewardV2.MrChange mr_change_list = 7;
+  uint32 peak_template_id = 8;
 }
 
 message NotifyGiftSendRefresh {
@@ -254,11 +265,20 @@ message NotifyMatchFailed {
 }
 
 message NotifyMatchGameStart {
+
+  message MrItem {
+    uint32 account_id = 1;
+    uint32 mr = 2;
+    uint32 category = 3;
+    uint32 rank = 4;
+  }
+
   string game_url = 1;
   string connect_token = 2;
   string game_uuid = 3;
   uint32 match_mode_id = 4;
   string location = 5;
+  repeated .lq.NotifyMatchGameStart.MrItem mr_list = 6;
 }
 
 message NotifyMatchTimeout {

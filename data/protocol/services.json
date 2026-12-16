@@ -270,6 +270,10 @@
       "request": "ReqCheckPrivacy",
       "response": "ResCommon"
     },
+    "chestNewActivitySelect": {
+      "request": "ReqChestNewActivitySelect",
+      "response": "ResCommon"
+    },
     "clientMessage": {
       "request": "ReqClientMessage",
       "response": "ResCommon"
@@ -320,6 +324,10 @@
     },
     "composeShard": {
       "request": "ReqComposeShard",
+      "response": "ResCommon"
+    },
+    "confirmPeakSeason": {
+      "request": "ReqPeakSeasonConfirm",
       "response": "ResCommon"
     },
     "createAlipayAppOrder": {
@@ -686,6 +694,10 @@
       "request": "ReqCommon",
       "response": "ResCharacterInfo"
     },
+    "fetchChestInfo": {
+      "request": "ReqCommon",
+      "response": "ResFetchChestInfo"
+    },
     "fetchClientValue": {
       "request": "ReqCommon",
       "response": "ResClientValue"
@@ -894,6 +906,10 @@
       "request": "ReqFetchOauth2",
       "response": "ResFetchOauth2"
     },
+    "fetchPeakSeasonData": {
+      "request": "ReqCommon",
+      "response": "ResPeakSeasonData"
+    },
     "fetchPhoneLoginBind": {
       "request": "ReqCommon",
       "response": "ResFetchPhoneLoginBind"
@@ -961,6 +977,14 @@
     "fetchRoom": {
       "request": "ReqCommon",
       "response": "ResSelfRoom"
+    },
+    "fetchSeasonInfo": {
+      "request": "ReqSeasonInfo",
+      "response": "ResSeasonInfo"
+    },
+    "fetchSeasonLeaderboard": {
+      "request": "ReqSeasonLeaderboard",
+      "response": "ResSeasonLeaderboard"
     },
     "fetchSeerInfo": {
       "request": "ReqCommon",
@@ -1648,6 +1672,10 @@
     },
     "setRandomCharacter": {
       "request": "ReqRandomCharacter",
+      "response": "ResCommon"
+    },
+    "setRankDisplayPreference": {
+      "request": "ReqSetRankDisplayPreference",
       "response": "ResCommon"
     },
     "setVerifiedHidden": {

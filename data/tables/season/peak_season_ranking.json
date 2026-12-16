@@ -1,0 +1,58 @@
+[
+  {
+    "template_id": 1001,
+    "type": null,
+    "rank_min": 1,
+    "rank_max": 1,
+    "res": "sima_4"
+  },
+  {
+    "template_id": 1001,
+    "type": null,
+    "rank_min": 2,
+    "rank_max": 10,
+    "res": "sima_3"
+  },
+  {
+    "template_id": 1001,
+    "type": null,
+    "rank_min": 11,
+    "rank_max": 100,
+    "res": "sima_2"
+  },
+  {
+    "template_id": 1001,
+    "type": null,
+    "rank_min": 101,
+    "rank_max": 99999999,
+    "res": "sima_0"
+  },
+  {
+    "template_id": 1001,
+    "type": 1,
+    "rank_min": 1,
+    "rank_max": 1,
+    "res": "sanma_4"
+  },
+  {
+    "template_id": 1001,
+    "type": 1,
+    "rank_min": 2,
+    "rank_max": 10,
+    "res": "sanma_3"
+  },
+  {
+    "template_id": 1001,
+    "type": 1,
+    "rank_min": 11,
+    "rank_max": 100,
+    "res": "sanma_2"
+  },
+  {
+    "template_id": 1001,
+    "type": 1,
+    "rank_min": 101,
+    "rank_max": 99999999,
+    "res": "sanma_0"
+  }
+]

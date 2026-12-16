@@ -6917,5 +6917,166 @@
     "id": 261151,
     "type": "activity_room",
     "need_popout": null
+  },
+  {
+    "id": 261201,
+    "type": "richman",
+    "need_popout": null,
+    "name": {
+      "chs": "圣星巡礼",
+      "chs_t": "聖星巡禮",
+      "jp": "聖星の巡礼",
+      "en": "Beneath Hallowed Stars",
+      "kr": "성스러운 별의 순례"
+    }
+  },
+  {
+    "id": 261202,
+    "type": "period_task",
+    "need_popout": null
+  },
+  {
+    "id": 261203,
+    "type": "period_task",
+    "need_popout": null
+  },
+  {
+    "id": 261210,
+    "type": "shop",
+    "need_popout": null
+  },
+  {
+    "id": 261211,
+    "type": "event_cross_time",
+    "need_popout": null
+  },
+  {
+    "id": 261212,
+    "type": "item",
+    "need_popout": null
+  },
+  {
+    "id": 261220,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261221,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261222,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261223,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261224,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261225,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261226,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261227,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261230,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261231,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261232,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261233,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261234,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261235,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261236,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261237,
+    "type": "chest_replace_up",
+    "need_popout": null
+  },
+  {
+    "id": 261240,
+    "type": "chest_new",
+    "need_popout": null,
+    "name": {
+      "chs": "命运初逢",
+      "chs_t": "命運初逢",
+      "jp": "運命の出会い",
+      "en": "Starfall Encounter",
+      "kr": "운명의 만남"
+    }
+  },
+  {
+    "id": 261241,
+    "type": "chest_discount",
+    "need_popout": null
+  },
+  {
+    "id": 261242,
+    "type": "chest_shop_discount",
+    "need_popout": null,
+    "name": {
+      "chs": "限时优惠兑换",
+      "chs_t": "限時優惠兌換",
+      "jp": "期間限定割引",
+      "en": "Faith Exchange: Limited-Time Offer",
+      "kr": "기간 한정 할인 교환"
+    }
+  },
+  {
+    "id": 261250,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261251,
+    "type": "chest_up",
+    "need_popout": null
+  },
+  {
+    "id": 261291,
+    "type": "event_cross_time",
+    "need_popout": null
   }
 ]

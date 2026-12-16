@@ -324,7 +324,7 @@
       "chs": "用来进行一次寻觅",
       "chs_t": "可以用來進行一次尋覓。",
       "jp": "使用すると1回祈願ができる。",
-      "en": "Use it to perform a free summon for once.",
+      "en": "Use it to perform a free summon once.",
       "kr": "사용하면 기원을 1회 할 수 있다."
     },
     "desc": {
@@ -1059,7 +1059,7 @@
       "chs": "轻库娘为社刊发表写的小说，封面与内文无关。",
       "chs_t": "輕庫娘為社刊發表寫的小說，封面與內文無關。",
       "jp": "軽庫娘が部誌の為に書いたラノベ、表紙と内容は無関係。",
-      "en": "Written by Keikumusume, the novel is published on school literature club’s magazine. Just you know, the cover has nothing to do with its actual content.",
+      "en": "Written by Keikumusume, the novel is published on school literature club's magazine. Just you know, the cover has nothing to do with its actual content.",
       "kr": "케이쿠무스메가 부활동으로 쓴 가벼운 소설, 표지와 내용은 무관."
     }
   },
@@ -3385,7 +3385,7 @@
       "chs": "Godiwa情人节限定巧克力礼盒，每一颗都隐藏着一个关于爱情的小秘密。",
       "chs_t": "Godiwa情人節限定巧克力禮盒，每一顆都隱藏著一個關於愛情的小秘密。",
       "jp": "バレンタインデー限定チョコレートセット。一粒ごとに異なる秘密の味が楽しめる。愛情たっぷり。",
-      "en": "Valentine's Daylimited chocolate gift box - Godiwa, each box hides a little secret about love.",
+      "en": "Valentine's Day limited chocolate gift box - Godiwa, each box hides a little secret about love.",
       "kr": "발렌타인데이 한정 초콜릿 세트, 한 알마다 각각 다른 숨겨진 맛을 즐길 수 있다."
     }
   },
@@ -3527,7 +3527,7 @@
       "chs": "旅人福袋(已过期)",
       "chs_t": "旅人福袋(已過期)",
       "jp": "旅人の福袋(期限切れ)",
-      "en": "Traveler's Bag(expired)",
+      "en": "Traveler's Bag (expired)",
       "kr": "여행자의 복주머니"
     },
     "desc_func": {
@@ -3579,7 +3579,7 @@
       "chs": "贵人福袋(已过期)",
       "chs_t": "貴人福袋(已過期)",
       "jp": "貴族の福袋(期限切れ)",
-      "en": "Fortune Bag(expired)",
+      "en": "Fortune Bag (expired)",
       "kr": "귀족의 복주머니"
     },
     "desc_func": {
@@ -3631,7 +3631,7 @@
       "chs": "贤人福袋(已过期)",
       "chs_t": "賢人福袋(已過期)",
       "jp": "賢者の福袋(期限切れ)",
-      "en": "Sage's Bag(expired)",
+      "en": "Sage's Bag (expired)",
       "kr": "현자의 복주머니"
     },
     "desc_func": {
@@ -3683,7 +3683,7 @@
       "chs": "圣人福袋(已过期)",
       "chs_t": "聖人福袋(已過期)",
       "jp": "聖人の福袋(期限切れ)",
-      "en": "Saint's Bag(expired)",
+      "en": "Saint's Bag (expired)",
       "kr": "성자의 복주머니"
     },
     "desc_func": {
@@ -5349,7 +5349,7 @@
       "chs": "真剑胜负",
       "chs_t": "真劍勝負",
       "jp": "『真剣勝負』",
-      "en": "“Serious Game”",
+      "en": "Serious Game",
       "kr": "진검승부"
     },
     "desc_func": {
@@ -5403,7 +5403,7 @@
       "chs": "激斗",
       "chs_t": "激鬥",
       "jp": "『激闘』",
-      "en": "“Intensive Battle”",
+      "en": "Intensive Battle",
       "kr": "격전"
     },
     "desc_func": {
@@ -5975,7 +5975,7 @@
       "chs": "立直-叮～",
       "chs_t": "立直-叮～",
       "jp": "立直演出：ドットコイン",
-      "en": "Riichi - \"Beep\"!",
+      "en": "Riichi - Beep!",
       "kr": "리치 연출: 도트코인"
     },
     "desc_func": {
@@ -6509,7 +6509,7 @@
       "chs": "“才没有第二根半价喵！”面对众人的询价，某喵如是说道。",
       "chs_t": "「才沒有第二根半價喵！」面對眾人的詢問價格，某喵如是說道。",
       "jp": "とある猫が言った。「二本目はないにゃ！」",
-      "en": "\"Buy one get one free? No, nyaa!\" someone roared that right to everyone’s face.",
+      "en": "\"Buy one get one free? No, nyaa!\" someone roared that right to everyone's face.",
       "kr": "어떤 고양이가 말했다. \"두 개는 없다냥!\""
     }
   },
@@ -6549,7 +6549,7 @@
       "chs": "出阵",
       "chs_t": "出陣",
       "jp": "『出陣』",
-      "en": "“Charge”",
+      "en": "Charge",
       "kr": "출진"
     },
     "desc_func": {
@@ -6603,7 +6603,7 @@
       "chs": "一触即发",
       "chs_t": "一觸即發",
       "jp": "『一触即発』",
-      "en": "“On the Edge”",
+      "en": "On the Edge",
       "kr": "일촉즉발"
     },
     "desc_func": {
@@ -6657,7 +6657,7 @@
       "chs": "真剑胜负8bit ver",
       "chs_t": "真劍勝負8bit ver",
       "jp": "『真剣勝負 - 8bit version』",
-      "en": "“Serious Game - 8bit version”",
+      "en": "Serious Game - 8-Bit Version",
       "kr": "진검승부 - 8bit 버전"
     },
     "desc_func": {
@@ -6711,7 +6711,7 @@
       "chs": "所向披靡",
       "chs_t": "所向披靡",
       "jp": "『豪勇無双』",
-      "en": "\"Invincible\"",
+      "en": "Invincible",
       "kr": "승승장구"
     },
     "desc_func": {
@@ -6725,7 +6725,7 @@
       "chs": "立直音乐 所向披靡。风萧尘起草木倾，立直一出，所向披靡。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "立直音樂 所向披靡。風蕭塵起草木傾，立直一出，所向披靡。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "その立直は天下無敵なり",
-      "en": "The wind blows and the trees follow. When Riichi is declared, you're invincible.(Event limited, will be unobtainable after the end of event)",
+      "en": "The wind blows and the trees follow. When Riichi is declared, you're invincible. (Event limited, will be unobtainable after the end of event)",
       "kr": "바람은 잠잠하고 초목은 기울어졌으니, 리치로 승승장구하는구나."
     }
   },
@@ -6765,7 +6765,7 @@
       "chs": "炽热时刻",
       "chs_t": "熾熱時刻",
       "jp": "『灼熱の刻』",
-      "en": "\"Blazing Moment\"",
+      "en": "Blazing Moment",
       "kr": "뜨거운 순간"
     },
     "desc_func": {
@@ -6779,7 +6779,7 @@
       "chs": "立直音乐 炽热时刻。立直时的帅气姿态，正如夏日阳光下斩灭宿敌的热血主角。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "立直音樂 熾熱時刻。立直時的帥氣姿態，正如夏日陽光下斬滅宿敵的熱血主角。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "颯爽と立直するその姿……君こそ弱きを助け強きを挫く、猛烈に熱血している主人公だ！",
-      "en": "The cool posture at the moment of declaring Riichi, is just like the hot-blooded protagonist vanquishing foes under the summer sun.(Event limited, will be unobtainable after the end of event)",
+      "en": "The cool posture at the moment of declaring Riichi, is just like the hot-blooded protagonist vanquishing foes under the summer sun. (Event limited, will be unobtainable after the end of event)",
       "kr": "리치 선언을 하며 잡는 멋진 포즈는 뜨거운 여름 태양 아래 적을 해치운 정열의 주인공과 같다. (이벤트 기간 중에만 획득 가능)"
     }
   },
@@ -6819,7 +6819,7 @@
       "chs": "胜途",
       "chs_t": "勝途",
       "jp": "『勝利への道』",
-      "en": "\"Path to Victory\"",
+      "en": "Path to Victory",
       "kr": "승리의 길"
     },
     "desc_func": {
@@ -6873,7 +6873,7 @@
       "chs": "凌云",
       "chs_t": "凌雲",
       "jp": "『凌雲の志』",
-      "en": "\"Over the Clouds\"",
+      "en": "Over the Clouds",
       "kr": "높은 구름"
     },
     "desc_func": {
@@ -7816,7 +7816,7 @@
       "chs": "二月枝头微风暖，缃梅绽开满庭芳。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "二月枝頭微風暖，緗梅綻開滿庭芳。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "二月の枝頭微風暖かく、緗梅綻び開き満庭芳し。",
-      "en": "A gentle breeze blow past the trees in February, the plum blossoms in the garden enrich the scenery. (Event limited, will be unobtainable after the end of event)",
+      "en": "A gentle breeze blows past the trees in February, the plum blossoms in the garden enrich the scenery. (Event limited, will be unobtainable after the end of event)",
       "kr": "2월의 산들바람이 가지를 스치니, 매화가 정원에 가득 피어나네."
     }
   },
@@ -9421,7 +9421,7 @@
       "chs": "一颗超级智能的质子计算机已经发射到本场对局，立直确认，一发准备！(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "一顆超級智慧的質子電腦已經發射到本場對局，立直確認，一發準備！(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "ただいま最先端量子コンピューターが本対局に向けて発射されました。速やかに立直一発に備えてください。",
-      "en": "A super intelligent quantum computer has entered the battlefield, Riichi confirmed, Ippatsu ready to go!(Event limited, will be unobtainable after the end of event)",
+      "en": "A super intelligent quantum computer has entered the battlefield, Riichi confirmed, Ippatsu ready to go! (Event limited, will be unobtainable after the end of event)",
       "kr": "엄청난 지능의 컴퓨터가 이번 대국에 발사되었습니다, 즉시 확인, 준비 완료!"
     }
   },
@@ -9473,7 +9473,7 @@
       "chs": "忍法，宣战之术！(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "忍法，宣戰之術！(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "忍法！逃げと見せかけて攻めの術！",
-      "en": "Ninpo, the war-declaring technique!(Event limited, will be unobtainable after the end of event)",
+      "en": "Ninpo, the war-declaring technique! (Event limited, will be unobtainable after the end of event)",
       "kr": "인법, 전쟁 선포의 기술!"
     }
   },
@@ -14072,7 +14072,7 @@
       "chs": "立直棒-仿生喵",
       "chs_t": "立直棒-仿生喵",
       "jp": "サイバーネコの立直棒",
-      "en": "Richi Bet - Bionic Kitten",
+      "en": "Riichi Bet - Bionic Kitten",
       "kr": "사이버네코 리치봉"
     },
     "desc_func": {
@@ -14124,7 +14124,7 @@
       "chs": "立直棒-夹心猫团子",
       "chs_t": "立直棒-夾心貓團子",
       "jp": "猫団子の立直棒",
-      "en": "Richi Bet - Cat Dango with Filling",
+      "en": "Riichi Bet - Cat Dango with Filling",
       "kr": "고양이 당고 리치봉"
     },
     "desc_func": {
@@ -14710,7 +14710,7 @@
       "chs": "带来快乐的水，用它立直也一定能带来快乐。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "帶來快樂的水，用它立直也一定能帶來快樂。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "笑顔をもたらす炭酸飲料で立直すれば、相手にもきっと笑顔を分け与えられるはず！",
-      "en": "The drink of happiness. Declaring Riichi with it will surely bring happiness as well.(Event limited, will be unobtainable after the end of event)",
+      "en": "The drink of happiness. Declaring Riichi with it will surely bring happiness as well. (Event limited, will be unobtainable after the end of event)",
       "kr": "즐거움을 주는 물, 이걸로 리치하면 반드시 즐거울 것이다."
     }
   },
@@ -14762,7 +14762,7 @@
       "chs": "岚星记录麻将秘技的卷轴，字很小需要使用放大镜。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "嵐星記錄麻將秘技的卷軸，字很小需要使用放大鏡。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "嵐星が「麻雀の奥義」を記録するのに使う巻物。とても細かい字で、虫眼鏡が無いと読めない。",
-      "en": "A scroll Ransei uses to record secret mahjong techniques. The letters are very small, reading requires a magnifying glass.(Event limited, will be unobtainable after the end of event)",
+      "en": "A scroll Ransei uses to record secret mahjong techniques. The letters are very small, reading requires a magnifying glass. (Event limited, will be unobtainable after the end of event)",
       "kr": "란세이의 마작 비밀 기술이 적힌 두루마리. 글씨가 작아 돋보기로 봐야한다."
     }
   },
@@ -15008,7 +15008,7 @@
       "chs": "立直棒-棒球英杰",
       "chs_t": "立直棒-棒球英傑",
       "jp": "球児の立直棒",
-      "en": "Riichi Bet - Baseball Champrion",
+      "en": "Riichi Bet - Baseball Champion",
       "kr": "야구 챔피언 리치봉"
     },
     "desc_func": {
@@ -16589,7 +16589,7 @@
       "chs": "白雪皑皑的夜晚，快来堆雪人吧！(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "白雪皚皚的夜晚，快來堆雪人吧！(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "雪が降り積もるこんな夜に、一緒に雪だるま作ろう？",
-      "en": "Let’s make a snowman on this snowy night! (Event limited, will be unobtainable after the end of event)",
+      "en": "Let's make a snowman on this snowy night! (Event limited, will be unobtainable after the end of event)",
       "kr": "이렇게 눈 내리는 밤에는, 함께 눈사람 만들지 않을래?"
     }
   },
@@ -18052,7 +18052,7 @@
       "chs": "杀机隐于静寂当中。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "殺機隱於靜寂當中。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "静寂の中に潜みし殺意。",
-      "en": "The killing intent disguises itself in the tranquility.(Event limited, will be unobtainable after the end of event)",
+      "en": "The killing intent disguises itself in the tranquility. (Event limited, will be unobtainable after the end of event)",
       "kr": "고요 속에 살기를 감추다."
     }
   },
@@ -18300,7 +18300,7 @@
       "chs": "锦绣梦",
       "chs_t": "錦繡夢",
       "jp": "『錦繍の夢』",
-      "en": "\"Splendid Dreams\"",
+      "en": "Splendid Dreams",
       "kr": "찬란한 꿈"
     },
     "desc_func": {
@@ -18366,7 +18366,7 @@
       "chs": "“每年神社庭院里的春樱绽开时，都会有很多人来给一姬送好吃的，这是为什么呢？喵~”",
       "chs_t": "「每年神社庭院裡的春櫻綻開時，都會有很多人來給一姬送好吃的，這是為什麼呢？喵~」",
       "jp": "毎年神社の桜が咲く頃になると、人がいっぱいきて美味しい物をくれるにゃ！どうしてかにゃ？",
-      "en": "Every year when sakura blossoms, people will visit the shrine to offer Ichihime their delicious foods. What’s all that about? Nyaa~",
+      "en": "Every year when sakura blossoms, people will visit the shrine to offer Ichihime their delicious foods. What's all that about? Nyaa~",
       "kr": "매년 신사의 벚꽃이 필 무렵이 되면, 사람들이 잔뜩 와서 맛있는 걸 준다냥! 왜 그런 걸까냥?"
     }
   },
@@ -23139,7 +23139,12 @@
     "accessinfo": null,
     "func": null,
     "iargs": [
-      261101
+      261101,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "sargs": [],
     "can_sell": null,
@@ -23161,7 +23166,7 @@
       "chs_t": "點選倉庫-插畫更換",
       "jp": "倉庫・イラストで設定できる",
       "en": "Tap Items - Illustration to equip.",
-      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
     },
     "desc": {
       "chs": "葬送的芙莉莲 X 雀魂 联动纪念插图",
@@ -23193,7 +23198,12 @@
     "accessinfo": null,
     "func": null,
     "iargs": [
-      261102
+      261102,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "sargs": [],
     "can_sell": null,
@@ -23215,7 +23225,7 @@
       "chs_t": "點選倉庫-插畫更換",
       "jp": "倉庫・イラストで設定できる",
       "en": "Tap Items - Illustration to equip.",
-      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
     },
     "desc": {
       "chs": "葬送的芙莉莲 X 雀魂 联动纪念插图",
@@ -23230,6 +23240,124 @@
       "jp": "2026/12/09 5:59 まで",
       "en": "2026-12-08 14:00:00 (UTC-7)",
       "kr": "2026.12.09 06:00(GMT+9)"
+    }
+  },
+  {
+    "id": 307299,
+    "sort": 15099,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/loading_cg/261201/thumb/261201_thumb.jpg",
+    "icon_transparent": null,
+    "category": 8,
+    "type": 12,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      261201,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2027-01-13 05:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "纸间奇境-2026",
+      "chs_t": "紙間奇境-2026",
+      "jp": "絵本の中のワンダーランド -2026",
+      "en": "A Kingdom Tucked Away (2026)",
+      "kr": "동화 속 왕국-2026"
+    },
+    "desc_func": {
+      "chs": "点击仓库-插画更换",
+      "chs_t": "點選倉庫-插畫更換",
+      "jp": "倉庫・イラストで設定できる",
+      "en": "Tap Items - Illustration to equip.",
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "嘘——轻轻翻开这本神奇的故事书，沉睡的奇妙世界便苏醒啦！",
+      "chs_t": "噓——輕輕翻開這本神奇的故事書，沉睡的奇妙世界便甦醒啦！",
+      "jp": "不思議な絵本を開けば、物語の世界が目を覚ます！",
+      "en": "Open the book, and snow begins to fall. Fairy lights twinkle among the firs as a sleepy castle lights up, window by window.",
+      "kr": "쉿! 신비한 동화책을 살며시 펼치자, 잠들어 있던 환상의 세계가 깨어났다!"
+    },
+    "expire_desc": {
+      "chs": "2027-01-13 05:00:00",
+      "chs_t": "2027-01-13 05:00:00",
+      "jp": "2027/01/13 5:59 まで",
+      "en": "2027-01-12 14:00:00 (UTC-7)",
+      "kr": "2027.01.13 06:00(GMT+9)"
+    }
+  },
+  {
+    "id": 307300,
+    "sort": 15100,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/loading_cg/261202/thumb/261202_thumb.jpg",
+    "icon_transparent": null,
+    "category": 8,
+    "type": 12,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      261202,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2027-01-13 05:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "暖意悠时-2026",
+      "chs_t": "暖意悠時-2026",
+      "jp": "ぬくもりのひととき -2026",
+      "en": "Blossom Springs (2026)",
+      "kr": "따뜻함이 흐르는 때-2026"
+    },
+    "desc_func": {
+      "chs": "点击仓库-插画更换",
+      "chs_t": "點選倉庫-插畫更換",
+      "jp": "倉庫・イラストで設定できる",
+      "en": "Tap Items - Illustration to equip.",
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "花瓣纷飞，泉水潺潺，一池暖意间，藏着少女说不完的悄悄话。",
+      "chs_t": "花瓣紛飛，泉水潺潺，一池暖意間，藏著少女說不完的悄悄話。",
+      "jp": "舞う花びら、沸き出でる温泉。湯けむりの中で聞こえてくるのは、少女たちの内緒話。",
+      "en": "Warm water, floating petals, and secrets that stay between friends.",
+      "kr": "물이 졸졸 흐르고 꽃잎이 흩날리는 따스한 연못 안에 소녀들의 끝나지 않는 속삭임이 담겨 있다."
+    },
+    "expire_desc": {
+      "chs": "2027-01-13 05:00:00",
+      "chs_t": "2027-01-13 05:00:00",
+      "jp": "2026/01/13 5:59 まで",
+      "en": "2027-01-12 14:00:00 (UTC-7)",
+      "kr": "2027.01.13 06:00(GMT+9)"
     }
   },
   {
@@ -28239,7 +28367,12 @@
     "accessinfo": null,
     "func": null,
     "iargs": [
-      261101
+      261101,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "sargs": [],
     "can_sell": null,
@@ -28261,7 +28394,7 @@
       "chs_t": "點選倉庫-插畫更換",
       "jp": "倉庫・イラストで設定できる",
       "en": "Tap Items - Illustration to equip.",
-      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
     },
     "desc": {
       "chs": "葬送的芙莉莲 X 雀魂 联动纪念插图",
@@ -28286,7 +28419,12 @@
     "accessinfo": null,
     "func": null,
     "iargs": [
-      261102
+      261102,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "sargs": [],
     "can_sell": null,
@@ -28308,7 +28446,7 @@
       "chs_t": "點選倉庫-插畫更換",
       "jp": "倉庫・イラストで設定できる",
       "en": "Tap Items - Illustration to equip.",
-      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
     },
     "desc": {
       "chs": "葬送的芙莉莲 X 雀魂 联动纪念插图",
@@ -28316,6 +28454,110 @@
       "jp": "『葬送のフリーレン × 雀魂コラボ』イベント記念イラスト。",
       "en": "Frieren: Beyond Journey's End × Mahjong Soul Collab Commemoration",
       "kr": "[작혼 X 장송의 프리렌] 콜라보 기념 일러스트"
+    }
+  },
+  {
+    "id": 307499,
+    "sort": 15099,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/loading_cg/261201/thumb/261201_thumb.jpg",
+    "icon_transparent": null,
+    "category": 8,
+    "type": 12,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      261201,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "纸间奇境-2026",
+      "chs_t": "紙間奇境-2026",
+      "jp": "絵本の中のワンダーランド -2026",
+      "en": "A Kingdom Tucked Away (2026)",
+      "kr": "동화 속 왕국-2026"
+    },
+    "desc_func": {
+      "chs": "点击仓库-插画更换",
+      "chs_t": "點選倉庫-插畫更換",
+      "jp": "倉庫・イラストで設定できる",
+      "en": "Tap Items - Illustration to equip.",
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "嘘——轻轻翻开这本神奇的故事书，沉睡的奇妙世界便苏醒啦！",
+      "chs_t": "噓——輕輕翻開這本神奇的故事書，沉睡的奇妙世界便甦醒啦！",
+      "jp": "不思議な絵本を開けば、物語の世界が目を覚ます！",
+      "en": "Open the book, and snow begins to fall. Fairy lights twinkle among the firs as a sleepy castle lights up, window by window.",
+      "kr": "쉿! 신비한 동화책을 살며시 펼치자, 잠들어 있던 환상의 세계가 깨어났다!"
+    }
+  },
+  {
+    "id": 307500,
+    "sort": 15100,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/loading_cg/261202/thumb/261202_thumb.jpg",
+    "icon_transparent": null,
+    "category": 8,
+    "type": 12,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      261202,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "暖意悠时-2026",
+      "chs_t": "暖意悠時-2026",
+      "jp": "ぬくもりのひととき -2026",
+      "en": "Blossom Springs (2026)",
+      "kr": "따뜻함이 흐르는 때-2026"
+    },
+    "desc_func": {
+      "chs": "点击仓库-插画更换",
+      "chs_t": "點選倉庫-插畫更換",
+      "jp": "倉庫・イラストで設定できる",
+      "en": "Tap Items - Illustration to equip.",
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "花瓣纷飞，泉水潺潺，一池暖意间，藏着少女说不完的悄悄话。",
+      "chs_t": "花瓣紛飛，泉水潺潺，一池暖意間，藏著少女說不完的悄悄話。",
+      "jp": "舞う花びら、沸き出でる温泉。湯けむりの中で聞こえてくるのは、少女たちの内緒話。",
+      "en": "Warm water, floating petals, and secrets that stay between friends.",
+      "kr": "물이 졸졸 흐르고 꽃잎이 흩날리는 따스한 연못 안에 소녀들의 끝나지 않는 속삭임이 담겨 있다."
     }
   },
   {
@@ -32924,7 +33166,7 @@
     "sort": 20023,
     "name_chs_t2": null,
     "desc_chs_t2": null,
-    "icon": "extendRes/items/activity/unused/touzi.jpg",
+    "icon": "ui/activity/extend/26dongri/main/pic_scattered/touzi.jpg",
     "icon_transparent": null,
     "category": 6,
     "type": null,
@@ -32953,8 +33195,8 @@
       "chs": "骰子",
       "chs_t": "骰子",
       "jp": "サイコロ",
-      "en": "Normal Dice",
-      "kr": "주사위"
+      "en": "Standard Die",
+      "kr": "일반 주사위"
     },
     "desc_func": {
       "chs": "活动限定道具",
@@ -32976,7 +33218,7 @@
     "sort": 20024,
     "name_chs_t2": null,
     "desc_chs_t2": null,
-    "icon": "extendRes/items/activity/unused/yaokongtouzi.jpg",
+    "icon": "ui/activity/extend/26dongri/main/pic_scattered/yaokongtouzi.jpg",
     "icon_transparent": null,
     "category": 6,
     "type": null,
@@ -33005,7 +33247,7 @@
       "chs": "遥控骰子",
       "chs_t": "遙控骰子",
       "jp": "遠隔操作サイコロ",
-      "en": "Controlled Dice",
+      "en": "Choice Die",
       "kr": "확정 주사위"
     },
     "desc_func": {
@@ -35827,7 +36069,7 @@
       "chs": "一姬春节表情(限时)",
       "chs_t": "一姬春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：一姫",
-      "en": "Ichihime Spring Festival Emoji (Limited-time)",
+      "en": "Ichihime Spring Festival Emoji (limited-time)",
       "kr": "이치히메 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -35879,7 +36121,7 @@
       "chs": "美树春节表情(限时)",
       "chs_t": "美樹春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：美樹",
-      "en": "Miki Spring Festival Emoji (Limited-time)",
+      "en": "Miki Spring Festival Emoji (limited-time)",
       "kr": "미키 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -35931,7 +36173,7 @@
       "chs": "千织春节表情(限时)",
       "chs_t": "千織春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：千織",
-      "en": "Chiori Spring Festival Emoji (Limited-time)",
+      "en": "Chiori Spring Festival Emoji (limited-time)",
       "kr": "치오리 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -35983,7 +36225,7 @@
       "chs": "相原舞春节表情(限时)",
       "chs_t": "相原舞春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：相原舞",
-      "en": "Mai Aihara Spring Festival Emoji (Limited-time)",
+      "en": "Mai Aihara Spring Festival Emoji (limited-time)",
       "kr": "마이 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -36035,7 +36277,7 @@
       "chs": "佳奈春节表情(限时)",
       "chs_t": "佳奈春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：佳奈",
-      "en": "Kana Spring Festival Emoji (Limited-time)",
+      "en": "Kana Spring Festival Emoji (limited-time)",
       "kr": "카나 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -36087,7 +36329,7 @@
       "chs": "抚子春节表情(限时)",
       "chs_t": "撫子春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：撫子",
-      "en": "Nadeshiko Spring Festival Emoji (Limited-time)",
+      "en": "Nadeshiko Spring Festival Emoji (limited-time)",
       "kr": "나데시코 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -36139,7 +36381,7 @@
       "chs": "唯春节表情(限时)",
       "chs_t": "唯春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：唯",
-      "en": "Yui Spring Festival Emoji (Limited-time)",
+      "en": "Yui Spring Festival Emoji (limited-time)",
       "kr": "유이 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -36191,7 +36433,7 @@
       "chs": "璃雨春节表情(限时)",
       "chs_t": "璃雨春節表情(限時)",
       "jp": "【期間限定】春節スタンプ：璃雨",
-      "en": "Riu Spring Festival Emoji (Limited-time)",
+      "en": "Riu Spring Festival Emoji (limited-time)",
       "kr": "리우 봄 축제 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -38422,7 +38664,7 @@
       "chs": "喵喵礼花炮（限时表情）",
       "chs_t": "喵喵禮花炮（限時表情）",
       "jp": "【期間限定】ニャンニャン花火",
-      "en": "Firework Emoji (Limited-time)",
+      "en": "Firework Emoji (limited-time)",
       "kr": "냥냥폭죽 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -38474,7 +38716,7 @@
       "chs": "喵喵礼花炮",
       "chs_t": "喵喵禮花炮",
       "jp": "【期間限定】ニャンニャン花火",
-      "en": "Firework Emoji (Limited-time)",
+      "en": "Firework Emoji (limited-time)",
       "kr": "냥냥폭죽 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -38526,7 +38768,7 @@
       "chs": "萨普莱斯",
       "chs_t": "薩普萊斯",
       "jp": "【期間限定】さぷらいずぅ！",
-      "en": "SURPRISE Emoji(Limited-time)",
+      "en": "SURPRISE Emoji (limited-time)",
       "kr": "서프라이즈 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -38578,7 +38820,7 @@
       "chs": "喵喵礼花炮",
       "chs_t": "喵喵禮花炮",
       "jp": "【期間限定】ニャンニャン花火",
-      "en": "Firework Emoji (Limited-time)",
+      "en": "Firework Emoji (limited-time)",
       "kr": "냥냥폭죽 스탬프 (기간 한정)"
     },
     "desc_func": {
@@ -39026,7 +39268,7 @@
       "chs": "处变不惊",
       "chs_t": "處變不驚",
       "jp": "『千変不動』",
-      "en": "\"Immovable Calm\"",
+      "en": "Immovable Calm",
       "kr": "고요"
     },
     "desc_func": {
@@ -39040,7 +39282,7 @@
       "chs": "立直音乐 处变不惊。以不变应万变，即是立直的本意。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "立直音樂 處變不驚。以不變應萬變，即是立直的本意。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "不変をもって万変に応ず、これぞ立直の極意。",
-      "en": "Respond to change with constancy, that's the true spirit of Riichi.(Event limited, will be unobtainable after the end of event)",
+      "en": "Respond to change with constancy, that's the true spirit of Riichi. (Event limited, will be unobtainable after the end of event)",
       "kr": "불변으로 변화를 대하는 것, 그것이 리치의 근본.(이벤트 기간 중에만 획득 가능)"
     }
   },
@@ -39080,7 +39322,7 @@
       "chs": "舞之序曲",
       "chs_t": "舞之序曲",
       "jp": "『蝶の舞のための序曲』",
-      "en": "\"Dancing Overture\"",
+      "en": "Dancing Overture",
       "kr": "춤의 서곡"
     },
     "desc_func": {
@@ -39134,7 +39376,7 @@
       "chs": "势如破竹",
       "chs_t": "勢如破竹",
       "jp": "『破竹の勢い』",
-      "en": "\"Like Splitting Bamboo\"",
+      "en": "Like Splitting Bamboo",
       "kr": "파죽지세"
     },
     "desc_func": {
@@ -39242,7 +39484,7 @@
       "chs": "名扬四海",
       "chs_t": "名揚四海",
       "jp": "『四海巧名』",
-      "en": "\"Acclaimed Far and Wide\"",
+      "en": "Acclaimed Far and Wide",
       "kr": "명진사해"
     },
     "desc_func": {
@@ -39416,7 +39658,7 @@
       "chs": "弱者，注定会放铳，多吃糖也不会改变。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "弱者，註定會放銃，多吃糖也不會改變。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "つまりこれは…ジャック・オー・いたずら？",
-      "en": "The weak are destined to deal in, regardless of how much candy they consume.(Event limited, will be unobtainable after the end of event)",
+      "en": "The weak are destined to deal in, regardless of how much candy they consume. (Event limited, will be unobtainable after the end of event)",
       "kr": "약자는 쏘이기 마련. 사탕을 많이 먹어도 이건 변하지 않는다."
     }
   },
@@ -39468,7 +39710,7 @@
       "chs": "从这一刻开始，一切由我主宰。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "從這一刻開始，一切由我主宰。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "これより、全ては我に従え。",
-      "en": "From this moment on, the game is mine.(Event limited, will be unobtainable after the end of event)",
+      "en": "From this moment on, the game is mine. (Event limited, will be unobtainable after the end of event)",
       "kr": "이 순간부터 모든 건 내가 주관한다.(이벤트 기간 중에만 획득 가능)"
     }
   },
@@ -39884,7 +40126,7 @@
       "chs": "在确认猎物无法逃脱后，深海的顶级掠食者露出自己的利齿……(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "在確認獵物無法逃脫後，深海的頂級掠食者露出自己的利齒……(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "狙いを定め、海の王は牙を剥く。",
-      "en": "Once the prey is cornered, the deep's ultimate hunter reveals its deadly grin.(Event limited, will be unobtainable after the end of event)",
+      "en": "Once the prey is cornered, the deep's ultimate hunter reveals its deadly grin. (Event limited, will be unobtainable after the end of event)",
       "kr": "사냥감이 도망칠 수 없다는 것을 확인한 뒤, 심해의 포식자는 이빨을 드러냈다."
     }
   },
@@ -39936,7 +40178,7 @@
       "chs": "两笔染牌山，一点破玄机。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "兩筆染牌山，一點破玄機。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "二筆にて牌山を染め、一点にて奸計を破る。",
-      "en": "Two strokes darken the wall; one dot shatters the seal.(Event limited, will be unobtainable after the end of event)",
+      "en": "Two strokes darken the wall; one dot shatters the seal. (Event limited, will be unobtainable after the end of event)",
       "kr": "두 획으로 흐름을 잡고, 한 점으로 승부를 낸다."
     }
   },
@@ -39988,7 +40230,7 @@
       "chs": "双鲤报喜，金鳞呈祥。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "雙鯉報喜，金鱗呈祥。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "河泳ぐ かくもめでたき 金の鯉 跳ねて告ぐるは 勝利の報せ",
-      "en": "As twin koi leap in a flash of gold, good fortune appears.(Event limited, will be unobtainable after the end of event)",
+      "en": "As twin koi leap in a flash of gold, good fortune appears. (Event limited, will be unobtainable after the end of event)",
       "kr": "황금 비단잉어 한 쌍이 기쁨을 전하고, 행운을 가져다 준다."
     }
   },
@@ -40149,6 +40391,58 @@
     }
   },
   {
+    "id": 30520016,
+    "sort": 3043,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/effect_hupai/ron_26dongri/pic/ron_26dongri.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 1,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      302003,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "和牌-星至一瞬",
+      "chs_t": "和牌-星至一瞬",
+      "jp": "和了演出：星の瞬き",
+      "en": "Winning - Cue the Starlight",
+      "kr": "화료 연출: 별이 닿는 순간"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "装飾で設定することで、和了時の演出を変更できる。（イベント期間限定。期間終了後は入手できなくなります。）",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 화료 연출을 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "璀璨星辰自天际降临，这一瞬，便是你胜利的高光时刻！(当期活动限定，活动结束后将从卡池中下架)",
+      "chs_t": "璀璨星辰自天際降臨，這一瞬，便是你勝利的高光時刻！(當期活動限定，活動結束後將從卡池中下架)",
+      "jp": "煌めく星々が、空から舞い降りる……\n今こそ、最も輝く瞬間！",
+      "en": "Who needs a spotlight when you've got this much sparkle?",
+      "kr": "찬란한 별들이 하늘에서 강림한다. 그 순간, 당신의 승리가 가장 빛나는 때이다."
+    }
+  },
+  {
     "id": 30530001,
     "sort": 4028,
     "name_chs_t2": null,
@@ -40196,7 +40490,7 @@
       "chs": "牌桌上的灭亡之路，有时候短得超乎想象。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "牌桌上的滅亡之路，有時候短得超乎想像。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "一局の終わりは、時に想像以上に早く訪れる。",
-      "en": "The path of doom on the mahjong table is sometimes shorter than one imagines.(Event limited, will be unobtainable after the end of event)",
+      "en": "The path of doom on the mahjong table is sometimes shorter than one imagines. (Event limited, will be unobtainable after the end of event)",
       "kr": "작탁 위 멸망의 길은 때때로 상상보다 훨씬 짧기도 하다."
     }
   },
@@ -40248,7 +40542,7 @@
       "chs": "谨以此牌，赠你满目星河。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "謹以此牌，贈你滿目星河。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "この牌で君に銀河をプレゼント。",
-      "en": "With this tile, I gift you a galaxy of stars.(Event limited, will be unobtainable after the end of event)",
+      "en": "With this tile, I gift you a galaxy of stars. (Event limited, will be unobtainable after the end of event)",
       "kr": "이 패로 당신 눈에 은하수가 가득 담긴다.(이벤트 기간 중에만 획득 가능)"
     }
   },
@@ -40664,7 +40958,7 @@
       "chs": "看到鱼鳍的那一刻，胜负已分！(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "看到魚鰭的那一刻，勝負已分！(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "背ビレが目に入った時から、既に勝負はついていた。",
-      "en": "See that fin? The fight's already over.(Event limited, will be unobtainable after the end of event)",
+      "en": "See that fin? The fight's already over. (Event limited, will be unobtainable after the end of event)",
       "kr": "그 지느러미를 본 순간, 승부는 이미 결정됐다!"
     }
   },
@@ -40716,7 +41010,7 @@
       "chs": "笔走龙蛇动，墨涌风云生。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "筆走龍蛇動，墨湧風雲生。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "筆走りて龍蛇舞い、墨湧きて風雲生ず。",
-      "en": "The brush leaps, and ink storms to life.(Event limited, will be unobtainable after the end of event)",
+      "en": "The brush leaps, and ink storms to life. (Event limited, will be unobtainable after the end of event)",
       "kr": "기세 있는 붓놀림에, 강렬한 기운이 펼쳐진다."
     }
   },
@@ -40768,7 +41062,7 @@
       "chs": "荷间双鲤戏清涟，牌局佳势已当前。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "荷間雙鯉戲清漣，牌局佳勢已當前。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "はちす揺れ 波と戯る 錦鯉 登り行けるは 勝利の兆し",
-      "en": "As twin koi play in a clear lotus pond, victory draws near.(Event limited, will be unobtainable after the end of event)",
+      "en": "As twin koi play in a clear lotus pond, victory draws near. (Event limited, will be unobtainable after the end of event)",
       "kr": "연꽃 사이로 비단잉어 한 쌍이 장난스럽게 유영하고, 국의 형세는 이미 청명하다."
     }
   },
@@ -40926,6 +41220,58 @@
       "jp": "綺麗な色は、攻撃の手段にもなるぞ！",
       "en": "A little color is all it takes to make this hand pop.(Event limited, will be unobtainable after the end of event)",
       "kr": "찬란하고 아름다운 색은 때때로 공격 수단이 될 수 있다!"
+    }
+  },
+  {
+    "id": 30530016,
+    "sort": 4043,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/effect_lizhi/effect_liqi_26dongri/pic/effect_liqi_26dongri.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 2,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      302003,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "立直-破空星芒",
+      "chs_t": "立直-破空星芒",
+      "jp": "立直演出：空を駆ける光",
+      "en": "Riichi - Make a Wish",
+      "kr": "리치 연출: 하늘을 가르는 별빛"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "装飾で設定することで、立直時の演出を変更できる。（イベント期間限定。期間終了後は入手できなくなります。）",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 리치 연출을 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "银白星芒划破夜空，将为你的胜利开路！(当期活动限定，活动结束后将从卡池中下架)",
+      "chs_t": "銀白星芒劃破夜空，將為你的勝利開路！(當期活動限定，活動結束後將從卡池中下架)",
+      "jp": "白銀の光が夜空を駆け、勝利への道を切り開く！",
+      "en": "Catch that silver streak before it disappears into the night.",
+      "kr": "하얗게 빛나는 별빛이 밤하늘을 가르며, 승리를 향한 길을 열어준다!"
     }
   },
   {
@@ -43761,6 +44107,235 @@
       "jp": "2027年10月1日まで",
       "en": "2027年10月1日まで",
       "kr": "2027年10月1日まで"
+    }
+  },
+  {
+    "id": 30550050,
+    "sort": 5096,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/head_frame/headframe_26dongri/pic/headframe_26dongri.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 5,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      302003,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": 1,
+    "database_cache": null,
+    "name": {
+      "chs": "头像框-圣诞绒帽",
+      "chs_t": "頭像框-聖誕絨帽",
+      "jp": "聖誕祭のフレーム",
+      "en": "Portrait Frame - Santa's Cozy Hat",
+      "kr": "프로필 테두리 - 산타 털모자"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "装飾で設定することで、アイコンフレームを変更できる。",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 프로필 테두리 변경 가능."
+    },
+    "desc": {
+      "chs": "叮叮当，叮叮当！冬日的祝福已送达～(当期活动限定，活动结束后将从卡池中下架)",
+      "chs_t": "叮叮當，叮叮當！ 冬日的祝福已送達~(當期活動限定，活動結束後將從卡池中下架)",
+      "jp": "リンリンリン！\n冬の祝福のお届けで〜す！",
+      "en": "All the perks of the hat. None of the chimney duty.",
+      "kr": "딸랑, 딸랑! 겨울의 축복이 전해진다~"
+    }
+  },
+  {
+    "id": 30550051,
+    "sort": 5097,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/head_frame/headframe_sxz/pic/headframe_sxz.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 5,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-24 15:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "Limited Portrait Frame",
+      "chs_t": "Limited Portrait Frame",
+      "jp": "Limited Portrait Frame",
+      "en": "Limited Portrait Frame",
+      "kr": "Limited Portrait Frame"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "Awarded to the finalists of the official Mahjong Soul Catfood Bowl tournament. (Expires in 1 year)",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 프로필 테두리 변경 가능.(유효기간 1년)"
+    },
+    "desc": {
+      "chs": "Awarded to the finalists of the official Mahjong Soul Catfood Bowl tournament. (Expires in 1 year)",
+      "chs_t": "Awarded to the finalists of the official Mahjong Soul Catfood Bowl tournament. (Expires in 1 year)",
+      "jp": "Awarded to the finalists of the official Mahjong Soul Catfood Bowl tournament. (Expires in 1 year)",
+      "en": "Awarded to the finalists of the official Mahjong Soul Catfood Bowl tournament. (Expires in 1 year)",
+      "kr": "Awarded to the finalists of the official Mahjong Soul Catfood Bowl tournament. (Expires in 1 year)"
+    },
+    "expire_desc": {
+      "chs": "2028-01-24 00:00:00",
+      "chs_t": "2028-01-24 00:00:00",
+      "jp": "2028-01-24 00:00:00",
+      "en": "2028-01-24 00:00:00",
+      "kr": "2028-01-24 00:00:00"
+    }
+  },
+  {
+    "id": 30550052,
+    "sort": 5098,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/head_frame/headframe_sxz/pic/headframe_sxz.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 5,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-23 23:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "프로필 테두리 - MKC 2027",
+      "chs_t": "프로필 테두리 - MKC 2027",
+      "jp": "프로필 테두리 - MKC 2027",
+      "en": "프로필 테두리 - MKC 2027",
+      "kr": "프로필 테두리 - MKC 2027"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "MKC 2027 대회 결승전 진출자 전용 테두리 (유효기간 1년).",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 프로필 테두리 변경 가능."
+    },
+    "desc": {
+      "chs": "MKC 2027 대회 결승전 진출자 전용 테두리 (유효기간 1년).",
+      "chs_t": "MKC 2027 대회 결승전 진출자 전용 테두리 (유효기간 1년).",
+      "jp": "",
+      "en": "MKC 2027 대회 결승전 진출자 전용 테두리 (유효기간 1년).",
+      "kr": "MKC 2027 대회 결승전 진출자 전용 테두리 (유효기간 1년)."
+    },
+    "expire_desc": {
+      "chs": "2028-01-24 00:00:00",
+      "chs_t": "2028-01-24 00:00:00",
+      "jp": "2028-01-24 00:00:00",
+      "en": "2028-01-24 00:00:00",
+      "kr": "2028-01-24 00:00:00"
+    }
+  },
+  {
+    "id": 30550054,
+    "sort": 5100,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/head_frame/headframe_sxz/pic/headframe_sxz.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 5,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-01 05:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "头像框-四象战",
+      "chs_t": "頭像框-四象戰",
+      "jp": "四象を翔ける者",
+      "en": "Limited Portrait Frame",
+      "kr": "프로필 테두리 - 사상전"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "年に四回行われる四象戦の優勝者のみが使用できるフレーム",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 프로필 테두리 변경 가능.(유효기간 1년)"
+    },
+    "desc": {
+      "chs": "头像框-四象战",
+      "chs_t": "頭像框-四象戰",
+      "jp": "",
+      "en": "A reward for Mahjong Soul official Catfood Bowl tournament winner. (Expires in 1 year)",
+      "kr": "사상전 우승자 전용 테두리."
+    },
+    "expire_desc": {
+      "chs": "2028年1月1日まで",
+      "chs_t": "2028年1月1日まで",
+      "jp": "2028年1月1日まで",
+      "en": "2028年1月1日まで",
+      "kr": "2028年1月1日まで"
     }
   },
   {
@@ -47561,7 +48136,7 @@
   },
   {
     "id": 30557076,
-    "sort": 6095,
+    "sort": 6098,
     "name_chs_t2": null,
     "desc_chs_t2": null,
     "icon": "deco/title/25jingubei/pic/25jingubei_item.jpg",
@@ -47696,7 +48271,7 @@
   },
   {
     "id": 30557079,
-    "sort": 6096,
+    "sort": 6101,
     "name_chs_t2": null,
     "desc_chs_t2": null,
     "icon": "deco/title/26mjqnw2/pic/26mjqnw2_item.jpg",
@@ -47748,7 +48323,7 @@
   },
   {
     "id": 30557080,
-    "sort": 6097,
+    "sort": 6102,
     "name_chs_t2": null,
     "desc_chs_t2": null,
     "icon": "deco/title/26syzqz/pic/26syzqz_item.jpg",
@@ -47800,7 +48375,7 @@
   },
   {
     "id": 30557081,
-    "sort": 6098,
+    "sort": 6103,
     "name_chs_t2": null,
     "desc_chs_t2": null,
     "icon": "deco/title/2301hfz/pic/2301hfz_item.jpg",
@@ -47852,7 +48427,7 @@
   },
   {
     "id": 30557082,
-    "sort": 6099,
+    "sort": 6104,
     "name_chs_t2": null,
     "desc_chs_t2": null,
     "icon": "deco/title/26million/pic/26million_item.jpg",
@@ -47903,6 +48478,266 @@
     }
   },
   {
+    "id": 30557083,
+    "sort": 6105,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/title/25catfoodbowl/pic/25catfoodbowl_item.jpg",
+    "icon_transparent": null,
+    "category": 7,
+    "type": 11,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-24 15:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "Limited Title",
+      "chs_t": "Limited Title",
+      "jp": "Limited Title",
+      "en": "Limited Title",
+      "kr": "Limited Title"
+    },
+    "desc_func": {
+      "chs": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "chs_t": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "jp": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "en": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "kr": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament."
+    },
+    "expire_desc": {
+      "chs": "2028-01-24 00:00:00",
+      "chs_t": "2028-01-24 00:00:00",
+      "jp": "2028-01-24 00:00:00",
+      "en": "2028-01-24 00:00:00",
+      "kr": "2028-01-24 00:00:00"
+    }
+  },
+  {
+    "id": 30557084,
+    "sort": 6106,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/title/27mkc/pic/27mkc_item.jpg",
+    "icon_transparent": null,
+    "category": 7,
+    "type": 11,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-23 23:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "MKC 2027 국사무쌍",
+      "chs_t": "MKC 2027 국사무쌍",
+      "jp": "MKC 2027 국사무쌍",
+      "en": "MKC 2027 국사무쌍",
+      "kr": "MKC 2027 국사무쌍"
+    },
+    "desc_func": {
+      "chs": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "chs_t": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "jp": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "en": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "kr": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)"
+    },
+    "expire_desc": {
+      "chs": "2028-01-24 00:00:00",
+      "chs_t": "2028-01-24 00:00:00",
+      "jp": "2028-01-24 00:00:00",
+      "en": "2028-01-24 00:00:00",
+      "kr": "2028-01-24 00:00:00"
+    }
+  },
+  {
+    "id": 30557085,
+    "sort": 6107,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/title/24sxz4/pic/24sxz4_item.jpg",
+    "icon_transparent": null,
+    "category": 7,
+    "type": 11,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-01 05:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "四象・玄武",
+      "chs_t": "四象・玄武",
+      "jp": "四象・玄武",
+      "en": "四象・玄武",
+      "kr": "四象・玄武"
+    },
+    "desc_func": {
+      "chs": "四象戦冬の陣優勝称号",
+      "chs_t": "四象戦冬の陣優勝称号",
+      "jp": "四象戦冬の陣優勝称号",
+      "en": "四象戦冬の陣優勝称号",
+      "kr": "四象戦冬の陣優勝称号"
+    },
+    "expire_desc": {
+      "chs": "2028年1月1日まで",
+      "chs_t": "2028年1月1日まで",
+      "jp": "2028年1月1日まで",
+      "en": "2028年1月1日まで",
+      "kr": "2028年1月1日まで"
+    }
+  },
+  {
+    "id": 30557086,
+    "sort": 6108,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/title/2306iw/pic/2306iw_item.jpg",
+    "icon_transparent": null,
+    "category": 7,
+    "type": 11,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-01 05:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "雀魂インビ冬将軍",
+      "chs_t": "雀魂インビ冬将軍",
+      "jp": "雀魂インビ冬将軍",
+      "en": "雀魂インビ冬将軍",
+      "kr": "雀魂インビ冬将軍"
+    },
+    "desc_func": {
+      "chs": "雀魂インビテーショナル2026冬優勝記念称号",
+      "chs_t": "雀魂インビテーショナル2026冬優勝記念称号",
+      "jp": "雀魂インビテーショナル2026冬優勝記念称号",
+      "en": "雀魂インビテーショナル2026冬優勝記念称号",
+      "kr": "雀魂インビテーショナル2026冬優勝記念称号"
+    },
+    "expire_desc": {
+      "chs": "2028年1月1日まで",
+      "chs_t": "2028年1月1日まで",
+      "jp": "2028年1月1日まで",
+      "en": "2028年1月1日まで",
+      "kr": "2028年1月1日まで"
+    }
+  },
+  {
+    "id": 30557087,
+    "sort": 6109,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/title/26caihong1/pic/26caihong1_item.jpg",
+    "icon_transparent": null,
+    "category": 7,
+    "type": 11,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2028-01-01 05:00:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "にじLリーグ優勝",
+      "chs_t": "にじLリーグ優勝",
+      "jp": "にじLリーグ優勝",
+      "en": "にじLリーグ優勝",
+      "kr": "にじLリーグ優勝"
+    },
+    "desc_func": {
+      "chs": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "chs_t": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "jp": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "en": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "kr": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号"
+    },
+    "expire_desc": {
+      "chs": "2028年1月1日まで",
+      "chs_t": "2028年1月1日まで",
+      "jp": "2028年1月1日まで",
+      "en": "2028年1月1日まで",
+      "kr": "2028年1月1日まで"
+    }
+  },
+  {
     "id": 30560001,
     "sort": 7028,
     "name_chs_t2": null,
@@ -47950,7 +48785,7 @@
       "chs": "这颗星星，是为你闪烁的。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "這顆星星，是為你閃爍的。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "この星は君のために輝く。",
-      "en": "This star shines for you.(Event limited, will be unobtainable after the end of event)",
+      "en": "This star shines for you. (Event limited, will be unobtainable after the end of event)",
       "kr": "당신을 위해 반짝이는 별."
     }
   },
@@ -48054,7 +48889,7 @@
       "chs": "可爱的小鳄霸不止在服装、唱歌，甚至在麻将领域也有着很高的造诣。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "可愛的小鱷霸不止在服裝、唱歌，甚至在麻將領域也有著很高的造詣。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "幼いワニJr.はワニの王になることを夢見て、麻雀の世界で頭角を現していくのであった。",
-      "en": "The adorable little crook-codile excels not only in fashion and singing but also has a high level of skill in Mahjong.(Event limited, will be unobtainable after the end of event)",
+      "en": "The adorable little crook-codile excels not only in fashion and singing but also has a high level of skill in Mahjong. (Event limited, will be unobtainable after the end of event)",
       "kr": "귀여운 꼬마 악어는 옷, 노래뿐만 아니라 마작까지도 통달했다."
     }
   },
@@ -48314,7 +49149,7 @@
       "chs": "古文明掌管点数的神向你抛出的圣枝。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "古文明掌管點數的神向你拋出的聖枝。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "点数を司る神の象徴である、聖なる木の枝。",
-      "en": "A sacred golden branch, offered by an ancient god of fortune to guide your score.(Event limited, will be unobtainable after the end of event)",
+      "en": "A sacred golden branch, offered by an ancient god of fortune to guide your score. (Event limited, will be unobtainable after the end of event)",
       "kr": "점수를 관장하는 신이 신성한 가지를 건넨다."
     }
   },
@@ -48366,7 +49201,7 @@
       "chs": "不仅光彩夺目，更为神奇的是它不会点燃麻将桌。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "不僅光彩奪目，更為神奇的是它不會點燃麻將桌。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "雀卓を燃やすことのない、安全に楽しめる綺麗な線香花火。",
-      "en": "It's gorgeous, sure. But the truly amazing part? It won't burn the table.(Event limited, will be unobtainable after the end of event)",
+      "en": "It's gorgeous, sure. But the truly amazing part? It won't burn the table. (Event limited, will be unobtainable after the end of event)",
       "kr": "눈부시게 빛나지만, 작탁을 태우진 않는다."
     }
   },
@@ -48418,7 +49253,7 @@
       "chs": "由猫猫赐福的箭矢，祈福费用只需要一个猫罐头。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "由貓貓賜福的箭矢，祈福費用只需要一個貓罐頭。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "猫缶を一缶失う代わりに、猫ちゃんより授かった破魔矢。猫ちゃんの加護あれ～！",
-      "en": "An arrow bestowed with a feline blessing. To invoke its favor, one need only offer a humble can of treats.(Event limited, will be unobtainable after the end of event)",
+      "en": "An arrow bestowed with a feline blessing. To invoke its favor, one need only offer a humble can of treats. (Event limited, will be unobtainable after the end of event)",
       "kr": "고양이의 축복을 받은 화살. 소원의 대가는 통조림 1개다."
     }
   },
@@ -48579,6 +49414,58 @@
     }
   },
   {
+    "id": 30560014,
+    "sort": 7041,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/lizhibang/liqi_26dongri/pic/liqi_26dongri.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": null,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      302003,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "立直棒-星芒秘钥",
+      "chs_t": "立直棒-星芒祕鑰",
+      "jp": "立直棒：群星の鍵",
+      "en": "Riichi Bet - A Twist of Luck",
+      "kr": "별빛 비밀 열쇠 리치봉"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "装飾で設定することで、立直棒を変更できる。（イベント期間限定。期間終了後は入手できなくなります。）",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 리치봉을 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "当秘钥中的星光闪耀，好运也在牌局中悄然汇聚，属于你的胜利之星，正在降临。(当期活动限定，活动结束后将从卡池中下架)",
+      "chs_t": "當祕鑰中的星光閃耀，好運也在牌局中悄然匯聚，屬於你的勝利之星，正在降臨。(當期活動限定，活動結束後將從卡池中下架)",
+      "jp": "鍵に宿った星が瞬けば、幸運も牌へと集まりだす。あれはきっと、あなたを照らす勝利の星。",
+      "en": "Turn the key. Let a little starlight – and good fortune – in.",
+      "kr": "비밀 열쇠 속 별빛이 빛나면, 행운이 대국에 조용히 모여든다. 당신만의 승리의 별이 강림하고 있다."
+    }
+  },
+  {
     "id": 30570001,
     "sort": 8026,
     "name_chs_t2": null,
@@ -48626,7 +49513,7 @@
       "chs": "魂天神社新年限定吉祥物，摆在家里能够有效增加未来一年摸到的宝牌数。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "魂天神社新年限定吉祥物，擺在家裡能夠有效增加未來一年摸到的寶牌數。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "魂天神社の新年限定グッズ。家に置くと一年間のドラ運を著しく改善できるという。",
-      "en": "Mahjong Soul Shrine's New Year-limited mascot. Place it in your home to increase your luck in getting Dora tiles in the next year.(Event limited, will be unobtainable after the end of event)",
+      "en": "Mahjong Soul Shrine's New Year-limited mascot. Place it in your home to increase your luck in getting Dora tiles in the next year. (Event limited, will be unobtainable after the end of event)",
       "kr": "혼천신사 새해 한정 행운의 물건. 집 안에 두면 도라패를 얻을 확률이 올라갈지도 모른다.(이벤트 기간 중에만 획득 가능)"
     }
   },
@@ -51025,7 +51912,7 @@
       "chs": "月辉盈袖邀佳兴，一局清欢好景明。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "月輝盈袖邀佳興，一局清歡好景明。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "烏羽玉の 夜に浮かびし 望月の 影ぞ落ちぬる 牌のまにまに",
-      "en": "Full moon, bright spirits. A game of pure joy, bathed in silver light.(Event limited, will be unobtainable after the end of event)",
+      "en": "Full moon, bright spirits. A game of pure joy, bathed in silver light. (Event limited, will be unobtainable after the end of event)",
       "kr": "소매 가득 달빛이 스며들고, 한 국의 여유에 경치가 환해진다."
     }
   },
@@ -51287,6 +52174,110 @@
       "jp": "官方賽事-高校聯賽",
       "en": "官方賽事-高校聯賽",
       "kr": "官方賽事-高校聯賽"
+    }
+  },
+  {
+    "id": 30580033,
+    "sort": 10052,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/tablecloth/tablecloth_26dongri/pic/tablecloth_26dongri.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 6,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      302003,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "桌布-放松时间",
+      "chs_t": "桌布-放鬆時間",
+      "jp": "リラックスタイムの雀卓",
+      "en": "Tablecloth - Chill Like a Capy",
+      "kr": "작탁: 여유로운 시간"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "装飾で設定することで、雀卓を変更できる。",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 작탁을 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "放松，放松～烦恼正在一点点蒸发中，请耐心等待清零——",
+      "chs_t": "放鬆，放鬆~煩惱正在一點點蒸發中，請耐心等待清零——",
+      "jp": "悩みがすっかり消えちゃうまで、のんびり、ゆったり。",
+      "en": "Capybara, capybara~ No thoughts. No rush. Just a little guy having a little soak.",
+      "kr": "릴렉스, 릴렉스~ 고뇌가 조금씩 증발하고 있으니, 인내심을 가지고 기다려 주세요."
+    }
+  },
+  {
+    "id": 30580034,
+    "sort": 10053,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/tablecloth/tablecloth_27mkc/pic/tablecloth_27mkc.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 6,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "작탁: MKC 2027",
+      "chs_t": "작탁: MKC 2027",
+      "jp": "작탁: MKC 2027",
+      "en": "작탁: MKC 2027",
+      "kr": "작탁: MKC 2027"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "装飾で設定することで、雀卓を変更できる。",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 작탁을 변경 가능."
+    },
+    "desc": {
+      "chs": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+      "chs_t": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+      "jp": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+      "en": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+      "kr": "MKC 2027 대회 라이브 스트리밍 전용 작탁."
     }
   },
   {
@@ -51649,7 +52640,7 @@
       "chs": "伴随着神奇的音乐，美妙的牌局延续了一个又一个夜晚。(当期活动限定，活动结束后将从卡池中下架)",
       "chs_t": "伴隨著神奇的音樂，美妙的牌局延續了一個又一個夜晚。(當期活動限定，活動結束後將從卡池中下架)",
       "jp": "音楽とともに、一つまた一つと対局が夜を越えていく。",
-      "en": "Accompanied by this music, the wonderful games keep on one night after the next.(Event limited, will be unobtainable after the end of event)",
+      "en": "Accompanied by this music, the wonderful games keep on one night after the next. (Event limited, will be unobtainable after the end of event)",
       "kr": "이 신기한 음악을 따라, 미묘한 대국이 한밤 또 한밤 흘러간다."
     }
   },
@@ -52483,6 +53474,58 @@
       "jp": "チューリップが咲く花の海へ飛び込もう。",
       "en": "Wander into a dreamy sea of blooms.",
       "kr": "몽환적인 꽃의 바다로 떠나 보세요."
+    }
+  },
+  {
+    "id": 30700011,
+    "sort": 14022,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/lobby_background/beijing_xinghaibiduan/pic/beijing_xinghaibiduan.jpg",
+    "icon_transparent": null,
+    "category": 5,
+    "type": 8,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "星海彼端",
+      "chs_t": "星海彼端",
+      "jp": "星の海の彼方",
+      "en": "Beyond the Blue",
+      "kr": "은하의 저편"
+    },
+    "desc_func": {
+      "chs": "点击寮舍-装扮更换",
+      "chs_t": "點選宿舍-裝扮更換",
+      "jp": "装飾で設定することで、背景を変更できる。",
+      "en": "Tap Dorm - Decoration to equip.",
+      "kr": "장식품 화면에서 배경을 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "浩瀚星河与无垠大海在夜色中交汇，循着交错的星光望去，似乎能看见遥远银河的另一端。",
+      "chs_t": "浩瀚星河與無垠大海在夜色中交匯，循著交錯的星光望去，似乎能看見遙遠銀河的另一端。",
+      "jp": "果てしない星の海と大海原が夜に溶け合う。光が交差する先に見えるは、遥かな銀河の果て。",
+      "en": "An endless sea. A sky full of stars. You could get wonderfully lost out here.",
+      "kr": "무수한 별들과 무한한 바다가 밤하늘에서 교차하는 곳. 별빛을 따라가다 보면 아득히 먼 은하의 저편이 보이는 듯하다."
     }
   },
   {
@@ -53783,6 +54826,58 @@
       "jp": "「ゆずの守護者」記念イラスト",
       "en": "[Protector of Yuzu] Achievement Commemoration",
       "kr": "[유즈의 수호자] 달성 기념 일러스트"
+    }
+  },
+  {
+    "id": 30740025,
+    "sort": 16025,
+    "name_chs_t2": null,
+    "desc_chs_t2": null,
+    "icon": "deco/loading_cg/CG20000132/thumb/CG20000132_thumb.jpg",
+    "icon_transparent": null,
+    "category": 8,
+    "type": 12,
+    "is_unique": 1,
+    "max_stack": null,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [
+      30740025,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": null,
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "阿南刻的守护者",
+      "chs_t": "阿南刻的守護者",
+      "jp": "アナンケーの守護者",
+      "en": "Protector of Ananke",
+      "kr": "아난케의 수호자"
+    },
+    "desc_func": {
+      "chs": "点击仓库-插画更换",
+      "chs_t": "點選倉庫-插畫更換",
+      "jp": "倉庫・イラストで設定できる",
+      "en": "Tap Items - Illustration to equip.",
+      "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+    },
+    "desc": {
+      "chs": "【阿南刻的守护者】成就纪念插图",
+      "chs_t": "【阿南刻的守護者】成就紀念插圖",
+      "jp": "「アナンケーの守護者」記念イラスト",
+      "en": "[Protector of Ananke] Achievement Commemoration",
+      "kr": "[아난케의 수호자] 달성 기념 일러스트"
     }
   },
   {
@@ -58913,7 +60008,7 @@
   },
   {
     "id": 30900109,
-    "sort": 20180,
+    "sort": 20181,
     "name_chs_t2": null,
     "desc_chs_t2": null,
     "icon": "ui/activity/extend/2611fll/main/pic_scattered/2611fll1.jpg",
@@ -58958,7 +60053,7 @@
   },
   {
     "id": 30900110,
-    "sort": 20181,
+    "sort": 20182,
     "name_chs_t2": null,
     "desc_chs_t2": null,
     "icon": "ui/activity/extend/2611fll/main/pic_scattered/2611fll2.jpg",
@@ -58999,6 +60094,51 @@
       "jp": "水晶玉が望むものを揃えることで入手できる。たくさん集めると探索ランクが上がり、イベント報酬が受け取れるようになる。",
       "en": "Fogbound Isle event item, obtained by completing the crystal ball's requests. Used to increase your Alchemy Level and claim event rewards.",
       "kr": "안개가 잠드는 섬 이벤트 한정 아이템. 수정구의 소원을 실현하면 획득할 수 있다. 탐색 등급 상승 및 이벤트 보상 수령에 사용할 수 있다."
+    }
+  },
+  {
+    "id": 30900113,
+    "sort": 20183,
+    "name_chs_t2": "tbd",
+    "desc_chs_t2": "해변 팝업스토어 이벤트의 한정 아이템. 이벤트 임무를 완료하면 획득할 수 있고, 스토어 업그레이드에 사용된다.",
+    "icon": "ui/activity/extend/2612winter/main/pic_scattered/twyt.jpg",
+    "icon_transparent": null,
+    "category": 1,
+    "type": null,
+    "is_unique": 0,
+    "max_stack": 1,
+    "access": null,
+    "accessinfo": null,
+    "func": null,
+    "iargs": [],
+    "sargs": [],
+    "can_sell": null,
+    "sell_reward_id": null,
+    "sell_reward_count": null,
+    "item_expire": "2027-02-17 04:59:00",
+    "region_limit": null,
+    "cross_view": null,
+    "database_cache": null,
+    "name": {
+      "chs": "天外有天邀请函",
+      "chs_t": "天外有天邀請函",
+      "jp": "天上の招待状",
+      "en": "An Invitation to Heavens Beyond",
+      "kr": "천외천 초대장"
+    },
+    "desc_func": {
+      "chs": "活动限定道具",
+      "chs_t": "活動限定道具",
+      "jp": "イベント「天上の戦」のイベントアイテム。",
+      "en": "Event-limited item.",
+      "kr": "기간 한정 아이템."
+    },
+    "desc": {
+      "chs": "到达魂天段位的雀士大人收到的邀请函，获得天外有天的参赛资格（赛季结束后自动回收）",
+      "chs_t": "到達魂天段位的雀士大人收到的邀請函，獲得天外有天的參賽資格（賽季結束後自動回收）",
+      "jp": "魂天の雀士に贈る招待状。\nこの招待状を持つ者のみが「天上の戦」に参加できる。\n※シーズン終了後に回収されます。",
+      "en": "An invitation bestowed upon Celestial players. Only those who hold it may compete in Heavens Beyond. (Automatically removed at the end of the season.)",
+      "kr": "혼천 등급의 작사님에게 보내는 초대장. 천외천에 참가할 자격이 주어진다. (시즌 종료 후 회수됩니다)"
     }
   },
   {

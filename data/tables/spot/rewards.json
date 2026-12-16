@@ -1908,6 +1908,78 @@
     }
   },
   {
+    "id": 13200011,
+    "type": 1,
+    "reward": "302011-1",
+    "content": {
+      "chs": "解锁结局【凡人的星星】",
+      "chs_t": "解鎖結局【凡人的星星】",
+      "jp": "End1.凡人が見る星",
+      "en": "Unlock the Ending - Stars for Mortals",
+      "kr": "End1. 평범한 사람이 보는 별"
+    }
+  },
+  {
+    "id": 13200012,
+    "type": 3,
+    "reward": "100002-8000",
+    "content": {
+      "chs": "解锁结局【光芒的代价】",
+      "chs_t": "解鎖結局【光芒的代價】",
+      "jp": "End2.輝きの代償",
+      "en": "Unlock the Ending - What the Stars Take",
+      "kr": "End2. 빛의 대가"
+    }
+  },
+  {
+    "id": 13200021,
+    "type": 1,
+    "reward": "304005-1",
+    "content": {
+      "chs": "解锁结局【雪下的暖流】",
+      "chs_t": "解鎖結局【雪下的暖流】",
+      "jp": "End3.雪解かす暖流",
+      "en": "Unlock the Ending - Warmth Beneath the Snow",
+      "kr": "End3. 눈을 녹이는 따스함"
+    }
+  },
+  {
+    "id": 13200022,
+    "type": 3,
+    "reward": "302012-1,100002-12000",
+    "content": {
+      "chs": "解锁结局【未融的残冰】",
+      "chs_t": "解鎖結局【未融的殘冰】",
+      "jp": "End4.溶けない残氷",
+      "en": "Unlock the Ending - The Lingering Ice",
+      "kr": "End4. 녹지 않는 얼음"
+    }
+  },
+  {
+    "id": 13200031,
+    "type": 1,
+    "reward": "302001-1",
+    "content": {
+      "chs": "解锁结局【纯白的圣礼】",
+      "chs_t": "解鎖結局【純白的聖禮】",
+      "jp": "End5.純白の聖儀",
+      "en": "Unlock the Ending - White as a Prayer",
+      "kr": "End5. 순백의 성례"
+    }
+  },
+  {
+    "id": 13200032,
+    "type": 3,
+    "reward": "304006-1",
+    "content": {
+      "chs": "解锁结局【梦外的追忆】",
+      "chs_t": "解鎖結局【夢外的追憶】",
+      "jp": "End6.夢の外で",
+      "en": "Unlock the Ending - After the Dream",
+      "kr": "End6. 꿈의 밖에서"
+    }
+  },
+  {
     "id": 20000041,
     "type": 1,
     "reward": "302008-1",

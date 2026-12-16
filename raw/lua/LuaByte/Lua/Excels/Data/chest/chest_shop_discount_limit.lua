@@ -1,0 +1,1 @@
+local a=require("ExcelTool")local b=a.Pack;local c=a.Sub;local d=a.PackGet;local e=a.Dmap;local f={["id"]=1,["limit_count"]=2}local g={nil,nil}local h=function(i,j)return d(i,j,f,g)end;local k={}k[26124001]=b({26124001,1},h)k[26124002]=b({26124002,2},h)return{tb=k}

@@ -133,6 +133,10 @@
             "fileType": 0
         },
         {
+            "filepath": "deco\\effect_hupai\\ron_26dongri\\pic\\ron_26dongri.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "deco\\effect_hupai\\ron_26fll\\pic\\ron_26fll.jpg",
             "fileType": 0
         },
@@ -389,6 +393,10 @@
             "fileType": 0
         },
         {
+            "filepath": "deco\\effect_lizhi\\effect_liqi_26dongri\\pic\\effect_liqi_26dongri.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "deco\\effect_lizhi\\effect_liqi_26fll\\pic\\effect_liqi_26fll.jpg",
             "fileType": 0
         },
@@ -550,6 +558,10 @@
         },
         {
             "filepath": "deco\\emo\\e200001\\1004.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200001\\1006.png",
             "fileType": 0
         },
         {
@@ -1597,6 +1609,10 @@
             "fileType": 0
         },
         {
+            "filepath": "deco\\emo\\e20000120\\1006.png",
+            "fileType": 0
+        },
+        {
             "filepath": "deco\\emo\\e20000120\\11.png",
             "fileType": 0
         },
@@ -2201,6 +2217,106 @@
             "fileType": 0
         },
         {
+            "filepath": "deco\\emo\\e20000132\\0.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\10.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\11.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\12.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\5.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\6.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\7.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000132\\8.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\0.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\10.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\11.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\12.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\2.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\3.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\5.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\6.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\7.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\8.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e20000133\\888.png",
+            "fileType": 0
+        },
+        {
             "filepath": "deco\\emo\\e200002\\0.png",
             "fileType": 1
         },
@@ -2725,6 +2841,10 @@
             "fileType": 0
         },
         {
+            "filepath": "deco\\emo\\e200008\\1003.png",
+            "fileType": 0
+        },
+        {
             "filepath": "deco\\emo\\e200008\\1004.png",
             "fileType": 0
         },
@@ -2950,6 +3070,22 @@
         },
         {
             "filepath": "deco\\emo\\e200011\\10.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200011\\1003.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200011\\1004.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200011\\1005.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200011\\1007.png",
             "fileType": 0
         },
         {
@@ -3567,6 +3703,10 @@
         {
             "filepath": "deco\\emo\\e200019\\10.png",
             "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200019\\1003.png",
+            "fileType": 1
         },
         {
             "filepath": "deco\\emo\\e200019\\1009.png",
@@ -4190,6 +4330,10 @@
         },
         {
             "filepath": "deco\\emo\\e200028\\1003.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200028\\1006.png",
             "fileType": 0
         },
         {
@@ -5258,6 +5402,22 @@
         },
         {
             "filepath": "deco\\emo\\e200045\\10.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200045\\1005.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200045\\1006.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200045\\1009.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\emo\\e200045\\1010.png",
             "fileType": 0
         },
         {
@@ -8561,6 +8721,18 @@
             "fileType": 0
         },
         {
+            "filepath": "deco\\head_frame\\headframe_26dongri\\icon\\headframe_26dongri.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\head_frame\\headframe_26dongri\\pic\\headframe_26dongri.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\head_frame\\headframe_26dongri\\pic\\headframe_26dongri.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "deco\\head_frame\\headframe_26fll\\icon\\headframe_26fll.png",
             "fileType": 0
         },
@@ -8934,6 +9106,10 @@
         },
         {
             "filepath": "deco\\lizhibang\\liqi_26dj\\pic\\liqi_26dj.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\lizhibang\\liqi_26dongri\\pic\\liqi_26dongri.jpg",
             "fileType": 0
         },
         {
@@ -9877,6 +10053,22 @@
             "fileType": 0
         },
         {
+            "filepath": "deco\\loading_cg\\261201\\main\\261201.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\loading_cg\\261201\\thumb\\261201_thumb.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\loading_cg\\261202\\main\\261202.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\loading_cg\\261202\\thumb\\261202_thumb.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "deco\\loading_cg\\CG200001\\main\\CG200001.jpg",
             "fileType": 0
         },
@@ -9890,6 +10082,14 @@
         },
         {
             "filepath": "deco\\loading_cg\\CG20000106\\thumb\\CG20000106_thumb.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\loading_cg\\CG20000132\\main\\CG20000132.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\loading_cg\\CG20000132\\thumb\\CG20000132_thumb.jpg",
             "fileType": 0
         },
         {
@@ -10218,6 +10418,14 @@
         },
         {
             "filepath": "deco\\lobby_background\\beijing_xiaripaidui\\preview\\beijing_xiaripaidui.jpg",
+            "fileType": 1
+        },
+        {
+            "filepath": "deco\\lobby_background\\beijing_xinghaibiduan\\pic\\beijing_xinghaibiduan.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\lobby_background\\beijing_xinghaibiduan\\preview\\beijing_xinghaibiduan.jpg",
             "fileType": 1
         },
         {
@@ -11146,6 +11354,14 @@
         },
         {
             "filepath": "deco\\tablecloth\\tablecloth_26dj\\preview\\preview.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\tablecloth\\tablecloth_26dongri\\pic\\tablecloth_26dongri.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "deco\\tablecloth\\tablecloth_26dongri\\preview\\preview.jpg",
             "fileType": 0
         },
         {
@@ -12957,6 +13173,18 @@
             "fileType": 1
         },
         {
+            "filepath": "extendRes\\skin_shop\\a37SD_shop.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "extendRes\\skin_shop\\ailishaSD_shop.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "extendRes\\skin_shop\\aiyinYD_shop.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "extendRes\\skin_shop\\beijing_fengchehuatian.jpg",
             "fileType": 0
         },
@@ -12989,6 +13217,10 @@
             "fileType": 0
         },
         {
+            "filepath": "extendRes\\skin_shop\\beijing_xinghaibiduan.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "extendRes\\skin_shop\\beijing_yanxiapubu.jpg",
             "fileType": 0
         },
@@ -13001,35 +13233,23 @@
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\feilun_fll_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\jinwuSD_shop.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\fulilian_fll_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\jiutiaoliyuYD_shop.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\huiyeji_yh_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\linlangSD_shop.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\lanxing_yh_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\qixiSD_shop.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\longchuanxiayan_yh_shop.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "extendRes\\skin_shop\\miya_ws_shop.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "extendRes\\skin_shop\\musa_ws_shop.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "extendRes\\skin_shop\\shala_ws_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\senchuanlingziSD_shop.jpg",
             "fileType": 0
         },
         {
@@ -13037,24 +13257,40 @@
             "fileType": 0
         },
         {
+            "filepath": "extendRes\\skin_shop\\sigongxiashengYD_shop.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "extendRes\\skin_shop\\tangquan.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\xili_yh_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\tengbenqiluoSD_shop.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\xiutaerke_fll_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\xiangyuanwuYD_shop.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\you_ws_shop.jpg",
+            "filepath": "extendRes\\skin_shop\\xiaoniaoyouchutianYD_shop.jpg",
+            "fileType": 1
+        },
+        {
+            "filepath": "extendRes\\skin_shop\\yijiSD_shop.jpg",
             "fileType": 0
         },
         {
-            "filepath": "extendRes\\skin_shop\\youbeier_fll_shop.jpg",
-            "fileType": 0
+            "filepath": "extendRes\\treasurehead\\bn.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "extendRes\\treasurehead\\bn_yh.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "extendRes\\treasurehead\\bn_zl.png",
+            "fileType": 1
         },
         {
             "filepath": "extendRes\\treasurehead\\xczx_yh.png",
@@ -13173,11 +13409,19 @@
             "fileType": 1
         },
         {
+            "filepath": "extendRes\\treasurehead\\yh3_d.png",
+            "fileType": 1
+        },
+        {
             "filepath": "extendRes\\treasurehead\\yh3_lh.png",
             "fileType": 1
         },
         {
             "filepath": "extendRes\\treasurehead\\yh3_q.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "extendRes\\treasurehead\\yh4_d.png",
             "fileType": 1
         },
         {
@@ -17006,394 +17250,6 @@
         },
         {
             "filepath": "ui\\activity\\extend\\2411imas\\main\\pic_scattered\\upgrade_background_1.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bank_save.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_bank.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_buff.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_currentcircle.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_dice.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_dice_number.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_dice_r.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_dice_r_panel.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_info.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_slider.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\bg_web.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\btn_help.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\buff_1_200.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\buff_1_50.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\buff_2_200.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\buff_2_50.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\buff_desc.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chessman.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chessman_200000.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chest.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chest_1.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chest_2.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chest_bottom.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chest_cover.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\chest_turntable.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_1.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_2.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_3.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_4.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_5.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_6.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r_1.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r_2.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r_3.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r_4.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r_5.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r_6.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r1.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r2.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r3.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r4.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r5.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\dice_r6.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\exp_amount.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\exp_bg.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\grid_0.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\grid_1.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\grid_2.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\grid_3.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\grid_4.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\grid_5.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\grid_6.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\help.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\ico_quest.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\ico_reward.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\kawei_1.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\kawei_2.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\kawei_3.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\kawei_4.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\kawei_5.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\kawei_6.jpg",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\level_1.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\level_2.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\level_3.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\level_4.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\level_5.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\logo.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\normal_dice.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\paperstrip.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\po_receive.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\point_turntabel.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_bg.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_bg_quest.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_bg_slider.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_close.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_done.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_handle.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_line_item.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_receiveall.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_receiveall_grey.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_tips_selected.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\pop_tips_unselected.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\Q.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\quest.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\remote_dice.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\return.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\reward.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\sakura.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\slider.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\title.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\turner_bg.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\turner_bg_chest.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\turner_kawei.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\turner_needle.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\turntable.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic\\turntableQ.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\extend\\2412richman\\main\\pic_scattered\\bg_app.jpg",
             "fileType": 0
         },
         {
@@ -26217,6 +26073,414 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\btn_help.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\buff_1_200.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\buff_1_50.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\buff_2_200.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\buff_2_50.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\chessman.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\chest_turntable.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_5.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_6.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_r1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_r2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_r3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_r4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_r5.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\dice_r6.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\grid_0.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\grid_1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\grid_2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\grid_3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\grid_4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\grid_5.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\grid_6.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\ico_quest.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\ico_reward.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\icon.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\icon_box.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\icon_number_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\kawei_1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\kawei_2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\kawei_3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\kawei_4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\kawei_5.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\kawei_6.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\level_1.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\level_2.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\level_3.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\level_4.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\level_5.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_back_btn.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_bank_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_buff_expanded_base1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_buff_expanded_base2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_buff_selected_frame.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_character_avatar.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_character_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_dice_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_dice_count_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_dice_expanded_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_dice_normal.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_dice_remote.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_exp_progress.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_exp_progress_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_help_btn.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_red_tips.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\main_text_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\map_base_shadow.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\map_bin_1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\map_bin_2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\normal_dice.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\point_turntabel.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_close_btn.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_common_btn.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_common_btn_dis.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_common_complete_tips.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_common_lock_tips.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_cover.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_reward_base_cover.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_reward_entry_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_reward_entry_base_special.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_reward_entry_cover.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_reward_text_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_task_base1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_task_base2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_task_base3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_task_base4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_task_entry_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_task_entry_cover.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_task_progress_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_tips_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\popup_tips_divider.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\remote_dice.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\task_tabs_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\task_tabs_base_lock.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\task_tabs_base_selected.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\task_tabs_complete_tips.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\task_tabs_complete_tips_selected.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\task_tabs_tips.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\task_tabs_tips_selected.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\tips_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\title.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\turntable_00.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\turntable_01.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\turntableQ_00.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\turntableQ_01.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\turntableQ_02.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic\\turntableQ_03.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612richman\\main\\pic_scattered\\main_bg.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\2612winter\\main\\pic_scattered\\twyt.jpg",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\activity\\extend\\26chunjie\\main\\pic_scattered\\26chunjie1.jpg",
             "fileType": 0
         },
@@ -27186,6 +27450,18 @@
         },
         {
             "filepath": "ui\\activity\\extend\\26dj\\main\\pic_scattered\\item_icon_weapon_wizard_empty_005.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\26dongri\\main\\pic_scattered\\touzi.jpg",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\26dongri\\main\\pic_scattered\\touzi.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\26dongri\\main\\pic_scattered\\yaokongtouzi.jpg",
             "fileType": 0
         },
         {
@@ -32981,6 +33257,34 @@
             "fileType": 1
         },
         {
+            "filepath": "ui\\activity\\extend\\peakSeason\\extend\\season_1001\\pic\\description_1.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\peakSeason\\extend\\season_1001\\pic\\description_2.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\peakSeason\\extend\\season_1001\\pic\\description_3.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\peakSeason\\extend\\season_1001\\pic\\description_4.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\extend\\peakSeason\\main\\pic\\main_base_envelope.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\peakSeason\\main\\pic\\main_btn_close.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\extend\\peakSeason\\main\\pic\\main_btn_confirm.png",
+            "fileType": 1
+        },
+        {
             "filepath": "ui\\activity\\extend\\questionnaire\\banner\\pic\\bg.jpg",
             "fileType": 1
         },
@@ -34837,6 +35141,14 @@
             "fileType": 1
         },
         {
+            "filepath": "ui\\activity\\lobby\\banner_activity_entrance1\\pic\\btn_banner.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\lobby\\banner_activity_entrance2\\pic\\btn_banner.png",
+            "fileType": 1
+        },
+        {
             "filepath": "ui\\activity\\lobby\\banner_entrance\\pic\\bg_default.jpg",
             "fileType": 1
         },
@@ -34849,15 +35161,11 @@
             "fileType": 0
         },
         {
-            "filepath": "ui\\activity\\lobby\\banner_lobby\\pic\\26fll_0.png",
+            "filepath": "ui\\activity\\lobby\\banner_lobby\\pic\\26dongri_0.png",
             "fileType": 1
         },
         {
             "filepath": "ui\\activity\\lobby\\banner_lobby\\pic\\26qingyun_0.png",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\lobby\\banner_lobby\\pic\\26wansheng_0.png",
             "fileType": 1
         },
         {
@@ -34941,11 +35249,27 @@
             "fileType": 0
         },
         {
-            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26fll.png",
+            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26dongri.png",
             "fileType": 0
         },
         {
-            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26fll_b.jpg",
+            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26dongri_b.jpg",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26dongri_shop1.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26dongri_shop1_b.jpg",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26dongri_shop2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26dongri_shop2_b.jpg",
             "fileType": 1
         },
         {
@@ -34954,14 +35278,6 @@
         },
         {
             "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26qingyun_b.jpg",
-            "fileType": 1
-        },
-        {
-            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26wansheng.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\activity\\lobby\\banner_tab\\pic\\26wansheng_b.jpg",
             "fileType": 1
         },
         {
@@ -36173,6 +36489,10 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\common\\extend\\player_info\\pic\\profile_btn_change.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\common\\extend\\player_info\\pic\\radar_yellow.png",
             "fileType": 0
         },
@@ -36865,6 +37185,14 @@
             "fileType": 1
         },
         {
+            "filepath": "ui\\common\\main\\pic\\common_popup_tab_btn.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\common_popup_tab_btn_selected.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\common\\main\\pic\\course_arrow.png",
             "fileType": 0
         },
@@ -36954,6 +37282,14 @@
         },
         {
             "filepath": "ui\\common\\main\\pic\\iconHelp.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\iconInfo3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\iconInfo4.png",
             "fileType": 0
         },
         {
@@ -37053,6 +37389,10 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\common\\main\\pic\\MR.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\common\\main\\pic\\namebg.png",
             "fileType": 0
         },
@@ -37145,6 +37485,22 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\common\\main\\pic\\sanma_0.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\sanma_2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\sanma_3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\sanma_4.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\common\\main\\pic\\sanma_fish.png",
             "fileType": 1
         },
@@ -37193,7 +37549,39 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\common\\main\\pic\\setting_dropdown_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\setting_dropdown_tip.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\setting_dropdown_tip_selected.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\setting_entry_btn.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\common\\main\\pic\\shenshefangke.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\sima_0.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\sima_2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\sima_3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\common\\main\\pic\\sima_4.png",
             "fileType": 0
         },
         {
@@ -37730,6 +38118,46 @@
         },
         {
             "filepath": "ui\\lobby\\extend\\create_room\\pic\\room_start_btn.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\goods_countdown_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\goods_diskon_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\icon_queshizhekou_70.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\icon_zhuangbanzhekou_70.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\tabs_countdown_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\tabs_countdown_icon.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\tabs_diskon_tag.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\tabs_terbatas_tag.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\xingyang_number_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\faith_exchange\\pic\\xycoin.png",
             "fileType": 0
         },
         {
@@ -39185,6 +39613,14 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\lobby\\extend\\rank\\pic\\iconInfo3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\rank\\pic\\iconInfo4.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\lobby\\extend\\rank\\pic\\info_tabheng_chosen.png",
             "fileType": 0
         },
@@ -39541,6 +39977,82 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\botton.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\btn_change.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\number_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_base_1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_bg_bamboo.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_bg_blossom.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_btn_description.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_decoration_bamboo.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_decoration_blossom.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_divider.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_illust_bamboo.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\popup_illust_blossom.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\portrait_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\portrait_box.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\text_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\tip_xunmi.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\title_1.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\title_2.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\extend\\chest_new\\pic\\title_3.png",
+            "fileType": 1
+        },
+        {
             "filepath": "ui\\lobby\\extend\\treasure\\extend\\choose_up\\pic\\bamboo_forest_card_pond.png",
             "fileType": 0
         },
@@ -39614,10 +40126,6 @@
         },
         {
             "filepath": "ui\\lobby\\extend\\treasure\\extend\\choose_up\\pic\\maskRole.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\lobby\\extend\\treasure\\extend\\choose_up\\pic\\replace.png",
             "fileType": 0
         },
         {
@@ -39738,14 +40246,6 @@
         },
         {
             "filepath": "ui\\lobby\\extend\\treasure\\extend\\universal\\pic\\name_base_1.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\lobby\\extend\\treasure\\extend\\universal\\pic\\text_base.png",
-            "fileType": 0
-        },
-        {
-            "filepath": "ui\\lobby\\extend\\treasure\\extend\\universal\\pic\\time_base.png",
             "fileType": 0
         },
         {
@@ -39901,6 +40401,10 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\check_btn.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\deco_line.png",
             "fileType": 0
         },
@@ -39981,11 +40485,39 @@
             "fileType": 0
         },
         {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\name_base_0.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\name_base_1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\replace.png",
+            "fileType": 0
+        },
+        {
             "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\slider_bg.png",
             "fileType": 0
         },
         {
             "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\slider_handler.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\text_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\time_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\tip_diskon_base.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\lobby\\extend\\treasure\\main\\pic\\tip_diskon_tag.png",
             "fileType": 0
         },
         {
@@ -41166,6 +41698,10 @@
         },
         {
             "filepath": "ui\\lobby\\main\\pic_scattered\\w_tianmingzhizhan.png",
+            "fileType": 1
+        },
+        {
+            "filepath": "ui\\lobby\\main\\pic_scattered\\w_tianwaiyoutian.png",
             "fileType": 1
         },
         {
@@ -43810,6 +44346,42 @@
         },
         {
             "filepath": "ui\\spot\\pic_scattered\\aiyin_zalian.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_1.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_2.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_3.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_4.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_5.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_6.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_7.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_8.png",
+            "fileType": 0
+        },
+        {
+            "filepath": "ui\\spot\\pic_scattered\\ananke_9.png",
             "fileType": 0
         },
         {

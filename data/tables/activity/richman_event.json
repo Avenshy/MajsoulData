@@ -328,5 +328,71 @@
       0,
       0
     ]
+  },
+  {
+    "event_id": 26120101,
+    "activity_id": 261201,
+    "event_type": 1,
+    "weight": 1,
+    "param": [
+      1,
+      200,
+      0
+    ]
+  },
+  {
+    "event_id": 26120102,
+    "activity_id": 261201,
+    "event_type": 1,
+    "weight": 1,
+    "param": [
+      1,
+      50,
+      0
+    ]
+  },
+  {
+    "event_id": 26120103,
+    "activity_id": 261201,
+    "event_type": 2,
+    "weight": 1,
+    "param": [
+      1,
+      200,
+      0
+    ]
+  },
+  {
+    "event_id": 26120104,
+    "activity_id": 261201,
+    "event_type": 2,
+    "weight": 1,
+    "param": [
+      1,
+      50,
+      0
+    ]
+  },
+  {
+    "event_id": 26120105,
+    "activity_id": 261201,
+    "event_type": 3,
+    "weight": 2,
+    "param": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "event_id": 26120106,
+    "activity_id": 261201,
+    "event_type": 4,
+    "weight": 2,
+    "param": [
+      1,
+      0,
+      0
+    ]
   }
 ]

@@ -200,7 +200,7 @@
       "chs": "一姬的初始形象",
       "chs_t": "一姬的初始形象",
       "jp": "一姫の初期衣装",
-      "en": "Ichihime’s default look",
+      "en": "Ichihime's default look",
       "kr": "이치히메의 기본 스킨."
     }
   },
@@ -513,7 +513,7 @@
       "chs": "一姬当千活动限定\n“喵武者一姬参上，你这么英明神武一定就是我的主人了喵，接下来主人的牌运和安危都将有一姬来守护喵～”",
       "chs_t": "一姬當千活動限定\n「喵武者一姬參上，你這麼英明神武一定就是我的主人了喵，接下來主人的牌運和安危都將有一姬來守護喵～」",
       "jp": "「雀魂夏祭り・一姫当千」にて購入できるにゃむらいテーマの着せ替え衣装",
-      "en": "“Cat Warrior Ichihime is here, and a brave and wise person like you is surely my master, nyaa! From now on, I'll guard your luck and safety, nyaa~\"",
+      "en": "\"Cat Warrior Ichihime is here, and a brave and wise person like you is surely my master, nyaa! From now on, I'll guard your luck and safety, nyaa~\"",
       "kr": "일희당천 한정 스킨.\n\"냐무라이 이치히메가 참여한다냥~ 당신같이 총명하고 위풍당당한 신무를 지닌 사람이 당연히 내 주인이겠지냥. 앞으로 이치히메가 주인의 운패와 안위를 지켜주겠다냥~\""
     },
     "lock_tips": {
@@ -685,6 +685,86 @@
     }
   },
   {
+    "id": 400108,
+    "type": 4,
+    "desc_jp2": "「じゃじゃーん、にゃ！ ご主人、一姫のステージへようこそにゃ！\nさっきの雪、見えたかにゃ？ だーい好きなご主人に贈る、一姫からの祝福にゃー！」",
+    "character_id": 200001,
+    "path": "deco/character/400108",
+    "exchange_item_id": null,
+    "exchange_item_num": null,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": null,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": 1,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "欢颂邀约",
+      "chs_t": "歡頌邀約",
+      "jp": "歓びのキャロル",
+      "en": "Once Upon a Snowtime",
+      "kr": "겨울동화로의 초대"
+    },
+    "desc": {
+      "chs": "欢颂邀约活动限定\n“锵锵～欢迎来到一姬的演出喵！主人看到刚才的雪花了吗？是一姬为最最亲爱的主人献上的庆典祝福喵——！”",
+      "chs_t": "歡頌邀約活動限定\n「鏘鏘～歡迎來到一姬的演出喵！ 主人看到剛才的雪花了嗎？ 是一姬為最最親愛的主人獻上的慶典祝福喵——! 」",
+      "jp": "「聖星の巡礼」にて購入できる、クリスマステーマの着せ替え衣装。",
+      "en": "Once Upon a Snowtime Exclusive\n\"Nyaa-da! Welcome to my show, Master! Did you see the snowflakes? I've got a whole night of festive magic planned – and you're the only one invited, nyaa!\"",
+      "kr": "겨울동화로의 초대 한정 스킨.\n\"짜잔~ 이치히메의 공연에 온 걸 환영한다냥! 주인, 방금 눈꽃들 봤냥? 가장 아끼는 주인을 위해 이치히메가 주는 축복이다냥~!\""
+    },
+    "lock_tips": {
+      "chs": "活动限定",
+      "chs_t": "活動限定",
+      "jp": "期間限定",
+      "en": "Event Exclusive",
+      "kr": "기간 한정"
+    }
+  },
+  {
     "id": 400201,
     "type": null,
     "desc_jp2": null,
@@ -753,7 +833,7 @@
       "chs": "二阶堂美树的初始形象",
       "chs_t": "二階堂美樹的初始形象",
       "jp": "二階堂美樹の初期衣装",
-      "en": "Miki Nikaidou’s default look",
+      "en": "Miki Nikaidou's default look",
       "kr": "니카이도 미키의 기본 스킨."
     }
   },
@@ -1226,7 +1306,7 @@
       "chs": "藤田佳奈的初始形象",
       "chs_t": "藤田佳奈的初始形象",
       "jp": "藤田佳奈の初期衣装",
-      "en": "Kana Fujita’s default look",
+      "en": "Kana Fujita's default look",
       "kr": "후지타 카나의 기본 스킨."
     }
   },
@@ -1779,7 +1859,7 @@
       "chs": "三上千织的初始形象",
       "chs_t": "三上千織的初始形象",
       "jp": "三上千織の初期衣装",
-      "en": "Chiori Mikami’s default look",
+      "en": "Chiori Mikami's default look",
       "kr": "미카미 치오리의 기본 스킨."
     }
   },
@@ -1852,7 +1932,7 @@
       "chs": "与角色【三上千织】缔结契约后获得\n说着嫌弃的话，身体却很诚实地一件一件把自己的藏品掏出来的千织太可爱了。",
       "chs_t": "與角色【三上千織】締結契約後獲得\n說著嫌棄的話，身體卻很誠實地一件一件把自己的珍藏拿出來的千織太可愛了。",
       "jp": "三上千織と契約を結んだ時に入手できる着せ替え衣装",
-      "en": "Available after making a Bonding Promise with Chiori Mikami\nChiori is so cute ！",
+      "en": "Available after making a Bonding Promise with Chiori Mikami\nChiori is so cute!",
       "kr": "미카미 치오리와 계약을 맺었을 때 획득 가능한 스킨.\n말은 까칠하게 하면서 자신의 소장품을 성실하게 하나씩 꺼내는 치오리가 너무 귀엽다."
     },
     "lock_tips": {
@@ -2012,7 +2092,7 @@
       "chs": "清凉夏日活动限定\n“明明是个庶民，偶尔品味也不错嘛，居然能够挑选出这种可以衬托千织可爱的泳衣，就……就勉为其难让你拍张照好了，哼！”",
       "chs_t": "清涼夏日活動限定\n「明明是個庶民，偶爾品味也不錯嘛，居然能夠挑選出這種可以襯托千織可愛的泳衣，就……就勉為其難讓你拍張照好了，哼！」",
       "jp": "「夏祭り・のんびりサマーデイ」にて購入できる限定の着せ替え衣装",
-      "en": "Beach Party Exclusive\n\"Even a commoner like you can have a great taste sometimes. I... can allow you to take one photo of me. Hmph!\"",
+      "en": "Beach Party Exclusive\n\"Even a commoner like you can have great taste sometimes. I... can allow you to take one photo of me. Hmph!\"",
       "kr": "해변의 파티 한정 스킨.\n\"서민 주제에 보는 눈은 있네, 치오리의 귀여움을 돋보여줄 이런 수영복을 고르다니. 그럼…… 그럼 내키진 않지만 사진 한 장 찍게 해주지, 흥!\""
     },
     "lock_tips": {
@@ -2332,7 +2412,7 @@
       "chs": "相原舞的初始形象",
       "chs_t": "相原舞的初始形象",
       "jp": "相原舞の初期衣装",
-      "en": "Mai Aihara’s default look",
+      "en": "Mai Aihara's default look",
       "kr": "아이하라 마이의 기본 스킨."
     }
   },
@@ -2805,7 +2885,7 @@
       "chs": "Sanrio characters x 雀魂 联动限定\n“小舞摔、摔倒了，需要一个抱抱才能站起来……唔，这是小舞在小说上看到的，通常女孩子说这句话之后就会有可靠的重要角色出现。小舞觉得，这个咒语很实用，大人这不就来了吗？”",
       "chs_t": "Sanrio characters x 雀魂 聯動限定\n「小舞摔、摔倒了，需要一個抱抱才能站起來……唔，這是小舞在小說上看到的，通常女孩子說這句話之後就會有可靠的重要角色出現。小舞覺得，這個咒語很實用，大人這不就來了嗎？」",
       "jp": "「サンリオキャラクターズ × 雀魂 コラボイベント」にて購入できる、私服テーマの着せ替え衣装",
-      "en": "Sanrio characters X Mahjong Soul Collab Exclusive\n\"'Oh my, I fell down. Now I can't get up unless someone picks me up!' …When the heroine said something like this in the novel I read, a reliable person would appear. And since you came, I think this line is the real deal.\"",
+      "en": "Sanrio characters X Mahjong Soul Collab Exclusive\n\"Oh my, I fell down. Now I can't get up unless someone picks me up! ...When the heroine said something like this in the novel I read, a reliable person would appear. And since you came, I think this line is the real deal.\"",
       "kr": "[작혼x산리오캐릭터즈] 콜라보 한정 스킨\n\"'마이 넘어졌어, 안아주지 않으면 못 일어나~!' ……마이가 읽었던 소설에서는 여주인공이 이런 대사를 하면 기댈 수 있는 인물이 등장한다고 했어요. 이렇게 주인님이 와줬으니, 아마도 이 대사의 효과는 진짜였나 봐요.\""
     },
     "lock_tips": {
@@ -3045,7 +3125,7 @@
       "chs": "抚子的初始形象",
       "chs_t": "撫子的初始形象",
       "jp": "撫子の初期衣装",
-      "en": "Nadeshiko’s default look",
+      "en": "Nadeshiko's default look",
       "kr": "나데시코의 기본 스킨."
     }
   },
@@ -3518,7 +3598,7 @@
       "chs": "八木唯的初始形象",
       "chs_t": "八木唯的初始形象",
       "jp": "八木唯の初期衣装",
-      "en": "Yui Yagi’s default look",
+      "en": "Yui Yagi's default look",
       "kr": "야기 유이의 기본 스킨."
     }
   },
@@ -4231,7 +4311,7 @@
       "chs": "九条璃雨的初始形象",
       "chs_t": "九條璃雨的初始形象",
       "jp": "九条璃雨の初期衣装",
-      "en": "Riu Kujou’s default look",
+      "en": "Riu Kujou's default look",
       "kr": "쿠죠 리우의 기본 스킨."
     }
   },
@@ -4716,6 +4796,86 @@
     }
   },
   {
+    "id": 400808,
+    "type": 5,
+    "desc_jp2": "ここは暑いですね……。\nでも、サウナは疲れを取るのに効果的だと聞きました。\n……なにそこで突っ立ってるんですか。こっちに座ってください。\n一人前のメイドとして、その……汗を拭いて差し上げますから。",
+    "character_id": 200008,
+    "path": "deco/character/400808",
+    "exchange_item_id": null,
+    "exchange_item_num": null,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": null,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": null,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "温愈之境",
+      "chs_t": "溫愈之境",
+      "jp": "ぬくもりの温泉郷",
+      "en": "Morning Made Tender",
+      "kr": "따뜻한 치유"
+    },
+    "desc": {
+      "chs": "温愈之境活动限定\n“呼……这里好热……不过，桑拿对缓解疲劳很有效哦。别在那儿傻站着了，过来坐下。作为称职的女仆，待客之道我还是懂的。来……我帮你擦擦汗。”",
+      "chs_t": "溫癒之境活動限定\n「呼……這裡好熱……不過，桑拿對緩解疲勞很有效喔。別在那裡傻站著了，過來坐下。作為稱職的女僕，待客之道我還是懂的。來……我幫你擦擦汗。」",
+      "jp": "「聖星の巡礼」にて購入できる、温泉テーマの着せ替え衣装。",
+      "en": "Morning Made Tender Exclusive\n\"Whew... It's hot in here. The sauna is good for tired muscles, though. Um, you can sit down if you'd like. I am a maid, after all. I should at least know how to take care of my guest. Oh, you've got some sweat on your face. Here, let me get that for you.\"",
+      "kr": "따뜻한 치유 한정 스킨.\n\"후…… 여긴 참 덥네요…… 그래도 사우나가 피로를 풀리게 하는 데는 효과가 있으니까요. 거기서 바보같이 서 있지 말고 여기로 와 앉아요. 유능한 메이드로서, 손님을 대하는 예절은 잘 알고 있으니까요. 자…… 제가 땀 닦아 드릴게요.\""
+    },
+    "lock_tips": {
+      "chs": "活动限定",
+      "chs_t": "活動限定",
+      "jp": "期間限定",
+      "en": "Event Exclusive",
+      "kr": "기간 한정"
+    }
+  },
+  {
     "id": 400901,
     "type": null,
     "desc_jp2": null,
@@ -4784,7 +4944,7 @@
       "chs": "泽尼娅的初始形象",
       "chs_t": "澤尼婭的初始形象",
       "jp": "ジニアの初期衣装",
-      "en": "Xenia’s default look",
+      "en": "Xenia's default look",
       "kr": "지니아의 기본 스킨."
     }
   },
@@ -5417,7 +5577,7 @@
       "chs": "卡维的初始形象",
       "chs_t": "卡維的初始形象",
       "jp": "カーヴィの初期衣装",
-      "en": "Kaavi’s default look",
+      "en": "Kaavi's default look",
       "kr": "카비의 기본 스킨."
     }
   },
@@ -5490,7 +5650,7 @@
       "chs": "与角色【卡维】缔结契约后获得\n“虽然深夜造访不是个好习惯，但是如果是你的话，我可以破例为你占卜一卦。”",
       "chs_t": "與角色【卡維】締結契約後獲得\n「雖然深夜拜訪不是個好習慣，但是如果是你的話，我可以破例為你占卜一卦。」",
       "jp": "カーヴィと契約を結んだ時に入手できる着せ替え衣装",
-      "en": "Available after making a Bonding Promise with Kaavi\n\"I’ll make an exception to give you a fortune telling.\"",
+      "en": "Available after making a Bonding Promise with Kaavi\n\"I'll make an exception to give you a fortune telling.\"",
       "kr": "카비와 계약을 맺었을 때 획득 가능한 스킨.\n\"한밤중에 찾아오는 건 좋지 않지만, 당신이라면 특별히 점을 봐드릴 수 있어요.\""
     },
     "lock_tips": {
@@ -5570,7 +5730,7 @@
       "chs": "命运之夏活动限定\n“阳光、沙滩、美酒……嗯，从某种意义上来说确实是个值得期待的海边之旅呢，所以，你都准备了些什么活动？”",
       "chs_t": "命運之夏活動限定\n「陽光、沙灘、美酒……嗯，從某種意義上來說確實是個值得期待的海邊之旅呢，所以，你都準備了些什麼活動？」",
       "jp": "「雀魂夏祭り・一姫当千」にて購入できる水着テーマの着せ替え衣装",
-      "en": "Summer of Destiny Exclusive\n\"Sunshine, beach, alcohol… Hmm, it’s quite a nice seaside trip worthy of anticipation. So, what activities have you prepared for?\"",
+      "en": "Summer of Destiny Exclusive\n\"Sunshine, beach, alcohol… Hmm, it's quite a nice seaside trip worthy of anticipation. So, what activities have you prepared for?\"",
       "kr": "운명의 여름 한정 스킨.\n\"햇살, 해변, 와인… 좋아요, 어찌 보면 확실히 기대되는 바다 여행이네요. 그래서 당신은 무슨 이벤트를 준비했죠?"
     },
     "lock_tips": {
@@ -5730,7 +5890,7 @@
       "chs": "四宫夏生的初始形象",
       "chs_t": "四宮夏生的初始形象",
       "jp": "四宮夏生の初期衣装",
-      "en": "Natsuki Shinomiya’s default look",
+      "en": "Natsuki Shinomiya's default look",
       "kr": "시노미야 나츠키의 기본 스킨."
     }
   },
@@ -6055,6 +6215,86 @@
     }
   },
   {
+    "id": 401106,
+    "type": 5,
+    "desc_jp2": "フハハハハハ！ 我が助手ならばこの『白夜』の秘密基地を見つけると思っていたぞ。\nさあ、我と共に『癒しの泉』の効能を堪能しよう！\nそうだ、実は君のために、氷入りの秘薬を予め調合してあるんだ。\n飲めば熱気への耐性が付与される……かもしれない！",
+    "character_id": 200011,
+    "path": "deco/character/401106",
+    "exchange_item_id": null,
+    "exchange_item_num": null,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": null,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": null,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "温愈之境",
+      "chs_t": "溫愈之境",
+      "jp": "ぬくもりの温泉郷",
+      "en": "Morning Made Tender",
+      "kr": "따뜻한 치유"
+    },
+    "desc": {
+      "chs": "温愈之境活动限定\n“哼哼！我就知道{name}能找到「白夜」的秘密据点。来吧，同我一起，享受这【疗愈之泉】的功效吧！至于这杯加了冰的秘药……是为你特调的补给品，喝下去的话，说不定能获得抵御热气的抗性哦！”",
+      "chs_t": "溫癒之境活動限定\n「哼哼！ 我就知道{name}能找到「白夜」的祕密據點。 來吧，同我一起，享受這【療癒之泉】的功效吧！ 至於這杯加了冰的祕藥……是為你特調的補給品，喝下去的話，說不定能獲得抵禦熱氣的抗性哦！」",
+      "jp": "「聖星の巡礼」にて購入できる、温泉テーマの着せ替え衣装。",
+      "en": "Morning Made Tender Exclusive\n\"Hah! So you've found White Night's secret hideout, {name}! Come, join me in the Healing Spring and let its power wash over you! And this ice-cold elixir... is a special tonic I prepared just for you. Drink it, and you might even gain resistance to the heat!\"",
+      "kr": "따뜻한 치유 한정 스킨.\n\"흠흠! 네가 '백야'의 비밀 거점을 찾아낼 줄 알았어, {name}. 자, 나랑 같이 '치유의 샘'의 효능을 느껴 보자! 그리고 이 얼음이 들어간 비약은…… 너를 위해 특별히 조제한 아이템이야. 마시면, 열기를 막을 수 있는 저항력을 얻을 수 있을지도 몰라!\""
+    },
+    "lock_tips": {
+      "chs": "活动限定",
+      "chs_t": "活動限定",
+      "jp": "期間限定",
+      "en": "Event Exclusive",
+      "kr": "기간 한정"
+    }
+  },
+  {
     "id": 401201,
     "type": null,
     "desc_jp2": null,
@@ -6123,7 +6363,7 @@
       "chs": "汪次郎的初始形象",
       "chs_t": "汪次郎的初始形象",
       "jp": "ワン次郎の初期衣装",
-      "en": "Wanjirou’s default look",
+      "en": "Wanjirou's default look",
       "kr": "멍지로의 기본 스킨."
     }
   },
@@ -6516,7 +6756,7 @@
       "chs": "一之濑空的初始形象",
       "chs_t": "一之瀨空的初始形象",
       "jp": "一ノ瀬空の初期衣装",
-      "en": "Sora Ichinose’s default look",
+      "en": "Sora Ichinose's default look",
       "kr": "이치노세 소라의 기본 스킨."
     }
   },
@@ -6989,7 +7229,7 @@
       "chs": "明智英树的初始形象",
       "chs_t": "明智英樹的初始形象",
       "jp": "明智英樹の初期衣装",
-      "en": "Hideki Akechi’s default look",
+      "en": "Hideki Akechi's default look",
       "kr": "아케치 히데키의 기본 스킨."
     }
   },
@@ -7222,7 +7462,7 @@
       "chs": "命运之夏活动限定\n“这边的海风比较柔和，坐过来休息一会儿吧，看这个进度，在太阳落山之前我们的小城堡就可以搭建成功了，它会成为你喜欢的样子的～”",
       "chs_t": "命運之夏活動限定\n「這邊的海風比較柔和，坐過來休息一會兒吧，看這個進度，在太陽落山之前我們的小城堡就可以搭建成功了，它會成為你喜歡的樣子的～」",
       "jp": "「雀魂夏祭り・一姫当千」にて購入できる水着テーマの着せ替え衣装",
-      "en": "Summer of Destiny Exclusive\n\"The sea breeze here is rather gentle, come sit down and have a rest. At this pace, our little castle will be finished before the sun sets, and I’m sure you will like it!\"",
+      "en": "Summer of Destiny Exclusive\n\"The sea breeze here is rather gentle, come sit down and have a rest. At this pace, our little castle will be finished before the sun sets, and I'm sure you will like it!\"",
       "kr": "운명의 여름 한정 스킨.\n\"여기는 바닷바람이 부드럽네요. 앉아서 잠깐 쉬자구요. 해가 지기 전에 우리의 작은 성을 완성할 수 있을 것 같네요. 당신이 마음에 들어 할 거예요~\""
     },
     "lock_tips": {
@@ -7462,7 +7702,7 @@
       "chs": "轻库娘的初始形象",
       "chs_t": "輕庫娘的初始形象",
       "jp": "軽庫娘の初期衣装",
-      "en": "Keikumusume’s default look",
+      "en": "Keikumusume's default look",
       "kr": "케이쿠무스메의 기본 스킨."
     }
   },
@@ -7695,7 +7935,7 @@
       "chs": "莎拉的初始形象",
       "chs_t": "莎拉的初始形象",
       "jp": "サラの初期衣装",
-      "en": "Sara’s default look",
+      "en": "Sara's default look",
       "kr": "사라의 기본 스킨."
     }
   },
@@ -8328,7 +8568,7 @@
       "chs": "二之宫花的初始形象",
       "chs_t": "二之宮花的初始形象",
       "jp": "二之宮花の初期衣装",
-      "en": "Hana Ninomiya’s default look",
+      "en": "Hana Ninomiya's default look",
       "kr": "니노미야 하나의 기본 스킨."
     }
   },
@@ -8881,7 +9121,7 @@
       "chs": "白石奈奈的初始形象",
       "chs_t": "白石奈奈的初始形象",
       "jp": "白石奈々の初期衣装",
-      "en": "Nana Shiraishi’s default look",
+      "en": "Nana Shiraishi's default look",
       "kr": "시라이시 나나의 기본 스킨."
     }
   },
@@ -9354,7 +9594,7 @@
       "chs": "小鸟游雏田的初始形象",
       "chs_t": "小鳥遊雛田的初始形象",
       "jp": "小鳥遊雛田の初期衣装",
-      "en": "Hinata Takanashi’s default look",
+      "en": "Hinata Takanashi's default look",
       "kr": "타카나시 히나타의 기본 스킨."
     }
   },
@@ -9839,6 +10079,86 @@
     }
   },
   {
+    "id": 401908,
+    "type": 5,
+    "desc_jp2": "おひさまあったか～い、湯加減もばっちり～……。\nでも一番心がほぐれるのは、やっぱりバラの香りだね。\nお花の香りにこんなふうに包まれるの、久しぶり～！\nあなたも一緒だと、ますます癒される～。",
+    "character_id": 200019,
+    "path": "deco/character/401908",
+    "exchange_item_id": null,
+    "exchange_item_num": null,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": null,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": 1,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "温愈之境",
+      "chs_t": "溫愈之境",
+      "jp": "ぬくもりの温泉郷",
+      "en": "Morning Made Tender",
+      "kr": "따뜻한 치유"
+    },
+    "desc": {
+      "chs": "温愈之境活动限定\n“阳光暖暖的，水也刚刚好……连玫瑰都在散发喜悦的气息呢，这是最能让人舒缓心神的味道了。好久没有这样被花香包围了……和你一起在这里，果然很安心呢。”",
+      "chs_t": "溫癒之境活動限定\n「陽光暖暖的，水也剛剛好……連玫瑰都在散發喜悅的氣息呢，這是最能讓人舒緩心神的味道了。 好久沒有這樣被花香包圍了……和你一起在這裡，果然很安心呢。 」",
+      "jp": "「聖星の巡礼」にて購入できる、温泉テーマの着せ替え衣装。",
+      "en": "Morning Made Tender Exclusive\n\"The morning sun feels warm, and the water's just right... Even the roses seem happy soaking up the sunlight. Their scent is so calming – I've really missed being surrounded by flowers like this. And sharing it all with you... makes it even lovelier.\"",
+      "kr": "따뜻한 치유 한정 스킨.\n\"햇빛도 따뜻하고, 물도 딱 좋아…… 장미도 행복한 기운을 풍기고 있네. 정말 사람 마음을 편안하게 해주는 향이야. 이렇게 꽃향기에 둘러싸여 본 건 오랜만인데…… 너랑 함께 여기 있으니까, 역시 안심이 되네.\""
+    },
+    "lock_tips": {
+      "chs": "活动限定",
+      "chs_t": "活動限定",
+      "jp": "期間限定",
+      "en": "Event Exclusive",
+      "kr": "기간 한정"
+    }
+  },
+  {
     "id": 402001,
     "type": null,
     "desc_jp2": null,
@@ -9907,7 +10227,7 @@
       "chs": "五十岚阳菜的初始形象",
       "chs_t": "五十嵐陽菜的初始形象",
       "jp": "五十嵐陽菜の初期衣装",
-      "en": "Haruna Igarashi’s default look",
+      "en": "Haruna Igarashi's default look",
       "kr": "이가라시 하루나의 기본 스킨."
     }
   },
@@ -10380,7 +10700,7 @@
       "chs": "凉宫杏树的初始形象",
       "chs_t": "涼宮杏樹的初始形象",
       "jp": "涼宮杏樹の初期衣装",
-      "en": "Anju Suzumiya’s default look",
+      "en": "Anju Suzumiya's default look",
       "kr": "스즈미야 안쥬의 기본 스킨."
     }
   },
@@ -10933,7 +11253,7 @@
       "chs": "约瑟夫的初始形象",
       "chs_t": "約瑟夫的初始形象",
       "jp": "ジョセフの初期衣装",
-      "en": "Joseph’s default look",
+      "en": "Joseph's default look",
       "kr": "조셉의 기본 스킨."
     }
   },
@@ -11166,7 +11486,7 @@
       "chs": "斋藤治的初始形象",
       "chs_t": "齋藤治的初始形象",
       "jp": "斎藤治の初期衣装",
-      "en": "Osamu Saitou’s default look",
+      "en": "Osamu Saitou's default look",
       "kr": "사이토 오사무의 기본 스킨."
     }
   },
@@ -11479,7 +11799,7 @@
       "chs": "北见纱和子的初始形象",
       "chs_t": "北見紗和子的初始形象",
       "jp": "北見紗和子の初期衣装",
-      "en": "Sawako Kitami’s default look",
+      "en": "Sawako Kitami's default look",
       "kr": "키타미 사와코의 기본 스킨."
     }
   },
@@ -12032,7 +12352,7 @@
       "chs": "艾因的初始形象",
       "chs_t": "艾因的初始形象",
       "jp": "エインの初期衣装",
-      "en": "Ein’s default look",
+      "en": "Ein's default look",
       "kr": "에인의 기본 스킨."
     }
   },
@@ -12425,7 +12745,7 @@
       "chs": "雏桃的初始形象",
       "chs_t": "雛桃的初始形象",
       "jp": "雛桃の初期衣装",
-      "en": "Momo Hina’s default look",
+      "en": "Momo Hina's default look",
       "kr": "히나 모모의 기본 스킨."
     }
   },
@@ -12978,7 +13298,7 @@
       "chs": "月见山的初始形象",
       "chs_t": "月見山的初始形象",
       "jp": "月見山の初期衣装",
-      "en": "Zan Tsukimi’s default look",
+      "en": "Zan Tsukimi's default look",
       "kr": "츠키미 잔의 기본 스킨."
     }
   },
@@ -13371,7 +13691,7 @@
       "chs": "藤本绮罗的初始形象",
       "chs_t": "藤本綺羅的初始形象",
       "jp": "藤本キララの初期衣装",
-      "en": "Kirara Fujimoto’s default look",
+      "en": "Kirara Fujimoto's default look",
       "kr": "후지모토 키라라의 기본 스킨."
     }
   },
@@ -13776,6 +14096,86 @@
     }
   },
   {
+    "id": 402807,
+    "type": 4,
+    "desc_jp2": "「あっぶな～！ でもギリセーフ！\nにしし、いつも限定品の争奪戦で鍛えてっから、手はそこそこ速く動くんだよね～！\nにしても、このあたしに不意打ちとか、なかなか度胸あんじゃん！\n次はこっちの番だし！ 覚悟しな～！」",
+    "character_id": 200028,
+    "path": "deco/character/402807",
+    "exchange_item_id": null,
+    "exchange_item_num": null,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": null,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": null,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "欢颂邀约",
+      "chs_t": "歡頌邀約",
+      "jp": "歓びのキャロル",
+      "en": "Once Upon a Snowtime",
+      "kr": "겨울동화로의 초대"
+    },
+    "desc": {
+      "chs": "欢颂邀约活动限定\n“哟～被我接住了吧！嘻嘻，这手速可是我平时抢限量款练出来的～不过敢偷袭我，你的胆子倒是挺大的嘛！接下来换我进攻啦——看招看招！”",
+      "chs_t": "歡頌邀約活動限定\n「喲～被我接住了吧！ 嘻嘻，這手速可是我平時搶限量款練出來的～不過敢偷襲我，你的膽子倒是挺大的嘛！ 接下來換我進攻啦——看招看招！」",
+      "jp": "「聖星の巡礼」にて購入できる、クリスマステーマの着せ替え衣装。",
+      "en": "Once Upon a Snowtime Exclusive\n\"Cute try! You'll have to do better than that to catch me off guard – I never miss a limited-edition drop, y'know? Bold of you, though. My turn!\"",
+      "kr": "겨울동화로의 초대 한정 스킨.\n\"얍~ 내가 받았지! 히히, 평소에 한정판을 사수하기 위해 연습해서 손이 꽤 빠르다고~ 그런데 날 기습하다니, 꽤 간이 크네! 이제는 내가 공격할 차례다, 받아라, 받아!\""
+    },
+    "lock_tips": {
+      "chs": "活动限定",
+      "chs_t": "活動限定",
+      "jp": "期間限定",
+      "en": "Event Exclusive",
+      "kr": "기간 한정"
+    }
+  },
+  {
     "id": 402901,
     "type": null,
     "desc_jp2": null,
@@ -13844,7 +14244,7 @@
       "chs": "辉夜姬的初始形象",
       "chs_t": "輝夜姬的初始形象",
       "jp": "かぐや姫の初期衣装",
-      "en": "Kaguyahime’s default look",
+      "en": "Kaguyahime's default look",
       "kr": "카구야히메의 기본 스킨."
     }
   },
@@ -14397,7 +14797,7 @@
       "chs": "如月莲的初始形象",
       "chs_t": "如月蓮的初始形象",
       "jp": "如月蓮の初期衣装",
-      "en": "Ren Kisaragi’s default look",
+      "en": "Ren Kisaragi's default look",
       "kr": "키사라기 렌의 기본 스킨."
     }
   },
@@ -14710,7 +15110,7 @@
       "chs": "石原碓海的初始形象",
       "chs_t": "石原碓海的初始形象",
       "jp": "石原碓海の初期衣装",
-      "en": "Usumi Ishihara’s default look",
+      "en": "Usumi Ishihara's default look",
       "kr": "이시하라 우스미의 기본 스킨."
     }
   },
@@ -14863,7 +15263,7 @@
       "chs": "白色礼赞活动限定\n“圣诞活动的话，一般看雪花谈星星等圣诞老人？可是，我想带你去吃C'est的Yule log、季风屋的布朗尼、Éternité的黑森林……嗯，理由？因为把会带来幸福的东西分享给身边最亲近的人才是圣诞最美好的心愿啊～”",
       "chs_t": "白色禮贊活動限定\n「聖誕活動的話，一般看雪花談星星等聖誕老人？可是，我想帶你去吃C'est的Yule log、季風屋的布朗尼、Éternité的黑森林……嗯，理由？因為把會帶來幸福的東西分享給身邊最親近的人才是聖誕最美好的心願啊～」",
       "jp": "「冬日祭・西羽流光」にて購入できるクリスマステーマの限定着せ替え衣装",
-      "en": "\"Common Christmas activities would probably be looking at snowflakes, counting the stars and waiting for Santa? But I would like to take you to eat the Yule log cake at C'est, the brownie at The Monsoon, the Black Forest gateau at Éternité... Hmm, the reason? Sharing happiness with those you love is the best embodiment of the Chrismas spirit~\"",
+      "en": "\"Common Christmas activities would probably be looking at snowflakes, counting the stars and waiting for Santa? But I would like to take you to eat the Yule log cake at C'est, the brownie at The Monsoon, the Black Forest gateau at Éternité... Hmm, the reason? Sharing happiness with those you love is the best embodiment of the Christmas spirit~\"",
       "kr": "순백의 찬송가 한정 스킨.\n\"크리스마스엔 보통 눈송이와 별을 보며 산타클로스를 기다리지? 난 너랑 C'est의 Yule log, 몬순 하우스의 브라우니, éternité의 체리 생크림 케이크를 먹으러 가고 싶어…… 음, 왜냐고? 가장 가까운 사람과 행복해지는 음식을 나누는 게 크리스마스 소원이기 때문이지~\""
     },
     "lock_tips": {
@@ -15103,7 +15503,7 @@
       "chs": "艾丽莎的初始形象",
       "chs_t": "艾麗莎的初始形象",
       "jp": "エリサの初期衣装",
-      "en": "Eliisa’s default look",
+      "en": "Eliisa's default look",
       "kr": "엘리사의 기본 스킨."
     }
   },
@@ -15256,7 +15656,7 @@
       "chs": "睡前故事活动限定\n“丽莎丽莎都念完一整本童话书了，为什么狼先生还不想睡觉呢？要不丽莎丽莎给你数羊吧，一只羊、两只羊、三只羊……呼——呼——”",
       "chs_t": "睡前故事活動限定\n「麗莎麗莎都念完一整本童話書了，為什麼狼先生還不想睡覺呢？要不麗莎麗莎給你數羊吧，一隻羊、兩隻羊、三隻羊……呼——呼——」",
       "jp": "「アンカー牧場のクエスト」にて購入できるパジャマテーマの着せ替え衣装",
-      "en": "\"Liisa Liisa has done reading the entire fairytale. Why is Mr.Wolf still awake?Perhaps Liisa Liisa can count sheep for you, one sheep, two sheep, three sheep... Snore... Snore...\"",
+      "en": "\"Liisa Liisa has done reading the entire fairytale. Why is Mr. Wolf still awake? Perhaps Liisa Liisa can count sheep for you, one sheep, two sheep, three sheep... Snore... Snore...\"",
       "kr": "베드타임 스토리 한정 스킨.\n\"리사리사는 동화책 한 권을 벌써 다 읽었는데, 늑대 씨는 아직도 안 졸려요? 그럼 리사리사가 양을 세 줄게요. 양 한 마리, 양, 두 마리, 양 세 마리…… 쿨…… 쿨……\""
     },
     "lock_tips": {
@@ -15656,7 +16056,7 @@
       "chs": "寺崎千穗理的初始形象",
       "chs_t": "寺崎千穗理的初始形象",
       "jp": "寺崎千穂理の初期衣装",
-      "en": "Chihori Terasaki’s default look",
+      "en": "Chihori Terasaki's default look",
       "kr": "테라사키 치호리의 기본 스킨."
     }
   },
@@ -16049,7 +16449,7 @@
       "chs": "宫永咲的初始形象",
       "chs_t": "宮永咲的初始形象",
       "jp": "宮永咲の初期衣装",
-      "en": "Saki Miyanaga’s default look",
+      "en": "Saki Miyanaga's default look",
       "kr": "미야나가 사키의 기본 의상."
     }
   },
@@ -16362,7 +16762,7 @@
       "chs": "原村和的初始形象",
       "chs_t": "原村和的初始形象",
       "jp": "原村和の初期衣装",
-      "en": "Nodoka Haramura’s default look",
+      "en": "Nodoka Haramura's default look",
       "kr": "하라무라 노도카의 기본 의상."
     }
   },
@@ -16675,7 +17075,7 @@
       "chs": "天江衣的初始形象",
       "chs_t": "天江衣的初始形象",
       "jp": "天江衣の初期衣装",
-      "en": "Koromo Amae’s default look",
+      "en": "Koromo Amae's default look",
       "kr": "아마에 코로모의 기본 의상."
     }
   },
@@ -16988,7 +17388,7 @@
       "chs": "宫永照的初始形象",
       "chs_t": "宮永照的初始形象",
       "jp": "宮永照の初期衣装",
-      "en": "Teru Miyanaga’s default look",
+      "en": "Teru Miyanaga's default look",
       "kr": "미야나가 테루의 기본 의상."
     }
   },
@@ -17301,7 +17701,7 @@
       "chs": "福姬的初始形象",
       "chs_t": "福姬的初始形象",
       "jp": "福姫の初期衣装",
-      "en": "Fu Ji’s default look",
+      "en": "Fu Ji's default look",
       "kr": "후지의 기본 스킨."
     }
   },
@@ -17854,7 +18254,7 @@
       "chs": "七夕的初始形象",
       "chs_t": "七夕的初始形象",
       "jp": "七夕の初期衣装",
-      "en": "Qi Xi’s default look",
+      "en": "Qi Xi's default look",
       "kr": "치시의 기본 스킨."
     }
   },
@@ -18247,7 +18647,7 @@
       "chs": "蛇喰梦子的初始形象",
       "chs_t": "蛇喰夢子的初始形象",
       "jp": "蛇喰夢子の初期衣装",
-      "en": "Yumeko Jabami’s default look",
+      "en": "Yumeko Jabami's default look",
       "kr": "Yumeko Jabami’s default look"
     }
   },
@@ -18480,7 +18880,7 @@
       "chs": "早乙女芽亚里的初始形象",
       "chs_t": "早乙女芽亞里的初始形象",
       "jp": "早乙女芽亜里の初期衣装",
-      "en": "Mary Saotome’s default look",
+      "en": "Mary Saotome's default look",
       "kr": "Mary Saotome’s default look"
     }
   },
@@ -18713,7 +19113,7 @@
       "chs": "生志摩妄的初始形象",
       "chs_t": "生志摩妄的初始形象",
       "jp": "生志摩妄の初期衣装",
-      "en": "Midari Ikishima’s default look",
+      "en": "Midari Ikishima's default look",
       "kr": "Midari Ikishima’s default look"
     }
   },
@@ -18946,7 +19346,7 @@
       "chs": "桃喰绮罗莉的初始形象",
       "chs_t": "桃喰綺羅莉的初始形象",
       "jp": "桃喰綺羅莉の初期衣装",
-      "en": "Kirari Momobami’s default look",
+      "en": "Kirari Momobami's default look",
       "kr": "Kirari Momobami’s default look"
     }
   },
@@ -19179,7 +19579,7 @@
       "chs": "七海礼奈的初始形象",
       "chs_t": "七海禮奈的初始形象",
       "jp": "七海礼奈の初期衣装",
-      "en": "Reina Nanami’s default look",
+      "en": "Reina Nanami's default look",
       "kr": "나나미 레이나의 기본 스킨."
     }
   },
@@ -19652,7 +20052,7 @@
       "chs": "A-37的初始形象",
       "chs_t": "A-37的初始形象",
       "jp": "A-37の初期衣装",
-      "en": "A-37’s default look",
+      "en": "A-37's default look",
       "kr": "A-37의 기본 스킨."
     }
   },
@@ -19977,6 +20377,86 @@
     }
   },
   {
+    "id": 404506,
+    "type": 4,
+    "desc_jp2": "「準備は整った。さあ、手を。\nここから先は、ずっと君の傍で守ろう。」",
+    "character_id": 200045,
+    "path": "deco/character/404506",
+    "exchange_item_id": null,
+    "exchange_item_num": null,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": null,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": 1,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "欢颂邀约",
+      "chs_t": "歡頌邀約",
+      "jp": "歓びのキャロル",
+      "en": "Once Upon a Snowtime",
+      "kr": "겨울동화로의 초대"
+    },
+    "desc": {
+      "chs": "欢颂邀约活动限定\n“一切已准备妥当。请，将手交给我吧。接下来的路，我都会守在你身边。”",
+      "chs_t": "歡頌邀約活動限定\n「一切已準備妥當。 請，將手交給我吧。 接下來的路，我都會守在你身邊。 」",
+      "jp": "「聖星の巡礼」にて購入できる、クリスマステーマの着せ替え衣装。",
+      "en": "Once Upon a Snowtime Exclusive\n\"All is prepared. Please... may I have your hand? I'll be right beside you, tonight and always.\"",
+      "kr": "겨울동화로의 초대 한정 스킨.\n\"모든 준비가 끝났습니다. 자, 제게 손을 주시죠. 앞으로의 길은 제가 곁에서 지키겠습니다.\""
+    },
+    "lock_tips": {
+      "chs": "活动限定",
+      "chs_t": "活動限定",
+      "jp": "期間限定",
+      "en": "Event Exclusive",
+      "kr": "기간 한정"
+    }
+  },
+  {
     "id": 404601,
     "type": null,
     "desc_jp2": null,
@@ -20045,7 +20525,7 @@
       "chs": "姬川响的初始形象",
       "chs_t": "姬川響的初始形象",
       "jp": "姫川響の初期衣装",
-      "en": "Hibiki Himekawa’s default look",
+      "en": "Hibiki Himekawa's default look",
       "kr": "히메카와 히비키의 기본 스킨."
     }
   },
@@ -20358,7 +20838,7 @@
       "chs": "莱恩的初始形象",
       "chs_t": "萊恩的初始形象",
       "jp": "ライアンの初期衣装",
-      "en": "Ryan’s default look",
+      "en": "Ryan's default look",
       "kr": "라이언의 기본 스킨."
     }
   },
@@ -20511,7 +20991,7 @@
       "chs": "甜蜜魔法活动限定\n“嘘——现在是莱恩的专属魔法时间哦，把手放在盒子上，想着你最喜欢的事物……好的，我已经听到你的心声了，现在打开盒子吧……咚咚——是我哦！果然我才是姐姐最喜欢的存在呢～”",
       "chs_t": "甜蜜魔法活動限定\n「噓——現在是萊恩的專屬魔法時間哦，把手放在盒子上，想著你最喜歡的事物……好的，我已經聽到你的心聲了，現在打開盒子吧……咚咚——是我哦！果然我才是姐姐最喜歡的存在呢～」",
       "jp": "「陽菜からの年賀状」にて購入できるクリスマステーマの着せ替え衣装",
-      "en": "Sugary Magic Exclusive\n\"Shhh— Now is Ryan's magic time! Put your hand on the box and think of what you like... Mhm, I've heard your heart, open it up... Ta-da, it's me! Sure enough, I am onesan's favorite!\"",
+      "en": "Sugary Magic Exclusive\n\"Shhh— Now is Ryan's magic time! Put your hand on the box and think of what you like... Mhm, I've heard your heart, open it up... Ta-da, it's me! Sure enough, I am onee-sama's favorite!\"",
       "kr": "스위트 매직 한정 스킨.\n\"쉿…… 지금은 라이언의 단독 마술 공연 시간이에요. 손을 상자 위에 올리고, 가장 좋아하는 것을 떠올려 보세요…… 네, 제가 누님의 마음의 소리를 들었어요. 이제 상자를 열어 보세요…… 짜잔! 저예요! 역시 누님이 제일 좋아하는 건 저였네요~\""
     },
     "lock_tips": {
@@ -20751,7 +21231,7 @@
       "chs": "森川绫子的初始形象",
       "chs_t": "森川綾子的初始形象",
       "jp": "森川綾子の初期衣装",
-      "en": "Ayako Morikawa’s default look",
+      "en": "Ayako Morikawa's default look",
       "kr": "모리카와 아야코의 기본 스킨."
     }
   },
@@ -21224,7 +21704,7 @@
       "chs": "泷川夏彦的初始形象",
       "chs_t": "瀧川夏彥的初始形象",
       "jp": "滝川夏彦の初期衣装",
-      "en": "Natsuhiko Takikawa’s default look",
+      "en": "Natsuhiko Takikawa's default look",
       "kr": "타키가와 나츠히코의 기본 스킨."
     }
   },
@@ -21617,7 +22097,7 @@
       "chs": "赤木茂的初始形象",
       "chs_t": "赤木茂的初始形象",
       "jp": "赤木しげるの初期衣装",
-      "en": "Shigeru Akagi’s default look",
+      "en": "Shigeru Akagi's default look",
       "kr": "아카기 시게루의 기본 스킨."
     }
   },
@@ -21930,7 +22410,7 @@
       "chs": "鹫巢岩的初始形象",
       "chs_t": "鷲巢巖的初始形象",
       "jp": "鷲巣巌の初期衣装",
-      "en": "Iwao Washizu’s default look",
+      "en": "Iwao Washizu's default look",
       "kr": "와시즈 이와오의 기본 스킨."
     }
   },
@@ -22243,7 +22723,7 @@
       "chs": "西园寺一羽的初始形象",
       "chs_t": "西園寺一羽的初始形象",
       "jp": "西園寺一羽の初期衣装",
-      "en": "Kazuha Saionji’s default look",
+      "en": "Kazuha Saionji's default look",
       "kr": "사이온지 카즈하의 기본 스킨."
     }
   },
@@ -22396,7 +22876,7 @@
       "chs": "小野寺七羽的初始形象",
       "chs_t": "小野寺七羽的初始形象",
       "jp": "小野寺七羽の初期衣装",
-      "en": "Nanaha Onodera’s default look",
+      "en": "Nanaha Onodera's default look",
       "kr": "오노데라 나나하의 기본 스킨."
     }
   },
@@ -22709,7 +23189,7 @@
       "chs": "夏弥尔的初始形象",
       "chs_t": "夏彌爾的初始形象",
       "jp": "サミールの初期衣装",
-      "en": "Sammir’s default look",
+      "en": "Sammir's default look",
       "kr": "사미르의 기본 스킨."
     }
   },
@@ -23102,7 +23582,7 @@
       "chs": "四宫辉夜的初始形象",
       "chs_t": "四宮輝夜的初始形象",
       "jp": "四宮かぐやの初期衣装",
-      "en": "Kaguya Shinomiya’s default look",
+      "en": "Kaguya Shinomiya's default look",
       "kr": "Kaguya Shinomiya’s default look"
     }
   },
@@ -23335,7 +23815,7 @@
       "chs": "白银御行的初始形象",
       "chs_t": "白銀御行的初始形象",
       "jp": "白銀御行の初期衣装",
-      "en": "Miyuki Shirogane’s default look",
+      "en": "Miyuki Shirogane's default look",
       "kr": "Miyuki Shirogane’s default look"
     }
   },
@@ -23568,7 +24048,7 @@
       "chs": "早坂爱的初始形象",
       "chs_t": "早坂愛的初始形象",
       "jp": "早坂愛の初期衣装",
-      "en": "Ai Hayasaka’s default look",
+      "en": "Ai Hayasaka's default look",
       "kr": "Ai Hayasaka’s default look"
     }
   },
@@ -23801,7 +24281,7 @@
       "chs": "白银圭的初始形象",
       "chs_t": "白銀圭的初始形象",
       "jp": "白銀圭の初期衣装",
-      "en": "Kei Shirogane’s default look",
+      "en": "Kei Shirogane's default look",
       "kr": "Kei Shirogane’s default look"
     }
   },
@@ -24034,7 +24514,7 @@
       "chs": "柚的初始形象",
       "chs_t": "柚的初始形象",
       "jp": "ゆずの初期衣装",
-      "en": "Yuzu’s default look",
+      "en": "Yuzu's default look",
       "kr": "유즈의 기본 스킨."
     }
   },
@@ -24107,7 +24587,7 @@
       "chs": "与角色【柚】缔结契约后获得\n“很厉害嘛，居然真的可以找到这里来，姑且就算你通过了魔女的试炼吧，通关奖励就是这个——《100天初级魔女速成训练》！怎么？你对柚亲自撰写的训练方法有什么不满吗？如果没有，那么就从今天开始学习吧，小熊猫分队的成员们会好好监督你的～”",
       "chs_t": "與角色【柚】締結契約後獲得\n「很厲害嘛，居然真的可以找到這裡來，姑且就算你通過了魔女的試煉吧，通關獎勵就是這個——《100天初級魔女速成訓練》！怎麼？你對柚親自撰寫的訓練方法有什麼不滿嗎？如果沒有，那麼就從今天開始學習吧，小貓熊分隊的成員們會好好監督你的～」",
       "jp": "ゆずと契約を結んだ時に入手できる着せ替え衣装",
-      "en": "\"Wow, I didn't imagine you would be able to find this place. In this case, let's say you past the witch's trial, and this is your reward: 'How to Become a Witch in 100 Days - Beginner's Level'. Well? Are you unsatisfied with this brilliant training manual I wrote myself? If not, then start practicing today, the Red Panda Squad will keep an eye on you!“",
+      "en": "\"Wow, I didn't imagine you would be able to find this place. In this case, let's say you past the witch's trial, and this is your reward: 'How to Become a Witch in 100 Days - Beginner's Level'. Well? Are you unsatisfied with this brilliant training manual I wrote myself? If not, then start practicing today, the Red Panda Squad will keep an eye on you!\"",
       "kr": "유즈와 계약을 맺었을 때 획득 가능한 스킨.\n\"대단하군, 정말 찾아오다니, 일단 마녀 테스트를 통과한 셈으로 치고, 통과 보상은 바로 이거인 거다……<100일 초급 마녀 속성 훈련> 어째, 유즈가 직접 작성한 훈련법에 불만이 있는 거야? 없으면 오늘부터 공부하도록. 레서판다즈가 널 감시할 거다~\""
     },
     "lock_tips": {
@@ -24587,7 +25067,7 @@
       "chs": "泽克斯的初始形象",
       "chs_t": "澤克斯的初始形象",
       "jp": "ゼクスの初期衣装",
-      "en": "Zechs’s default look",
+      "en": "Zechs's default look",
       "kr": "잭스의 기본 스킨."
     }
   },
@@ -24660,7 +25140,7 @@
       "chs": "与角色【泽克斯】缔结契约后获得\n“唔……嗯唔唔唔唔……喂！老子的意思是把那边的拭剑油递过来，不是让你把老子嘴上的棉布拿走，都在一起这么久了，这点递个眼神就该懂的默契居然没有吗……喂！喂！这个时候比起生气，不是应该优先跟老子培养默契吗？！”",
       "chs_t": "與角色【澤克斯】締結契約後獲得\n「唔……嗯唔唔唔唔……喂！老子的意思是把那邊的拭劍油遞過來，不是讓你把老子嘴上的棉布拿走，都在一起這麼久了，這點遞個眼神就該懂的默契居然沒有嗎……喂！喂！這個時候比起生氣，不是應該優先跟老子培養默契嗎？！」",
       "jp": "ゼクスと契約を結んだ時に入手できる着せ替え衣装",
-      "en": "”Woof... Um hmm hrmm... Hey! I meant give me the sword maintenance oil over there, not taking the cloth from my mouth! With how long we've known each other, you should be able to understand my intention just by looking into my eyes... Hey! Hey! Instead of getting angry, shouldn't you make more effort to build rapport with me?!\"",
+      "en": "\"Woof... Um hmm hrmm... Hey! I meant give me the sword maintenance oil over there, not taking the cloth from my mouth! With how long we've known each other, you should be able to understand my intention just by looking into my eyes... Hey! Hey! Instead of getting angry, shouldn't you make more effort to build rapport with me?!\"",
       "kr": "잭스와 계약을 맺었을 때 획득 가능한 스킨.\n\"우… 음… 우우음…… 어이! 내 말은 저쪽에 있는 검 닦는 기름을 건네달라는 거지, 내 입에 있는 헝겊을 가져가라는 게 아니라구. 이렇게 오랫동안 함께 했는데, 이 정도 손발도 안 맞는다는 건가… 어이, 어이! 이럴 땐 화를 내기 전에 먼저 나랑 손발 맞추는 연습부터 해야 하지 않겠나?!\""
     },
     "lock_tips": {
@@ -24900,7 +25380,7 @@
       "chs": "北原莉莉的初始形象",
       "chs_t": "北原莉莉的初始形象",
       "jp": "北原リリィの初期衣装",
-      "en": "Lily Kitahara’s default look",
+      "en": "Lily Kitahara's default look",
       "kr": "키타하라 릴리 기본 의상."
     }
   },
@@ -25053,7 +25533,7 @@
       "chs": "竹井久的初始形象",
       "chs_t": "竹井久的初始形象",
       "jp": "竹井久の初期衣装",
-      "en": "Hisa Takei’s default look",
+      "en": "Hisa Takei's default look",
       "kr": "타케이 히사의 기본 스킨."
     }
   },
@@ -25286,7 +25766,7 @@
       "chs": "福路美穗子的初始形象",
       "chs_t": "福路美穗子的初始形象",
       "jp": "福路美穂子の初期衣装",
-      "en": "Mihoko Fukuji’s default look",
+      "en": "Mihoko Fukuji's default look",
       "kr": "후쿠지 미호코의 기본 스킨."
     }
   },
@@ -25519,7 +25999,7 @@
       "chs": "新子憧的初始形象",
       "chs_t": "新子憧的初始形象",
       "jp": "新子憧の初期衣装",
-      "en": "Ako Atarashi’s default look",
+      "en": "Ako Atarashi's default look",
       "kr": "아타라시 아코의 기본 스킨."
     }
   },
@@ -25752,7 +26232,7 @@
       "chs": "园城寺怜的初始形象",
       "chs_t": "園城寺怜的初始形象",
       "jp": "園城寺怜の初期衣装",
-      "en": "Toki Onjouji’s default look",
+      "en": "Toki Onjouji's default look",
       "kr": "온죠지 토키의 기본 스킨."
     }
   },
@@ -25985,7 +26465,7 @@
       "chs": "四宫冬实的初始形象",
       "chs_t": "四宮冬實的初始形象",
       "jp": "四宮冬実の初期衣装",
-      "en": "Fuyumi Shinomiya’s default look",
+      "en": "Fuyumi Shinomiya's default look",
       "kr": "시노미야 후유미의 기본 스킨."
     }
   },
@@ -26458,7 +26938,7 @@
       "chs": "青鸾的初始形象",
       "chs_t": "青鸞的初始形象",
       "jp": "セイランの初期衣装",
-      "en": "Qing Luan’s default look",
+      "en": "Qing Luan's default look",
       "kr": "칭난의 기본 스킨."
     }
   },
@@ -26771,7 +27251,7 @@
       "chs": "如月彩音的初始形象",
       "chs_t": "如月彩音的初始形象",
       "jp": "如月彩音の初期衣装",
-      "en": "Ayane Kisaragi’s default look",
+      "en": "Ayane Kisaragi's default look",
       "kr": "키사라기 아야네의 기본 스킨."
     }
   },
@@ -27164,7 +27644,7 @@
       "chs": "未来的初始形象",
       "chs_t": "未來的初始形象",
       "jp": "未来の初期衣装",
-      "en": "Mirai’s default look",
+      "en": "Mirai's default look",
       "kr": "미라이의 기본 스킨."
     }
   },
@@ -27477,7 +27957,7 @@
       "chs": "鲁鲁修·兰佩洛基的初始形象",
       "chs_t": "魯路修·蘭佩洛基的初始形象",
       "jp": "ルルーシュ・ランペルージの初期衣装",
-      "en": "Lelouch Lamperouge’s default look",
+      "en": "Lelouch Lamperouge's default look",
       "kr": "를르슈 람페르지의 기본 스킨."
     }
   },
@@ -27710,7 +28190,7 @@
       "chs": "C.C.的初始形象",
       "chs_t": "C.C.的初始形象",
       "jp": "C.C.の初期衣装",
-      "en": "C.C.’s default look",
+      "en": "C.C.'s default look",
       "kr": "C.C.의 기본 스킨."
     }
   },
@@ -27943,7 +28423,7 @@
       "chs": "枢木朱雀的初始形象",
       "chs_t": "樞木朱雀的初始形象",
       "jp": "枢木スザクの初期衣装",
-      "en": "Suzaku Kururugi’s default look",
+      "en": "Suzaku Kururugi's default look",
       "kr": "쿠루루기 스자쿠의 기본 스킨."
     }
   },
@@ -28176,7 +28656,7 @@
       "chs": "红月卡莲的初始形象",
       "chs_t": "紅月卡蓮的初始形象",
       "jp": "紅月カレンの初期衣装",
-      "en": "Kallen Kouzuki’s default look",
+      "en": "Kallen Kouzuki's default look",
       "kr": "코즈키 카렌의 기본 스킨."
     }
   },
@@ -28409,7 +28889,7 @@
       "chs": "岚星的初始形象",
       "chs_t": "嵐星的初始形象",
       "jp": "嵐星の初期衣装",
-      "en": "Ransei’s default look",
+      "en": "Ransei's default look",
       "kr": "란세이의 기본 스킨."
     }
   },
@@ -28722,7 +29202,7 @@
       "chs": "凌的初始形象",
       "chs_t": "凌的初始形象",
       "jp": "リンの初期衣装",
-      "en": "Ling’s default look",
+      "en": "Ling's default look",
       "kr": "린의 기본 스킨."
     }
   },
@@ -29035,7 +29515,7 @@
       "chs": "东城玄音的初始形象",
       "chs_t": "東城玄音的初始形象",
       "jp": "東城玄音の初期衣装",
-      "en": "Kurone Toujou’s default look",
+      "en": "Kurone Toujou's default look",
       "kr": "토죠 쿠로네의 기본 스킨."
     }
   },
@@ -29188,7 +29668,7 @@
       "chs": "汉娜的初始形象",
       "chs_t": "漢娜的初始形象",
       "jp": "ハンナの初期衣装",
-      "en": "Hannah’s default look",
+      "en": "Hannah's default look",
       "kr": "한나의 기본 스킨."
     }
   },
@@ -29421,7 +29901,7 @@
       "chs": "穆萨的初始形象",
       "chs_t": "穆薩的初始形象",
       "jp": "ムーサの初期衣装",
-      "en": "Musa’s default look",
+      "en": "Musa's default look",
       "kr": "무사의 기본 스킨."
     }
   },
@@ -29654,7 +30134,7 @@
       "chs": "伊莉雅的初始形象",
       "chs_t": "伊莉雅的初始形象",
       "jp": "イリヤの初期衣装",
-      "en": "Illya’s default look",
+      "en": "Illya's default look",
       "kr": "Illya’s default look"
     }
   },
@@ -29887,7 +30367,7 @@
       "chs": "美游的初始形象",
       "chs_t": "美遊的初始形象",
       "jp": "美遊の初期衣装",
-      "en": "Miyu’s default look",
+      "en": "Miyu's default look",
       "kr": "Miyu’s default look"
     }
   },
@@ -30120,7 +30600,7 @@
       "chs": "小黑的初始形象",
       "chs_t": "小黑的初始形象",
       "jp": "クロの初期衣装",
-      "en": "Kuro’s default look",
+      "en": "Kuro's default look",
       "kr": "Kuro’s default look"
     }
   },
@@ -30353,7 +30833,7 @@
       "chs": "吉尔的初始形象",
       "chs_t": "吉爾的初始形象",
       "jp": "ギルの初期衣装",
-      "en": "Gil’s default look",
+      "en": "Gil's default look",
       "kr": "Gil’s default look"
     }
   },
@@ -30586,7 +31066,7 @@
       "chs": "伊芙·克里斯特的初始形象",
       "chs_t": "伊芙·克里斯特的初始形象",
       "jp": "イブの初期衣装",
-      "en": "Eve Krist’s default look",
+      "en": "Eve Krist's default look",
       "kr": "이브의 기본 스킨."
     }
   },
@@ -30899,7 +31379,7 @@
       "chs": "琳琅的初始形象",
       "chs_t": "琳琅的初始形象",
       "jp": "琳琅の初期衣装",
-      "en": "Lin Lang’s default look",
+      "en": "Lin Lang's default look",
       "kr": "링랑의 기본 스킨."
     }
   },
@@ -31212,7 +31692,7 @@
       "chs": "袁枫的初始形象",
       "chs_t": "袁楓的初始形象",
       "jp": "袁楓の初期衣装",
-      "en": "Yuan Feng’s default look",
+      "en": "Yuan Feng's default look",
       "kr": "웬펑의 기본 스킨."
     }
   },
@@ -31445,7 +31925,7 @@
       "chs": "砂狼白子的初始形象",
       "chs_t": "砂狼白子的初始形象",
       "jp": "シロコの初期衣装",
-      "en": "Shiroko’s default look",
+      "en": "Shiroko's default look",
       "kr": "시로코의 기본 스킨."
     }
   },
@@ -31678,7 +32158,7 @@
       "chs": "小鸟游星野的初始形象",
       "chs_t": "小鳥遊星野的初始形象",
       "jp": "ホシノの初期衣装",
-      "en": "Hoshino’s default look",
+      "en": "Hoshino's default look",
       "kr": "호시노의 기본 스킨."
     }
   },
@@ -31911,7 +32391,7 @@
       "chs": "陆八魔爱露的初始形象",
       "chs_t": "陸八魔亞瑠的初始形象",
       "jp": "アルの初期衣装",
-      "en": "Aru’s default look",
+      "en": "Aru's default look",
       "kr": "아루의 기본 스킨."
     }
   },
@@ -32144,7 +32624,7 @@
       "chs": "浅黄睦月的初始形象",
       "chs_t": "淺黃無月的初始形象",
       "jp": "ムツキの初期衣装",
-      "en": "Mutsuki’s default look",
+      "en": "Mutsuki's default look",
       "kr": "무츠키의 기본 스킨."
     }
   },
@@ -32377,7 +32857,7 @@
       "chs": "玖辻的初始形象",
       "chs_t": "玖辻的初始形象",
       "jp": "玖辻の初期衣装",
-      "en": "Kutsuji’s default look",
+      "en": "Kutsuji's default look",
       "kr": "쿠츠지의 기본 스킨."
     }
   },
@@ -32610,7 +33090,7 @@
       "chs": "希里的初始形象",
       "chs_t": "希里的初始形象",
       "jp": "ヒーリの初期衣装",
-      "en": "Ciri’s default look",
+      "en": "Ciri's default look",
       "kr": "힐리의 기본 스킨."
     }
   },
@@ -32843,7 +33323,7 @@
       "chs": "局的初始形象",
       "chs_t": "局的初始形象",
       "jp": "局の初期衣装",
-      "en": "Ju’s default look",
+      "en": "Ju's default look",
       "kr": "죠의 기본 스킨."
     }
   },
@@ -33076,7 +33556,7 @@
       "chs": "莱娅的初始形象",
       "chs_t": "萊婭的初始形象",
       "jp": "レイアの初期衣装",
-      "en": "Leia’s default look",
+      "en": "Leia's default look",
       "kr": "레아의 기본 스킨."
     }
   },
@@ -33389,7 +33869,7 @@
       "chs": "辛西娅的初始形象",
       "chs_t": "辛西婭的初始形象",
       "jp": "シンシアの初期衣装",
-      "en": "Cynthia’s default look",
+      "en": "Cynthia's default look",
       "kr": "신시아의 기본 스킨."
     }
   },
@@ -33622,7 +34102,7 @@
       "chs": "南枫花的初始形象",
       "chs_t": "南楓花的初始形象",
       "jp": "南楓花の初期衣装",
-      "en": "Fuuka Minami’s default look",
+      "en": "Fuuka Minami's default look",
       "kr": "미나미 후우카의 기본 스킨."
     }
   },
@@ -33775,7 +34255,7 @@
       "chs": "非名的初始形象",
       "chs_t": "非名的初始形象",
       "jp": "非名の初期衣装",
-      "en": "Fei Ming’s default look",
+      "en": "Fei Ming's default look",
       "kr": "페이밍의 기본 스킨."
     }
   },
@@ -33928,7 +34408,7 @@
       "chs": "萨塔恩的初始形象",
       "chs_t": "薩塔恩的初始形象",
       "jp": "サターンの初期衣装",
-      "en": "Saturne’s default look",
+      "en": "Saturne's default look",
       "kr": "새턴의 기본 스킨."
     }
   },
@@ -34161,7 +34641,7 @@
       "chs": "花语青的初始形象",
       "chs_t": "花語青的初始形象",
       "jp": "花 語青の初期衣装",
-      "en": "Hua Yuqing’s default look",
+      "en": "Hua Yuqing's default look",
       "kr": "화 위칭의 기본 스킨."
     }
   },
@@ -34394,7 +34874,7 @@
       "chs": "花语白的初始形象",
       "chs_t": "花語白的初始形象",
       "jp": "花 語白の初期衣装",
-      "en": "Hua Yubai’s default look",
+      "en": "Hua Yubai's default look",
       "kr": "화 위바이의 기본 스킨."
     }
   },
@@ -34627,7 +35107,7 @@
       "chs": "浅仓透的初始形象",
       "chs_t": "浅倉透的初始形象",
       "jp": "浅倉 透の初期衣装",
-      "en": "Toru Asakura’s default look",
+      "en": "Toru Asakura's default look",
       "kr": "아사쿠라 토오루의 기본 스킨."
     }
   },
@@ -34860,7 +35340,7 @@
       "chs": "樋口圆香的初始形象",
       "chs_t": "樋口圓香的初始形象",
       "jp": "樋口円香の初期衣装",
-      "en": "Madoka Higuchi’s default look",
+      "en": "Madoka Higuchi's default look",
       "kr": "히구치 마도카의 기본 스킨."
     }
   },
@@ -35093,7 +35573,7 @@
       "chs": "福丸小糸的初始形象",
       "chs_t": "福丸小糸的初始形象",
       "jp": "福丸小糸の初期衣装",
-      "en": "Koito Fukumaru’s default look",
+      "en": "Koito Fukumaru's default look",
       "kr": "후쿠마루 코이토의 기본 스킨."
     }
   },
@@ -35326,7 +35806,7 @@
       "chs": "市川雏菜的初始形象",
       "chs_t": "市川雛菜的初始形象",
       "jp": "市川雛菜の初期衣装",
-      "en": "Hinana Ichikawa’s default look",
+      "en": "Hinana Ichikawa's default look",
       "kr": "이치카와 히나나의 기본 스킨."
     }
   },
@@ -35559,7 +36039,7 @@
       "chs": "简的初始形象",
       "chs_t": "簡的初始形象",
       "jp": "ジェーンの初期衣装",
-      "en": "Jane’s default look",
+      "en": "Jane's default look",
       "kr": "제인의 기본 스킨."
     }
   },
@@ -35792,7 +36272,7 @@
       "chs": "元宵的初始形象",
       "chs_t": "元宵的初始形象",
       "jp": "元宵の初期衣装",
-      "en": "Yuan Xiao’s default look",
+      "en": "Yuan Xiao's default look",
       "kr": "유엔샤오의 기본 스킨."
     }
   },
@@ -36105,7 +36585,7 @@
       "chs": "间桐樱的初始形象",
       "chs_t": "間桐櫻的初始形象",
       "jp": "間桐桜の初期衣装",
-      "en": "Sakura Matou’s default look",
+      "en": "Sakura Matou's default look",
       "kr": "마토 사쿠라의 기본 스킨."
     }
   },
@@ -36338,7 +36818,7 @@
       "chs": "远坂凛的初始形象",
       "chs_t": "遠坂凜的初始形象",
       "jp": "遠坂凛の初期衣装",
-      "en": "Rin Tohsaka’s default look",
+      "en": "Rin Tohsaka's default look",
       "kr": "토오사카 린의 기본 스킨."
     }
   },
@@ -36571,7 +37051,7 @@
       "chs": "Saber的初始形象",
       "chs_t": "Saber的初始形象",
       "jp": "セイバーの初期衣装",
-      "en": "Saber’s default look",
+      "en": "Saber's default look",
       "kr": "세이버의 기본 스킨."
     }
   },
@@ -36804,7 +37284,7 @@
       "chs": "Archer的初始形象",
       "chs_t": "Archer的初始形象",
       "jp": "アーチャーの初期衣装",
-      "en": "Archer’s default look",
+      "en": "Archer's default look",
       "kr": "아처의 기본 스킨."
     }
   },
@@ -37270,7 +37750,7 @@
       "chs": "坂田银时的初始形象",
       "chs_t": "坂田銀時的初始形象",
       "jp": "坂田銀時の初期衣装",
-      "en": "Gintoki Sakata’s default look",
+      "en": "Gintoki Sakata's default look",
       "kr": "사카타 긴토키의 기본 스킨."
     }
   },
@@ -37503,7 +37983,7 @@
       "chs": "桂小太郎的初始形象",
       "chs_t": "桂小太郎的初始形象",
       "jp": "桂小太郎の初期衣装",
-      "en": "Kotaro Katsura’s default look",
+      "en": "Kotaro Katsura's default look",
       "kr": "카츠라 코타로의 기본 스킨."
     }
   },
@@ -37736,7 +38216,7 @@
       "chs": "高杉晋助的初始形象",
       "chs_t": "高杉晉助的初始形象",
       "jp": "高杉晋助の初期衣装",
-      "en": "Shinsuke Takasugi’s default look",
+      "en": "Shinsuke Takasugi's default look",
       "kr": "타카스기 신스케의 기본 스킨."
     }
   },
@@ -37969,7 +38449,7 @@
       "chs": "坂本辰马的初始形象",
       "chs_t": "坂本辰馬的初始形象",
       "jp": "坂本辰馬の初期衣装",
-      "en": "Tatsuma Sakamoto’s default look",
+      "en": "Tatsuma Sakamoto's default look",
       "kr": "사카모토 타츠마의 기본 스킨."
     }
   },
@@ -38202,7 +38682,7 @@
       "chs": "弥拉的初始形象",
       "chs_t": "彌拉的初始形象",
       "jp": "ミラの初期衣装",
-      "en": "Mila’s default look",
+      "en": "Mila's default look",
       "kr": "밀라의 기본 스킨."
     }
   },
@@ -38435,7 +38915,7 @@
       "chs": "北落的初始形象",
       "chs_t": "北落的初始形象",
       "jp": "北落の初期衣装",
-      "en": "Hokuraku’s default look",
+      "en": "Hokuraku's default look",
       "kr": "호쿠라쿠의 기본 스킨."
     }
   },
@@ -38588,7 +39068,7 @@
       "chs": "筱原米亚的初始形象",
       "chs_t": "筱原米亞的初始形象",
       "jp": "篠原 ミアの初期衣装",
-      "en": "Mia Shinohara’s default look",
+      "en": "Mia Shinohara's default look",
       "kr": "시노하라 미야의 기본 스킨."
     }
   },
@@ -38821,7 +39301,7 @@
       "chs": "金乌的初始形象",
       "chs_t": "金烏的初始形象",
       "jp": "キンウの初期衣装",
-      "en": "Jin Wu’s default look",
+      "en": "Jin Wu's default look",
       "kr": "킨우의 기본 스킨."
     }
   },
@@ -38903,6 +39383,86 @@
       "jp": "契約を結ぶ",
       "en": "Bond",
       "kr": "계약"
+    }
+  },
+  {
+    "id": 40012003,
+    "type": 4,
+    "desc_jp2": "「ご、ごめんなちゃい！\nここに隠れて、冬のサプライズをするつもりだったのでちが、箱の中がぽかぽかで、キンウ、ちょっとだけ、うとうとちちゃいまちた……。\nわ、笑わないでほちいでち……！」",
+    "character_id": 20000120,
+    "path": "deco/character/40012003",
+    "exchange_item_id": null,
+    "exchange_item_num": null,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": null,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": 1,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "欢颂邀约",
+      "chs_t": "歡頌邀約",
+      "jp": "歓びのキャロル",
+      "en": "Once Upon a Snowtime",
+      "kr": "겨울동화로의 초대"
+    },
+    "desc": {
+      "chs": "欢颂邀约活动限定\n“对、对不起啾……本来想躲在这里，偷偷送给你冬日惊喜的，但是盒子里好暖和，金乌就、就眯了一下下啾……不、不要笑金乌啾……”",
+      "chs_t": "歡頌邀約活動限定\n「對、對不起啾……本來想躲在這裡，偷偷送給你冬日驚喜的，但是盒子裡好暖和，金烏就、就眯了一下下啾……不、不要笑金烏啾……」",
+      "jp": "「聖星の巡礼」にて購入できる、クリスマステーマの着せ替え衣装。",
+      "en": "Once Upon a Snowtime Exclusive\n\"I-I'm sorry... I hid in here to surprise you, but the box was so warm and cozy that I... I dozed off for just a little bit. D-don't laugh at me, chirp...\"",
+      "kr": "겨울동화로의 초대 한정 스킨.\n\"미, 미안해용…… 원래는 여기에 숨어서 몰래 당신에게 서프라이즈한 겨울을 선물해주려 했는데, 상자 안이 따뜻해서, 킨우가 잠들어버렸네용……웃, 웃지마용……\""
+    },
+    "lock_tips": {
+      "chs": "活动限定",
+      "chs_t": "活動限定",
+      "jp": "期間限定",
+      "en": "Event Exclusive",
+      "kr": "기간 한정"
     }
   },
   {
@@ -39207,7 +39767,7 @@
       "chs": "桐人的初始形象",
       "chs_t": "桐人的初始形象",
       "jp": "キリトの初期衣装",
-      "en": "Kirito’s default look",
+      "en": "Kirito's default look",
       "kr": "키리토의 기본 스킨."
     }
   },
@@ -39440,7 +40000,7 @@
       "chs": "亚丝娜的初始形象",
       "chs_t": "亞絲娜的初始形象",
       "jp": "アスナの初期衣装",
-      "en": "Asuna’s default look",
+      "en": "Asuna's default look",
       "kr": "아스나의 기본 스킨."
     }
   },
@@ -39673,7 +40233,7 @@
       "chs": "莉法的初始形象",
       "chs_t": "莉法的初始形象",
       "jp": "リーファの初期衣装",
-      "en": "Leafa’s default look",
+      "en": "Leafa's default look",
       "kr": "리파의 기본 스킨."
     }
   },
@@ -39906,7 +40466,7 @@
       "chs": "诗乃的初始形象",
       "chs_t": "詩乃的初始形象",
       "jp": "シノンの初期衣装",
-      "en": "Sinon’s default look",
+      "en": "Sinon's default look",
       "kr": "시논의 기본 스킨."
     }
   },
@@ -41306,6 +41866,312 @@
       "jp": "期間限定",
       "en": "Collab",
       "kr": "콜라보"
+    }
+  },
+  {
+    "id": 40013201,
+    "type": null,
+    "desc_jp2": null,
+    "character_id": 20000132,
+    "path": "deco/character/40013201",
+    "exchange_item_id": 302002,
+    "exchange_item_num": 60,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": 1,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "1",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": null,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": 1,
+    "skin_version": 0,
+    "name": {
+      "chs": "阿南刻",
+      "chs_t": "阿南刻",
+      "jp": "アナンケー",
+      "en": "Ananke",
+      "kr": "아난케"
+    },
+    "desc": {
+      "chs": "阿南刻的初始形象",
+      "chs_t": "阿南刻的初始形象",
+      "jp": "アナンケーの初期衣装",
+      "en": "Ananke's default look",
+      "kr": "아난케의 기본 스킨."
+    }
+  },
+  {
+    "id": 40013202,
+    "type": 1,
+    "desc_jp2": "「運命の人よ、ようやく来てくださったのですね。\n「聖典（スクリプトゥラ）」に記された通りでした。数えきれないほどの厳しい苦行、遠く離れた想い、気の遠くなるほど本当に長く待ち侘びた過去の日々……\n救いを得た途端、それら全てがきらめく星の光に変わったのです。\nこれこそ、神が約束してくださった、あなたと僕だけの、ささやかな幸せなのです。」",
+    "character_id": 20000132,
+    "path": "deco/character/40013202",
+    "exchange_item_id": 302002,
+    "exchange_item_num": 60,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": 1,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "1",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": null,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "契约",
+      "chs_t": "契約",
+      "jp": "契約",
+      "en": "Bond",
+      "kr": "계약"
+    },
+    "desc": {
+      "chs": "与角色【阿南刻】缔结契约后获得\n“命定之人，终于来了。正如圣谕记载的那样，无论多么漫长的等待，多么困难的苦修，多么遥远的思念……都将在获得救赎的那一刻变成闪烁的星光。因为，这就是神所应许过的，你我能够在人世间共享的小小幸福。”",
+      "chs_t": "與角色【阿南刻】締結契約後獲得\n「命定之人，終於來了。正如聖諭記載的那般，不論多麼漫長的等待、多麼困難的苦修、多麼遙遠的思念……都將在獲得救贖的那一刻變成閃爍的星光。因為，這就是神所應許過的，你我能在人世間共享的小小幸福。」",
+      "jp": "アナンケーと契約を結んだ時に入手できる着せ替え衣装",
+      "en": "\"At last, you are here – the one I was destined to meet. As it is written in the Decretum, however long the wait, however arduous the trials, however far the longing must reach... all shall become shimmering starlight in the moment of salvation. For this is what the Divine promised us: a small measure of happiness, for you and me to share in this world.\"",
+      "kr": "아난케와 계약을 맺었을 때 획득 가능한 스킨.\n\"운명의 사람이 드디어 왔군요. 성유에 기록된 그대로였습니다. 셀 수 없을 만큼 긴 기다림, 끝이 없을 만큼 혹독한 고행, 숨이 막힐 정도로 요원한 생각들…… 구원을 얻는 그 순간, 그 모든 것이 반짝이는 별빛이 되었습니다. 이것이, 신께서 허락해 주신 당신과 저만의 작은 행복일 것입니다.\""
+    },
+    "lock_tips": {
+      "chs": "缔结契约",
+      "chs_t": "締結契約",
+      "jp": "契約を結ぶ",
+      "en": "Bond",
+      "kr": "계약"
+    }
+  },
+  {
+    "id": 40013301,
+    "type": null,
+    "desc_jp2": null,
+    "character_id": 20000133,
+    "path": "deco/character/40013301",
+    "exchange_item_id": 302002,
+    "exchange_item_num": 60,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": 1,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "1",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": null,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "狛良",
+      "chs_t": "狛良",
+      "jp": "狛良",
+      "en": "Tsukasa",
+      "kr": "코마 츠카사"
+    },
+    "desc": {
+      "chs": "狛良的初始形象",
+      "chs_t": "狛良的初始形象",
+      "jp": "狛良の初期衣装",
+      "en": "Tsukasa's default look",
+      "kr": "코마 츠카사의 기본 스킨."
+    }
+  },
+  {
+    "id": 40013302,
+    "type": 1,
+    "desc_jp2": "「おや、いつの間にやら、こんな時間ですね。\nお待ちの間は退屈だったでしょう？\nご安心を。真に面白い仕事は、ここから始まりますからね。\nですがその前に、一つお聞かせいただけますか。\nこれまでにご覧になった、私に関する資料……なにか、興味を引くものはありましたか？」",
+    "character_id": 20000133,
+    "path": "deco/character/40013302",
+    "exchange_item_id": 302002,
+    "exchange_item_num": 60,
+    "direction": null,
+    "no_reverse": null,
+    "lock_reverse": 1,
+    "offset_x": null,
+    "offset_y": null,
+    "spot_scale": "1",
+    "effective_time": null,
+    "lobby_offset": null,
+    "liaoshe_offset": null,
+    "shop_offset": null,
+    "win_offset": null,
+    "gameend_offset": null,
+    "starup_offset": null,
+    "treasure_offset": null,
+    "ck_full_0_offset": null,
+    "ck_full_1_offset": null,
+    "ck_full_2_offset": null,
+    "ck_full_3_offset": null,
+    "ck_full_single_offset": null,
+    "ck_half_0_offset": null,
+    "ck_half_1_offset": null,
+    "ck_half_2_offset": null,
+    "ck_half_3_offset": null,
+    "ck_half_single_offset": null,
+    "smallhead_x": null,
+    "smallhead_y": null,
+    "smallhead_width": null,
+    "full_x": null,
+    "full_y": null,
+    "full_width": null,
+    "full_height": null,
+    "half_x": null,
+    "half_y": null,
+    "half_width": null,
+    "half_height": null,
+    "spine_type": null,
+    "spine_width": null,
+    "spine_height": null,
+    "pivot_x": null,
+    "pivot_y": null,
+    "idle": null,
+    "greeting": null,
+    "celebrate": null,
+    "click": null,
+    "greeting_init": null,
+    "click2": null,
+    "celebrate_idle": null,
+    "illust_data": null,
+    "blink": null,
+    "skin_version": 0,
+    "name": {
+      "chs": "契约",
+      "chs_t": "契約",
+      "jp": "契約",
+      "en": "Bond",
+      "kr": "계약"
+    },
+    "desc": {
+      "chs": "与角色【狛良】缔结契约后获得\n“哎呀，一不注意时间就已经这么晚了呢。您一定等得有些无聊了吧，没关系，接下来才是真正有趣的工作哦？不过，在那之前，能否劳烦亲爱的委托人告诉我，在迄今为止看过的有关我的档案之中，是否还有什么足以引起您兴趣的东西呢？”",
+      "chs_t": "與角色【狛良】締結契約後獲得\n「哎呀，一不注意時間就已經這麼晚了呢。您一定等得有些無聊了吧？沒關係，接下來才是真正有趣的工作喔。不過，在那之前，能否勞煩親愛的委託人告訴我，在迄今為止看過的有關我的檔案之中，是否還有什麼足以引起您興趣的東西呢？」",
+      "jp": "狛良と契約を結んだ時に入手できる着せ替え衣装",
+      "en": "\"My, look at the time. How terribly dull this wait must have been for you. But take heart, my dear client – the truly entertaining work is about to begin. Before we proceed, though, do indulge my curiosity: of all the files you've been reading about me, has anything in particular caught your interest?\"",
+      "kr": "코마 츠카사와 계약을 맺었을 때 획득 가능한 스킨.\n\"아, 벌써 시간이 이렇게 됐군요. 기다리기 조금 지루했겠는데요. 괜찮아요, 정말 재미있는 일은 이제부터 시작이니까요? 그런데, 그 전에 하나만 물어봐도 될까요? 지금까지 보신 제 자료 중에, 혹시 당신의 흥미를 끌만한 것이 있었나요?\""
+    },
+    "lock_tips": {
+      "chs": "缔结契约",
+      "chs_t": "締結契約",
+      "jp": "契約を結ぶ",
+      "en": "Bond",
+      "kr": "계약"
     }
   }
 ]

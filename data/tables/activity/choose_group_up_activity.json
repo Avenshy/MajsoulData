@@ -2,10 +2,7 @@
   {
     "activity_id": 260224,
     "group_id": 2001,
-    "base_chest_id": [
-      1016,
-      1017
-    ],
+    "base_chest_id": 1016,
     "choose_type": "chara",
     "type": 1,
     "sort": 5,
@@ -36,10 +33,7 @@
   {
     "activity_id": 260225,
     "group_id": 2002,
-    "base_chest_id": [
-      1018,
-      1019
-    ],
+    "base_chest_id": 1018,
     "choose_type": "chara",
     "type": 2,
     "sort": 4,

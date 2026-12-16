@@ -7231,6 +7231,15 @@
               "type": "uint32",
               "type_code": 13,
               "raw_type_ref": null
+            },
+            {
+              "name": "price",
+              "full_name": ".lq.ReqBuyFromChestShop.price",
+              "number": 3,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
             }
           ],
           "nested_enums": [],
@@ -7643,6 +7652,32 @@
               "nested_messages": []
             }
           ]
+        },
+        {
+          "name": "ReqChestNewActivitySelect",
+          "full_name": ".lq.ReqChestNewActivitySelect",
+          "fields": [
+            {
+              "name": "activity_id",
+              "full_name": ".lq.ReqChestNewActivitySelect.activity_id",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "chest_id",
+              "full_name": ".lq.ReqChestNewActivitySelect.chest_id",
+              "number": 2,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
         },
         {
           "name": "ReqClientMessage",
@@ -14232,6 +14267,15 @@
               "type": "uint32",
               "type_code": 13,
               "raw_type_ref": null
+            },
+            {
+              "name": "chest_new_activity_id",
+              "full_name": ".lq.ReqOpenChest.chest_new_activity_id",
+              "number": 6,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
             }
           ],
           "nested_enums": [],
@@ -14383,6 +14427,23 @@
             {
               "name": "ticket_id",
               "full_name": ".lq.ReqPayMonthTicket.ticket_id",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ReqPeakSeasonConfirm",
+          "full_name": ".lq.ReqPeakSeasonConfirm",
+          "fields": [
+            {
+              "name": "season_id",
+              "full_name": ".lq.ReqPeakSeasonConfirm.season_id",
               "number": 1,
               "label": "optional",
               "type": "uint32",
@@ -15426,6 +15487,58 @@
           "nested_messages": []
         },
         {
+          "name": "ReqSeasonInfo",
+          "full_name": ".lq.ReqSeasonInfo",
+          "fields": [
+            {
+              "name": "season_type",
+              "full_name": ".lq.ReqSeasonInfo.season_type",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ReqSeasonLeaderboard",
+          "full_name": ".lq.ReqSeasonLeaderboard",
+          "fields": [
+            {
+              "name": "season_type",
+              "full_name": ".lq.ReqSeasonLeaderboard.season_type",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "season_id",
+              "full_name": ".lq.ReqSeasonLeaderboard.season_id",
+              "number": 2,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "dimension",
+              "full_name": ".lq.ReqSeasonLeaderboard.dimension",
+              "number": 3,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
           "name": "ReqSelectChestChooseGroupActivity",
           "full_name": ".lq.ReqSelectChestChooseGroupActivity",
           "fields": [
@@ -15846,6 +15959,23 @@
               "full_name": ".lq.ReqSetLoadingImage.images",
               "number": 1,
               "label": "repeated",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ReqSetRankDisplayPreference",
+          "full_name": ".lq.ReqSetRankDisplayPreference",
+          "fields": [
+            {
+              "name": "type",
+              "full_name": ".lq.ReqSetRankDisplayPreference.type",
+              "number": 1,
+              "label": "optional",
               "type": "uint32",
               "type_code": 13,
               "raw_type_ref": null
@@ -17992,6 +18122,15 @@
               "type": ".lq.ActivityMMOData",
               "type_code": 11,
               "raw_type_ref": "b.ACTIVITYMMODATA"
+            },
+            {
+              "name": "chest_shop_discount_data",
+              "full_name": ".lq.ResAccountActivityData.chest_shop_discount_data",
+              "number": 40,
+              "label": "repeated",
+              "type": ".lq.ChestShopDiscountActivityData",
+              "type_code": 11,
+              "raw_type_ref": "b.CHESTSHOPDISCOUNTACTIVITYDATA"
             }
           ],
           "nested_enums": [],
@@ -18914,31 +19053,13 @@
               "raw_type_ref": "b.ERROR"
             },
             {
-              "name": "chest_id",
-              "full_name": ".lq.ResBuyFromChestShop.chest_id",
-              "number": 2,
-              "label": "optional",
-              "type": "uint32",
-              "type_code": 13,
-              "raw_type_ref": null
-            },
-            {
-              "name": "consume_count",
-              "full_name": ".lq.ResBuyFromChestShop.consume_count",
-              "number": 3,
-              "label": "optional",
-              "type": "uint32",
-              "type_code": 13,
-              "raw_type_ref": null
-            },
-            {
-              "name": "faith_count",
-              "full_name": ".lq.ResBuyFromChestShop.faith_count",
-              "number": 4,
-              "label": "optional",
-              "type": "int32",
-              "type_code": 5,
-              "raw_type_ref": null
+              "name": "chest_discount_activity",
+              "full_name": ".lq.ResBuyFromChestShop.chest_discount_activity",
+              "number": 5,
+              "label": "repeated",
+              "type": ".lq.ChestShopDiscountActivityData",
+              "type_code": 11,
+              "raw_type_ref": "b.CHESTSHOPDISCOUNTACTIVITYDATA"
             }
           ],
           "nested_enums": [],
@@ -21642,6 +21763,42 @@
                       "type": ".lq.AccountLevel",
                       "type_code": 11,
                       "raw_type_ref": "b.ACCOUNTLEVEL"
+                    },
+                    {
+                      "name": "origin_mr",
+                      "full_name": ".lq.ResFetchAccountInfoExtra.AccountInfoGameRecord.AccountGameResult.origin_mr",
+                      "number": 10,
+                      "label": "optional",
+                      "type": "uint32",
+                      "type_code": 13,
+                      "raw_type_ref": null
+                    },
+                    {
+                      "name": "final_mr",
+                      "full_name": ".lq.ResFetchAccountInfoExtra.AccountInfoGameRecord.AccountGameResult.final_mr",
+                      "number": 11,
+                      "label": "optional",
+                      "type": "uint32",
+                      "type_code": 13,
+                      "raw_type_ref": null
+                    },
+                    {
+                      "name": "origin_mr_rank",
+                      "full_name": ".lq.ResFetchAccountInfoExtra.AccountInfoGameRecord.AccountGameResult.origin_mr_rank",
+                      "number": 12,
+                      "label": "optional",
+                      "type": "uint32",
+                      "type_code": 13,
+                      "raw_type_ref": null
+                    },
+                    {
+                      "name": "peak_template_id",
+                      "full_name": ".lq.ResFetchAccountInfoExtra.AccountInfoGameRecord.AccountGameResult.peak_template_id",
+                      "number": 13,
+                      "label": "optional",
+                      "type": "uint32",
+                      "type_code": 13,
+                      "raw_type_ref": null
                     }
                   ],
                   "nested_enums": [],
@@ -22103,6 +22260,32 @@
               "type": "uint32",
               "type_code": 13,
               "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ResFetchChestInfo",
+          "full_name": ".lq.ResFetchChestInfo",
+          "fields": [
+            {
+              "name": "error",
+              "full_name": ".lq.ResFetchChestInfo.error",
+              "number": 1,
+              "label": "optional",
+              "type": ".lq.Error",
+              "type_code": 11,
+              "raw_type_ref": "b.ERROR"
+            },
+            {
+              "name": "chest_info",
+              "full_name": ".lq.ResFetchChestInfo.chest_info",
+              "number": 2,
+              "label": "optional",
+              "type": ".lq.ChestInfoDataV3",
+              "type_code": 11,
+              "raw_type_ref": "b.CHESTINFODATAV3"
             }
           ],
           "nested_enums": [],
@@ -23368,6 +23551,24 @@
               "type": ".lq.ResFetchRechargeInfo",
               "type_code": 11,
               "raw_type_ref": "RESFETCHRECHARGEINFO"
+            },
+            {
+              "name": "peak_season_data",
+              "full_name": ".lq.ResFetchInfo.peak_season_data",
+              "number": 36,
+              "label": "optional",
+              "type": ".lq.ResPeakSeasonData",
+              "type_code": 11,
+              "raw_type_ref": "RESPEAKSEASONDATA"
+            },
+            {
+              "name": "chest_info",
+              "full_name": ".lq.ResFetchInfo.chest_info",
+              "number": 37,
+              "label": "optional",
+              "type": ".lq.ResFetchChestInfo",
+              "type_code": 11,
+              "raw_type_ref": "RESFETCHCHESTINFO"
             }
           ],
           "nested_enums": [],
@@ -26493,15 +26694,6 @@
               "raw_type_ref": null
             },
             {
-              "name": "faiths",
-              "full_name": ".lq.ResMisc.faiths",
-              "number": 3,
-              "label": "repeated",
-              "type": ".lq.ResMisc.MiscFaithData",
-              "type_code": 11,
-              "raw_type_ref": "RESMISC_MISCFAITHDATA"
-            },
-            {
               "name": "verified_hidden",
               "full_name": ".lq.ResMisc.verified_hidden",
               "number": 4,
@@ -26530,34 +26722,7 @@
             }
           ],
           "nested_enums": [],
-          "nested_messages": [
-            {
-              "name": "MiscFaithData",
-              "full_name": ".lq.ResMisc.MiscFaithData",
-              "fields": [
-                {
-                  "name": "faith_id",
-                  "full_name": ".lq.ResMisc.MiscFaithData.faith_id",
-                  "number": 1,
-                  "label": "optional",
-                  "type": "uint32",
-                  "type_code": 13,
-                  "raw_type_ref": null
-                },
-                {
-                  "name": "count",
-                  "full_name": ".lq.ResMisc.MiscFaithData.count",
-                  "number": 2,
-                  "label": "optional",
-                  "type": "int32",
-                  "type_code": 5,
-                  "raw_type_ref": null
-                }
-              ],
-              "nested_enums": [],
-              "nested_messages": []
-            }
-          ]
+          "nested_messages": []
         },
         {
           "name": "ResMMOActivityDebugSetTeamCandidate",
@@ -27442,15 +27607,6 @@
               "raw_type_ref": null
             },
             {
-              "name": "faith_count",
-              "full_name": ".lq.ResOpenChest.faith_count",
-              "number": 4,
-              "label": "optional",
-              "type": "uint32",
-              "type_code": 13,
-              "raw_type_ref": null
-            },
-            {
               "name": "chest_replace_up",
               "full_name": ".lq.ResOpenChest.chest_replace_up",
               "number": 5,
@@ -27458,6 +27614,15 @@
               "type": ".lq.ResOpenChest.ChestReplaceCountData",
               "type_code": 11,
               "raw_type_ref": "RESOPENCHEST_CHESTREPLACECOUNTDATA"
+            },
+            {
+              "name": "chest_info",
+              "full_name": ".lq.ResOpenChest.chest_info",
+              "number": 6,
+              "label": "optional",
+              "type": ".lq.ChestInfoDataV3",
+              "type_code": 11,
+              "raw_type_ref": "b.CHESTINFODATAV3"
             }
           ],
           "nested_enums": [],
@@ -27629,6 +27794,104 @@
           ],
           "nested_enums": [],
           "nested_messages": []
+        },
+        {
+          "name": "ResPeakSeasonData",
+          "full_name": ".lq.ResPeakSeasonData",
+          "fields": [
+            {
+              "name": "error",
+              "full_name": ".lq.ResPeakSeasonData.error",
+              "number": 1,
+              "label": "optional",
+              "type": ".lq.Error",
+              "type_code": 11,
+              "raw_type_ref": "b.ERROR"
+            },
+            {
+              "name": "peak_mr_list",
+              "full_name": ".lq.ResPeakSeasonData.peak_mr_list",
+              "number": 2,
+              "label": "repeated",
+              "type": ".lq.ResPeakSeasonData.PeakMrEntry",
+              "type_code": 11,
+              "raw_type_ref": "RESPEAKSEASONDATA_PEAKMRENTRY"
+            },
+            {
+              "name": "rank_display_preference",
+              "full_name": ".lq.ResPeakSeasonData.rank_display_preference",
+              "number": 3,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": [
+            {
+              "name": "PeakMrEntry",
+              "full_name": ".lq.ResPeakSeasonData.PeakMrEntry",
+              "fields": [
+                {
+                  "name": "category",
+                  "full_name": ".lq.ResPeakSeasonData.PeakMrEntry.category",
+                  "number": 1,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "season_id",
+                  "full_name": ".lq.ResPeakSeasonData.PeakMrEntry.season_id",
+                  "number": 2,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "mr",
+                  "full_name": ".lq.ResPeakSeasonData.PeakMrEntry.mr",
+                  "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "game_count",
+                  "full_name": ".lq.ResPeakSeasonData.PeakMrEntry.game_count",
+                  "number": 4,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "invitation_confirmed",
+                  "full_name": ".lq.ResPeakSeasonData.PeakMrEntry.invitation_confirmed",
+                  "number": 5,
+                  "label": "optional",
+                  "type": "bool",
+                  "type_code": 8,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "rank",
+                  "full_name": ".lq.ResPeakSeasonData.PeakMrEntry.rank",
+                  "number": 6,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                }
+              ],
+              "nested_enums": [],
+              "nested_messages": []
+            }
+          ]
         },
         {
           "name": "ResPlatformBillingProducts",
@@ -29131,6 +29394,175 @@
           ],
           "nested_enums": [],
           "nested_messages": []
+        },
+        {
+          "name": "ResSeasonInfo",
+          "full_name": ".lq.ResSeasonInfo",
+          "fields": [
+            {
+              "name": "error",
+              "full_name": ".lq.ResSeasonInfo.error",
+              "number": 1,
+              "label": "optional",
+              "type": ".lq.Error",
+              "type_code": 11,
+              "raw_type_ref": "b.ERROR"
+            },
+            {
+              "name": "season_list",
+              "full_name": ".lq.ResSeasonInfo.season_list",
+              "number": 2,
+              "label": "repeated",
+              "type": ".lq.ResSeasonInfo.SeasonInfo",
+              "type_code": 11,
+              "raw_type_ref": "RESSEASONINFO_SEASONINFO"
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": [
+            {
+              "name": "SeasonInfo",
+              "full_name": ".lq.ResSeasonInfo.SeasonInfo",
+              "fields": [
+                {
+                  "name": "season_type",
+                  "full_name": ".lq.ResSeasonInfo.SeasonInfo.season_type",
+                  "number": 1,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "season_id",
+                  "full_name": ".lq.ResSeasonInfo.SeasonInfo.season_id",
+                  "number": 2,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "start_time",
+                  "full_name": ".lq.ResSeasonInfo.SeasonInfo.start_time",
+                  "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "end_time",
+                  "full_name": ".lq.ResSeasonInfo.SeasonInfo.end_time",
+                  "number": 4,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "state",
+                  "full_name": ".lq.ResSeasonInfo.SeasonInfo.state",
+                  "number": 5,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "template_id",
+                  "full_name": ".lq.ResSeasonInfo.SeasonInfo.template_id",
+                  "number": 6,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                }
+              ],
+              "nested_enums": [],
+              "nested_messages": []
+            }
+          ]
+        },
+        {
+          "name": "ResSeasonLeaderboard",
+          "full_name": ".lq.ResSeasonLeaderboard",
+          "fields": [
+            {
+              "name": "error",
+              "full_name": ".lq.ResSeasonLeaderboard.error",
+              "number": 1,
+              "label": "optional",
+              "type": ".lq.Error",
+              "type_code": 11,
+              "raw_type_ref": "b.ERROR"
+            },
+            {
+              "name": "items",
+              "full_name": ".lq.ResSeasonLeaderboard.items",
+              "number": 2,
+              "label": "repeated",
+              "type": ".lq.ResSeasonLeaderboard.Item",
+              "type_code": 11,
+              "raw_type_ref": "RESSEASONLEADERBOARD_ITEM"
+            },
+            {
+              "name": "self_rank",
+              "full_name": ".lq.ResSeasonLeaderboard.self_rank",
+              "number": 3,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": [
+            {
+              "name": "Item",
+              "full_name": ".lq.ResSeasonLeaderboard.Item",
+              "fields": [
+                {
+                  "name": "account_id",
+                  "full_name": ".lq.ResSeasonLeaderboard.Item.account_id",
+                  "number": 1,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "score",
+                  "full_name": ".lq.ResSeasonLeaderboard.Item.score",
+                  "number": 2,
+                  "label": "optional",
+                  "type": "int64",
+                  "type_code": 3,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "count",
+                  "full_name": ".lq.ResSeasonLeaderboard.Item.count",
+                  "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "data",
+                  "full_name": ".lq.ResSeasonLeaderboard.Item.data",
+                  "number": 4,
+                  "label": "optional",
+                  "type": "string",
+                  "type_code": 9,
+                  "raw_type_ref": null
+                }
+              ],
+              "nested_enums": [],
+              "nested_messages": []
+            }
+          ]
         },
         {
           "name": "ResSelfRoom",
@@ -31325,6 +31757,33 @@
               "type": ".lq.Account.Badge",
               "type_code": 11,
               "raw_type_ref": "ACCOUNT_BADGE"
+            },
+            {
+              "name": "peak_mr_list",
+              "full_name": ".lq.Account.peak_mr_list",
+              "number": 36,
+              "label": "repeated",
+              "type": ".lq.Account.PeakMrEntry",
+              "type_code": 11,
+              "raw_type_ref": "ACCOUNT_PEAKMRENTRY"
+            },
+            {
+              "name": "rank_display_preference",
+              "full_name": ".lq.Account.rank_display_preference",
+              "number": 37,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "faith",
+              "full_name": ".lq.Account.faith",
+              "number": 38,
+              "label": "optional",
+              "type": "int32",
+              "type_code": 5,
+              "raw_type_ref": null
             }
           ],
           "nested_enums": [],
@@ -31468,6 +31927,68 @@
                   "name": "achieved_counter",
                   "full_name": ".lq.Account.Badge.achieved_counter",
                   "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                }
+              ],
+              "nested_enums": [],
+              "nested_messages": []
+            },
+            {
+              "name": "PeakMrEntry",
+              "full_name": ".lq.Account.PeakMrEntry",
+              "fields": [
+                {
+                  "name": "category",
+                  "full_name": ".lq.Account.PeakMrEntry.category",
+                  "number": 1,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "season_id",
+                  "full_name": ".lq.Account.PeakMrEntry.season_id",
+                  "number": 2,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "mr",
+                  "full_name": ".lq.Account.PeakMrEntry.mr",
+                  "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "game_count",
+                  "full_name": ".lq.Account.PeakMrEntry.game_count",
+                  "number": 4,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "invitation_confirmed",
+                  "full_name": ".lq.Account.PeakMrEntry.invitation_confirmed",
+                  "number": 5,
+                  "label": "optional",
+                  "type": "bool",
+                  "type_code": 8,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "rank",
+                  "full_name": ".lq.Account.PeakMrEntry.rank",
+                  "number": 6,
                   "label": "optional",
                   "type": "uint32",
                   "type_code": 13,
@@ -31812,6 +32333,15 @@
               "type": ".lq.ActivityMajWorkshopChanges",
               "type_code": 11,
               "raw_type_ref": "ACTIVITYMAJWORKSHOPCHANGES"
+            },
+            {
+              "name": "chest_shop_discount_data",
+              "full_name": ".lq.AccountActivityUpdate.chest_shop_discount_data",
+              "number": 25,
+              "label": "repeated",
+              "type": ".lq.ChestShopDiscountActivityData",
+              "type_code": 11,
+              "raw_type_ref": "CHESTSHOPDISCOUNTACTIVITYDATA"
             }
           ],
           "nested_enums": [],
@@ -32005,6 +32535,24 @@
               "name": "ban_state",
               "full_name": ".lq.AccountCacheView.ban_state",
               "number": 18,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "peak_mr_list",
+              "full_name": ".lq.AccountCacheView.peak_mr_list",
+              "number": 19,
+              "label": "repeated",
+              "type": ".lq.PeakMrItem",
+              "type_code": 11,
+              "raw_type_ref": "PEAKMRITEM"
+            },
+            {
+              "name": "rank_display_preference",
+              "full_name": ".lq.AccountCacheView.rank_display_preference",
+              "number": 20,
               "label": "optional",
               "type": "uint32",
               "type_code": 13,
@@ -39440,6 +39988,41 @@
           "nested_messages": []
         },
         {
+          "name": "ChestBindData",
+          "full_name": ".lq.ChestBindData",
+          "fields": [
+            {
+              "name": "bind_id",
+              "full_name": ".lq.ChestBindData.bind_id",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "total_open_count",
+              "full_name": ".lq.ChestBindData.total_open_count",
+              "number": 2,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "face_black_count",
+              "full_name": ".lq.ChestBindData.face_black_count",
+              "number": 3,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
           "name": "ChestData",
           "full_name": ".lq.ChestData",
           "fields": [
@@ -39522,6 +40105,208 @@
               "type": "uint32",
               "type_code": 13,
               "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ChestDiscountActivityData",
+          "full_name": ".lq.ChestDiscountActivityData",
+          "fields": [
+            {
+              "name": "activity_id",
+              "full_name": ".lq.ChestDiscountActivityData.activity_id",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "open_count",
+              "full_name": ".lq.ChestDiscountActivityData.open_count",
+              "number": 2,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ChestInfoDataV3",
+          "full_name": ".lq.ChestInfoDataV3",
+          "fields": [
+            {
+              "name": "version",
+              "full_name": ".lq.ChestInfoDataV3.version",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "bind_data",
+              "full_name": ".lq.ChestInfoDataV3.bind_data",
+              "number": 3,
+              "label": "repeated",
+              "type": ".lq.ChestBindData",
+              "type_code": 11,
+              "raw_type_ref": "CHESTBINDDATA"
+            },
+            {
+              "name": "chest_new_activity",
+              "full_name": ".lq.ChestInfoDataV3.chest_new_activity",
+              "number": 4,
+              "label": "repeated",
+              "type": ".lq.ChestNewActivityData",
+              "type_code": 11,
+              "raw_type_ref": "CHESTNEWACTIVITYDATA"
+            },
+            {
+              "name": "chest_discount_activity",
+              "full_name": ".lq.ChestInfoDataV3.chest_discount_activity",
+              "number": 5,
+              "label": "repeated",
+              "type": ".lq.ChestDiscountActivityData",
+              "type_code": 11,
+              "raw_type_ref": "CHESTDISCOUNTACTIVITYDATA"
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ChestNewActivityData",
+          "full_name": ".lq.ChestNewActivityData",
+          "fields": [
+            {
+              "name": "activity_id",
+              "full_name": ".lq.ChestNewActivityData.activity_id",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "new_records",
+              "full_name": ".lq.ChestNewActivityData.new_records",
+              "number": 2,
+              "label": "repeated",
+              "type": ".lq.ChestNewActivityData.ChestNewRecord",
+              "type_code": 11,
+              "raw_type_ref": "CHESTNEWACTIVITYDATA_CHESTNEWRECORD"
+            },
+            {
+              "name": "open_count",
+              "full_name": ".lq.ChestNewActivityData.open_count",
+              "number": 3,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "chest_id",
+              "full_name": ".lq.ChestNewActivityData.chest_id",
+              "number": 4,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": [
+            {
+              "name": "ChestNewRecord",
+              "full_name": ".lq.ChestNewActivityData.ChestNewRecord",
+              "fields": [
+                {
+                  "name": "resource_id",
+                  "full_name": ".lq.ChestNewActivityData.ChestNewRecord.resource_id",
+                  "number": 1,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "resource_count",
+                  "full_name": ".lq.ChestNewActivityData.ChestNewRecord.resource_count",
+                  "number": 2,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "time",
+                  "full_name": ".lq.ChestNewActivityData.ChestNewRecord.time",
+                  "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                }
+              ],
+              "nested_enums": [],
+              "nested_messages": []
+            }
+          ]
+        },
+        {
+          "name": "ChestShopBoughtRecordData",
+          "full_name": ".lq.ChestShopBoughtRecordData",
+          "fields": [
+            {
+              "name": "group_id",
+              "full_name": ".lq.ChestShopBoughtRecordData.group_id",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "bought_count",
+              "full_name": ".lq.ChestShopBoughtRecordData.bought_count",
+              "number": 2,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
+          "name": "ChestShopDiscountActivityData",
+          "full_name": ".lq.ChestShopDiscountActivityData",
+          "fields": [
+            {
+              "name": "activity_id",
+              "full_name": ".lq.ChestShopDiscountActivityData.activity_id",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "bought_record",
+              "full_name": ".lq.ChestShopDiscountActivityData.bought_record",
+              "number": 2,
+              "label": "repeated",
+              "type": ".lq.ChestShopBoughtRecordData",
+              "type_code": 11,
+              "raw_type_ref": "CHESTSHOPBOUGHTRECORDDATA"
             }
           ],
           "nested_enums": [],
@@ -42377,6 +43162,24 @@
                   "type": "int32",
                   "type_code": 5,
                   "raw_type_ref": null
+                },
+                {
+                  "name": "origin_mr",
+                  "full_name": ".lq.GameEndResult.PlayerItem.origin_mr",
+                  "number": 7,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "final_mr",
+                  "full_name": ".lq.GameEndResult.PlayerItem.final_mr",
+                  "number": 8,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
                 }
               ],
               "nested_enums": [],
@@ -42671,6 +43474,24 @@
                   "type": "int32",
                   "type_code": 5,
                   "raw_type_ref": null
+                },
+                {
+                  "name": "origin_mr",
+                  "full_name": ".lq.GameFinalSnapshot.FinalPlayer.origin_mr",
+                  "number": 7,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "final_mr",
+                  "full_name": ".lq.GameFinalSnapshot.FinalPlayer.final_mr",
+                  "number": 8,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
                 }
               ],
               "nested_enums": [],
@@ -42883,6 +43704,33 @@
               "type": ".lq.ContestGameMetaData",
               "type_code": 11,
               "raw_type_ref": "CONTESTGAMEMETADATA"
+            },
+            {
+              "name": "peak_season_id",
+              "full_name": ".lq.GameMetaData.peak_season_id",
+              "number": 5,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "peak_category",
+              "full_name": ".lq.GameMetaData.peak_category",
+              "number": 6,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "peak_mr_list",
+              "full_name": ".lq.GameMetaData.peak_mr_list",
+              "number": 7,
+              "label": "repeated",
+              "type": ".lq.PeakMrItem",
+              "type_code": 11,
+              "raw_type_ref": "PEAKMRITEM"
             }
           ],
           "nested_enums": [],
@@ -44536,6 +45384,68 @@
           ]
         },
         {
+          "name": "PeakMrItem",
+          "full_name": ".lq.PeakMrItem",
+          "fields": [
+            {
+              "name": "category",
+              "full_name": ".lq.PeakMrItem.category",
+              "number": 1,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "season_id",
+              "full_name": ".lq.PeakMrItem.season_id",
+              "number": 2,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "mr",
+              "full_name": ".lq.PeakMrItem.mr",
+              "number": 3,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "game_count",
+              "full_name": ".lq.PeakMrItem.game_count",
+              "number": 4,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "rank",
+              "full_name": ".lq.PeakMrItem.rank",
+              "number": 5,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "account_id",
+              "full_name": ".lq.PeakMrItem.account_id",
+              "number": 6,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            }
+          ],
+          "nested_enums": [],
+          "nested_messages": []
+        },
+        {
           "name": "PlayerBaseView",
           "full_name": ".lq.PlayerBaseView",
           "fields": [
@@ -44615,6 +45525,24 @@
               "name": "is_banned",
               "full_name": ".lq.PlayerBaseView.is_banned",
               "number": 9,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "peak_mr_list",
+              "full_name": ".lq.PlayerBaseView.peak_mr_list",
+              "number": 10,
+              "label": "repeated",
+              "type": ".lq.PeakMrItem",
+              "type_code": 11,
+              "raw_type_ref": "PEAKMRITEM"
+            },
+            {
+              "name": "rank_display_preference",
+              "full_name": ".lq.PlayerBaseView.rank_display_preference",
+              "number": 11,
               "label": "optional",
               "type": "uint32",
               "type_code": 13,
@@ -44734,6 +45662,33 @@
               "label": "optional",
               "type": "string",
               "type_code": 9,
+              "raw_type_ref": null
+            },
+            {
+              "name": "peak_mr_list",
+              "full_name": ".lq.PlayerGameView.peak_mr_list",
+              "number": 13,
+              "label": "repeated",
+              "type": ".lq.PeakMrItem",
+              "type_code": 11,
+              "raw_type_ref": "PEAKMRITEM"
+            },
+            {
+              "name": "rank_display_preference",
+              "full_name": ".lq.PlayerGameView.rank_display_preference",
+              "number": 14,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "peak_template_id",
+              "full_name": ".lq.PlayerGameView.peak_template_id",
+              "number": 15,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
               "raw_type_ref": null
             }
           ],
@@ -46309,6 +47264,42 @@
               "name": "verified",
               "full_name": ".lq.RecordPlayerResult.verified",
               "number": 14,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "origin_mr",
+              "full_name": ".lq.RecordPlayerResult.origin_mr",
+              "number": 15,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "final_mr",
+              "full_name": ".lq.RecordPlayerResult.final_mr",
+              "number": 16,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "origin_mr_rank",
+              "full_name": ".lq.RecordPlayerResult.origin_mr_rank",
+              "number": 17,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "peak_template_id",
+              "full_name": ".lq.RecordPlayerResult.peak_template_id",
+              "number": 18,
               "label": "optional",
               "type": "uint32",
               "type_code": 13,
@@ -76439,6 +77430,24 @@
               "type": ".lq.BadgeAchieveProgress",
               "type_code": 11,
               "raw_type_ref": "b.BADGEACHIEVEPROGRESS"
+            },
+            {
+              "name": "mr_change_list",
+              "full_name": ".lq.NotifyGameFinishRewardV2.mr_change_list",
+              "number": 7,
+              "label": "repeated",
+              "type": ".lq.NotifyGameFinishRewardV2.MrChange",
+              "type_code": 11,
+              "raw_type_ref": "NOTIFYGAMEFINISHREWARDV2_MRCHANGE"
+            },
+            {
+              "name": "peak_template_id",
+              "full_name": ".lq.NotifyGameFinishRewardV2.peak_template_id",
+              "number": 8,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
             }
           ],
           "nested_enums": [],
@@ -76609,6 +77618,68 @@
               ],
               "nested_enums": [],
               "nested_messages": []
+            },
+            {
+              "name": "MrChange",
+              "full_name": ".lq.NotifyGameFinishRewardV2.MrChange",
+              "fields": [
+                {
+                  "name": "account_id",
+                  "full_name": ".lq.NotifyGameFinishRewardV2.MrChange.account_id",
+                  "number": 1,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "category",
+                  "full_name": ".lq.NotifyGameFinishRewardV2.MrChange.category",
+                  "number": 2,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "origin",
+                  "full_name": ".lq.NotifyGameFinishRewardV2.MrChange.origin",
+                  "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "final",
+                  "full_name": ".lq.NotifyGameFinishRewardV2.MrChange.final",
+                  "number": 4,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "origin_rank",
+                  "full_name": ".lq.NotifyGameFinishRewardV2.MrChange.origin_rank",
+                  "number": 5,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "final_rank",
+                  "full_name": ".lq.NotifyGameFinishRewardV2.MrChange.final_rank",
+                  "number": 6,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                }
+              ],
+              "nested_enums": [],
+              "nested_messages": []
             }
           ]
         },
@@ -76749,10 +77820,64 @@
               "type": "string",
               "type_code": 9,
               "raw_type_ref": null
+            },
+            {
+              "name": "mr_list",
+              "full_name": ".lq.NotifyMatchGameStart.mr_list",
+              "number": 6,
+              "label": "repeated",
+              "type": ".lq.NotifyMatchGameStart.MrItem",
+              "type_code": 11,
+              "raw_type_ref": "NOTIFYMATCHGAMESTART_MRITEM"
             }
           ],
           "nested_enums": [],
-          "nested_messages": []
+          "nested_messages": [
+            {
+              "name": "MrItem",
+              "full_name": ".lq.NotifyMatchGameStart.MrItem",
+              "fields": [
+                {
+                  "name": "account_id",
+                  "full_name": ".lq.NotifyMatchGameStart.MrItem.account_id",
+                  "number": 1,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "mr",
+                  "full_name": ".lq.NotifyMatchGameStart.MrItem.mr",
+                  "number": 2,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "category",
+                  "full_name": ".lq.NotifyMatchGameStart.MrItem.category",
+                  "number": 3,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                },
+                {
+                  "name": "rank",
+                  "full_name": ".lq.NotifyMatchGameStart.MrItem.rank",
+                  "number": 4,
+                  "label": "optional",
+                  "type": "uint32",
+                  "type_code": 13,
+                  "raw_type_ref": null
+                }
+              ],
+              "nested_enums": [],
+              "nested_messages": []
+            }
+          ]
         },
         {
           "name": "NotifyMatchTimeout",
@@ -77315,7 +78440,7 @@
     }
   ],
   "module_count": 11,
-  "message_count": 1657,
+  "message_count": 1679,
   "enum_count": 2,
-  "field_count": 7063
+  "field_count": 7168
 }

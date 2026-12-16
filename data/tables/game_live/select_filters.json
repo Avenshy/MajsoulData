@@ -688,5 +688,97 @@
       "en": "3-Player South",
       "kr": "3인 반장전"
     }
+  },
+  {
+    "id": 301,
+    "category": 2,
+    "mode_id": 501,
+    "mode": null,
+    "tournament_id": null,
+    "open": 1,
+    "initial": null,
+    "name1": {
+      "chs": "天外有天",
+      "chs_t": "天外有天",
+      "jp": "天上の戦",
+      "en": "Heavens Beyond",
+      "kr": "천외천"
+    },
+    "name2": {
+      "chs": "四人东",
+      "chs_t": "四人東",
+      "jp": "4人東風戦",
+      "en": "4-Player East",
+      "kr": "4인 동풍전"
+    }
+  },
+  {
+    "id": 302,
+    "category": 2,
+    "mode_id": 502,
+    "mode": null,
+    "tournament_id": null,
+    "open": 1,
+    "initial": null,
+    "name1": {
+      "chs": "天外有天",
+      "chs_t": "天外有天",
+      "jp": "天上の戦",
+      "en": "Heavens Beyond",
+      "kr": "천외천"
+    },
+    "name2": {
+      "chs": "四人南",
+      "chs_t": "四人南",
+      "jp": "4人半荘戦",
+      "en": "4-Player South",
+      "kr": "4인 반장전"
+    }
+  },
+  {
+    "id": 303,
+    "category": 2,
+    "mode_id": 503,
+    "mode": null,
+    "tournament_id": null,
+    "open": 1,
+    "initial": null,
+    "name1": {
+      "chs": "天外有天",
+      "chs_t": "天外有天",
+      "jp": "天上の戦",
+      "en": "Heavens Beyond",
+      "kr": "천외천"
+    },
+    "name2": {
+      "chs": "三人东",
+      "chs_t": "三人東",
+      "jp": "3人東風戦",
+      "en": "3-Player East",
+      "kr": "3인 동풍전"
+    }
+  },
+  {
+    "id": 304,
+    "category": 2,
+    "mode_id": 504,
+    "mode": null,
+    "tournament_id": null,
+    "open": 1,
+    "initial": null,
+    "name1": {
+      "chs": "天外有天",
+      "chs_t": "天外有天",
+      "jp": "天上の戦",
+      "en": "Heavens Beyond",
+      "kr": "천외천"
+    },
+    "name2": {
+      "chs": "三人南",
+      "chs_t": "三人南",
+      "jp": "3人半荘戦",
+      "en": "3-Player South",
+      "kr": "3인 반장전"
+    }
   }
 ]

@@ -3849,6 +3849,20 @@
     "old_lobby_background_mark": null
   },
   {
+    "id": 30520016,
+    "res_name": "ron_26dongri",
+    "audio_id": 30520016,
+    "character_id": null,
+    "sargs": [
+      "",
+      "1"
+    ],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
     "id": 30530001,
     "res_name": "effect_liqi_23wansheng",
     "audio_id": 30530001,
@@ -4042,6 +4056,20 @@
     "id": 30530015,
     "res_name": "effect_liqi_26shuiyi",
     "audio_id": 30530015,
+    "character_id": null,
+    "sargs": [
+      "heng",
+      "1"
+    ],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": 1,
+    "old_lobby_background_mark": null
+  },
+  {
+    "id": 30530016,
+    "res_name": "effect_liqi_26dongri",
+    "audio_id": 30530016,
     "character_id": null,
     "sargs": [
       "heng",
@@ -4690,6 +4718,58 @@
     "old_lobby_background_mark": null
   },
   {
+    "id": 30550050,
+    "res_name": "headframe_26dongri",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [
+      "0"
+    ],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
+    "id": 30550051,
+    "res_name": "headframe_sxz",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [
+      "0"
+    ],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
+    "id": 30550052,
+    "res_name": "headframe_sxz",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [
+      "0"
+    ],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
+    "id": 30550054,
+    "res_name": "headframe_sxz",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [
+      "0"
+    ],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
     "id": 30560001,
     "res_name": "liqi_23wansheng",
     "audio_id": null,
@@ -4824,6 +4904,17 @@
   {
     "id": 30560013,
     "res_name": "liqi_26wansheng",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
+    "id": 30560014,
+    "res_name": "liqi_26dongri",
     "audio_id": null,
     "character_id": null,
     "sargs": [],
@@ -5405,6 +5496,28 @@
     "old_lobby_background_mark": null
   },
   {
+    "id": 30580033,
+    "res_name": "tablecloth_26dongri",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
+    "id": 30580034,
+    "res_name": "tablecloth_27mkc",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
     "id": 30590001,
     "res_name": "mpzs_23winter",
     "audio_id": null,
@@ -5528,6 +5641,17 @@
   {
     "id": 30700010,
     "res_name": "beijing_fengchehuatian",
+    "audio_id": null,
+    "character_id": null,
+    "sargs": [],
+    "old_effect_mark": 0,
+    "hand_version": null,
+    "seat_related": null,
+    "old_lobby_background_mark": null
+  },
+  {
+    "id": 30700011,
+    "res_name": "beijing_xinghaibiduan",
     "audio_id": null,
     "character_id": null,
     "sargs": [],

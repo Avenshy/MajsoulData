@@ -83,5 +83,22 @@
     "min_avg_worth": 3000,
     "max_avg_worth": 7600,
     "chest_pool_seq": 1003
+  },
+  {
+    "activity_id": 261201,
+    "map_id": 26120101,
+    "map_distance": 32,
+    "chest_id": 60105,
+    "consume_item_id": 309022,
+    "special_item_id": 309023,
+    "step_bank_save": 100,
+    "finish_bank_save": 1500,
+    "finish_reward_seq": 0,
+    "step_exp": 1,
+    "finish_exp": null,
+    "item_worth_pool": 1064,
+    "min_avg_worth": 3000,
+    "max_avg_worth": 7600,
+    "chest_pool_seq": 1003
   }
 ]

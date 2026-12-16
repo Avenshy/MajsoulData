@@ -1,0 +1,906 @@
+[
+  {
+    "line": 236,
+    "text": "5. Pull of the Star"
+  },
+  {
+    "line": 237,
+    "text": "Now that Ananke and I have gotten to know each other, she occasionally invites me over to the monastery, much like today."
+  },
+  {
+    "line": 238,
+    "text": "There's just one catch..."
+  },
+  {
+    "line": 239,
+    "text": "player"
+  },
+  {
+    "line": 240,
+    "text": "What is this feeling...?"
+  },
+  {
+    "line": 241,
+    "text": "Ananke"
+  },
+  {
+    "line": 242,
+    "text": "Mm. So you can feel it too? You truly are blessed by the Divine, {var:player_nickname}."
+  },
+  {
+    "line": 243,
+    "text": "Come. Let us immerse ourselves in this sacred purity, so our minds may grow sharp and serene."
+  },
+  {
+    "line": 244,
+    "text": "I reach out to touch this so-called \"sacred purity,\" only to yank my hand back from the biting chill."
+  },
+  {
+    "line": 245,
+    "text": "\"Sacred purity\"...?"
+  },
+  {
+    "line": 247,
+    "text": "That's literally just frost!"
+  },
+  {
+    "line": 249,
+    "text": "It's like stepping into a walk-in freezer!"
+  },
+  {
+    "line": 250,
+    "text": "This is meditation. Were you not familiar with it, {var:player_nickname}?"
+  },
+  {
+    "line": 251,
+    "text": "No, no, no, that's not what has me shocked!"
+  },
+  {
+    "line": 252,
+    "text": "I gesture pointedly at the blocks of ice lining the room, then at Ananke's alarmingly thin attire."
+  },
+  {
+    "line": 253,
+    "text": "What I don't get is what any of this has to do with meditation!"
+  },
+  {
+    "line": 254,
+    "text": "You're basically going out of your way to torture yourself..."
+  },
+  {
+    "line": 255,
+    "text": "Try it, and you will understand. It is deeply comforting... much like coming home."
+  },
+  {
+    "line": 256,
+    "text": "Fine, I'll give it a shot."
+  },
+  {
+    "line": 257,
+    "text": "Hard pass..."
+  },
+  {
+    "line": 258,
+    "text": "Mm. I wish to share this peace and solace with you."
+  },
+  {
+    "line": 259,
+    "text": "Come closer, and take my hand."
+  },
+  {
+    "line": 260,
+    "text": "I will guide you to find warmth and ethereal clarity within the bone-chilling cold..."
+  },
+  {
+    "line": 261,
+    "text": "Did you just say \"bone-chilling cold\"?!"
+  },
+  {
+    "line": 263,
+    "text": "Astonished Monk"
+  },
+  {
+    "line": 264,
+    "text": "Magnificent! To undergo the exact same ascetic training as Lady Ananke – and endure it for so long!"
+  },
+  {
+    "line": 265,
+    "text": "Admiring Nun"
+  },
+  {
+    "line": 266,
+    "text": "Such indomitable willpower and piety... We could never hope to match it..."
+  },
+  {
+    "line": 267,
+    "text": "Oh?"
+  },
+  {
+    "line": 268,
+    "text": "Why do you look so surprised?! Did you seriously expect me to go along with that?!"
+  },
+  {
+    "line": 269,
+    "text": "I did, yes. After all, it is beneficial for both body and soul..."
+  },
+  {
+    "line": 270,
+    "text": "One of us has a drastically warped definition of \"beneficial for body and soul.\""
+  },
+  {
+    "line": 271,
+    "text": "Either way, it's freezing in here. Whatever we need to talk about, let's take it outside."
+  },
+  {
+    "line": 272,
+    "text": "Incredible... To actually persuade Lady Ananke to cut her meditation short!"
+  },
+  {
+    "line": 273,
+    "text": "That's something we have always wanted to do and never could – ahem! Forgive my slip of the tongue, O Divine."
+  },
+  {
+    "line": 274,
+    "text": "Seriously though, what's the point of putting yourself through this kind of self-torture?"
+  },
+  {
+    "line": 275,
+    "text": "It is not self-torture. It is necessary asceticism to keep the mind unburdened and lucid, purifying my vision."
+  },
+  {
+    "line": 276,
+    "text": "When the physical senses are numbed, the mind's eye can pierce further, grasping far more fragments of the future."
+  },
+  {
+    "line": 277,
+    "text": "Surely you don't have to put yourself in pain for that?"
+  },
+  {
+    "line": 278,
+    "text": "Maybe there are other ways to clear your mind?"
+  },
+  {
+    "line": 279,
+    "text": "My apologies. This is the only method of meditative aid I know."
+  },
+  {
+    "line": 280,
+    "text": "However..."
+  },
+  {
+    "line": 281,
+    "text": "However?"
+  },
+  {
+    "line": 283,
+    "text": "Could you accompany me again today... and help me find that feeling once more?"
+  },
+  {
+    "line": 284,
+    "text": "Let's try some normal ways to unwind!"
+  },
+  {
+    "line": 285,
+    "text": "Let's go find a whole new kind of thrill!"
+  },
+  {
+    "line": 287,
+    "text": "No weird stares this time. Thank goodness."
+  },
+  {
+    "line": 288,
+    "text": "Gossipy Passerby"
+  },
+  {
+    "line": 289,
+    "text": "Hey, hey, did you hear? They just rolled out those cutting-edge massage chairs!"
+  },
+  {
+    "line": 290,
+    "text": "Curious Passerby"
+  },
+  {
+    "line": 291,
+    "text": "You mean the ones advertised to \"melt your bones and leave you feeling reborn\"?"
+  },
+  {
+    "line": 292,
+    "text": "Cautious Passerby"
+  },
+  {
+    "line": 293,
+    "text": "I don't know, bleeding-edge gadgets like that always feel a little sketchy..."
+  },
+  {
+    "line": 294,
+    "text": "{var:player_nickname}, can these \"massage chairs\" they speak of truly purify the body and mind?"
+  },
+  {
+    "line": 295,
+    "text": "If you're curious, we can go give them a try."
+  },
+  {
+    "line": 296,
+    "text": "Two bizarrely futuristic massage chairs come into view, complete with what look like built-in smart voice modules."
+  },
+  {
+    "line": 297,
+    "text": "Enthusiastic Massage Chair"
+  },
+  {
+    "line": 299,
+    "text": "Weird Massage Chair"
+  },
+  {
+    "line": 301,
+    "text": "Massage Chairs"
+  },
+  {
+    "line": 302,
+    "text": "Transcend your mortal shell and ascend into pure serenity!"
+  },
+  {
+    "line": 303,
+    "text": "Transcend the mortal shell and ascend into serenity..."
+  },
+  {
+    "line": 304,
+    "text": "Ananke?!"
+  },
+  {
+    "line": 305,
+    "text": "{var:player_nickname}, let us try this together."
+  },
+  {
+    "line": 306,
+    "text": "Does \"saying no\" even exist in my future?"
+  },
+  {
+    "line": 307,
+    "text": "Well, it's gotta be comfier than meditating in an igloo..."
+  },
+  {
+    "line": 308,
+    "text": "Massage chair, initiate."
+  },
+  {
+    "line": 309,
+    "text": "Hold on, this –"
+  },
+  {
+    "line": 310,
+    "text": "Registering the voice command, the chairs spring to life, kneading – or rather, pulverizing – us with enough force to shatter bone."
+  },
+  {
+    "line": 313,
+    "text": "♪"
+  },
+  {
+    "line": 316,
+    "text": "Keep... going..."
+  },
+  {
+    "line": 318,
+    "text": "After a literal bone-liquefying session that leaves us feeling like we've been through a full reincarnation cycle..."
+  },
+  {
+    "line": 319,
+    "text": "Massage Chairs"
+  },
+  {
+    "line": 321,
+    "text": "As expected of one favored by the Divine, {var:player_nickname}. You have enlightened me to an entirely new form of meditation."
+  },
+  {
+    "line": 322,
+    "text": "My mind's eye has never been clearer."
+  },
+  {
+    "line": 323,
+    "text": "As long as you're happy..."
+  },
+  {
+    "line": 324,
+    "text": "So, where to next?"
+  },
+  {
+    "line": 325,
+    "text": "The revelation I beheld for our next step is: \"Cling fast to safety, and spin within bliss.\""
+  },
+  {
+    "line": 326,
+    "text": "(Spinning... Does she mean a carousel or the teacups? Either way, sounds tame enough.)"
+  },
+  {
+    "line": 327,
+    "text": "Let's head out, then."
+  },
+  {
+    "line": 329,
+    "text": "This way."
+  },
+  {
+    "line": 330,
+    "text": "Wait a second, neither the carousel nor the teacups are in this direction."
+  },
+  {
+    "line": 331,
+    "text": "Oh?"
+  },
+  {
+    "line": 332,
+    "text": "Neither of the attractions you mentioned appeared in the vision granted to me by the Divine."
+  },
+  {
+    "line": 333,
+    "text": "But you said \"cling fast to safety, and spin within bliss\"..."
+  },
+  {
+    "line": 334,
+    "text": "It is that one."
+  },
+  {
+    "line": 335,
+    "text": "Following Ananke's finger, my eyes land on the park's undisputed centerpiece attraction –"
+  },
+  {
+    "line": 336,
+    "text": "Screaming Tourist"
+  },
+  {
+    "line": 338,
+    "text": "Terrified Tourist"
+  },
+  {
+    "line": 340,
+    "text": "The brand-new \"Death-Spiral Super Tornado Coaster\"?!"
+  },
+  {
+    "line": 341,
+    "text": "You seem excited as well, {var:player_nickname}. Do you feel its call?"
+  },
+  {
+    "line": 342,
+    "text": "You're right. I'm actually itching to ride it."
+  },
+  {
+    "line": 343,
+    "text": "I'm not sure I can handle that..."
+  },
+  {
+    "line": 344,
+    "text": "Mm. Then we shall ride together."
+  },
+  {
+    "line": 345,
+    "text": "Mm. Then I shall go alone."
+  },
+  {
+    "line": 346,
+    "text": "First comes \"clinging fast to safety\" – the lap bar."
+  },
+  {
+    "line": 347,
+    "text": "Next comes \"spinning within bliss\" – through a 720-degree corkscrew and a beyond-vertical drop..."
+  },
+  {
+    "line": 348,
+    "text": "Tackling an extreme coaster on her very first try, Ananke looks terrifyingly composed!"
+  },
+  {
+    "line": 349,
+    "text": "Whoa."
+  },
+  {
+    "line": 350,
+    "text": "Ten minutes later..."
+  },
+  {
+    "line": 351,
+    "text": "Are you okay?!"
+  },
+  {
+    "line": 352,
+    "text": "I saw starlight descend, reality and illusion merging as one... What a lucid revelation."
+  },
+  {
+    "line": 353,
+    "text": "You're just dizzy."
+  },
+  {
+    "line": 354,
+    "text": "You are mistaken, {var:player_nickname}. I am not dizzy; my mind is completely clear."
+  },
+  {
+    "line": 355,
+    "text": "If you doubt me, I will prove it with an even more precise prophecy."
+  },
+  {
+    "line": 356,
+    "text": "No, that's enough for today."
+  },
+  {
+    "line": 357,
+    "text": "It's fine, I believe you."
+  },
+  {
+    "line": 358,
+    "text": "Ananke, do you remember why we came out here today?"
+  },
+  {
+    "line": 359,
+    "text": "To find a way to relax that is \"beneficial for body and soul\"..."
+  },
+  {
+    "line": 360,
+    "text": "And I truly did feel relaxed."
+  },
+  {
+    "line": 361,
+    "text": "Or do you feel that what we just did was not \"normal\" enough?"
+  },
+  {
+    "line": 362,
+    "text": "An ordinary person's body can't handle that kind of intense shock."
+  },
+  {
+    "line": 363,
+    "text": "At that point, how is it any different from your ascetic practices?"
+  },
+  {
+    "line": 364,
+    "text": "Ananke lowers her gaze."
+  },
+  {
+    "line": 365,
+    "text": "I feel a pang of guilt, yet I have to set her straight before she keeps putting her body through the wringer."
+  },
+  {
+    "line": 366,
+    "text": "If this ends up awakening even wilder tendencies in her, we're in serious trouble..."
+  },
+  {
+    "line": 367,
+    "text": "Anyway, we need a more scientific approach that takes care of both mind and body, got it?"
+  },
+  {
+    "line": 368,
+    "text": "Mm, I understand."
+  },
+  {
+    "line": 370,
+    "text": "Yes. Our hearts beat in unison."
+  },
+  {
+    "line": 371,
+    "text": "Still, I was hoping you could... take it a little easier, okay?"
+  },
+  {
+    "line": 372,
+    "text": "If that is your prayer, I shall abide by it."
+  },
+  {
+    "line": 373,
+    "text": "Ananke dutifully clasps her hands together; perhaps it's just my imagination, but the radiance surrounding her seems to soften."
+  },
+  {
+    "line": 374,
+    "text": "\"Within the halls of revelry called Eternity, partake of a dreamlike repose\"... That is the vision I beheld."
+  },
+  {
+    "line": 376,
+    "text": "Does this put your mind at ease, {var:player_nickname}?"
+  },
+  {
+    "line": 377,
+    "text": "Honestly, how could anything possibly go wrong at Reina's cafe?"
+  },
+  {
+    "line": 378,
+    "text": "With that in mind, I bring Ananke to Éternité."
+  },
+  {
+    "line": 379,
+    "text": "Reina Nanami"
+  },
+  {
+    "line": 380,
+    "text": "Welcome in, {var:player_nickname}. The usual for you today?"
+  },
+  {
+    "line": 381,
+    "text": "And for you, miss – first time visiting us? Feel free to let me know what flavors you like before you order."
+  },
+  {
+    "line": 382,
+    "text": "Mm, it is my first time."
+  },
+  {
+    "line": 383,
+    "text": "In the Northland, we have no custom of drinking \"coffee\"... Aside from spirits, our staple brew is \"chikorai.\""
+  },
+  {
+    "line": 385,
+    "text": "What's chikorai?"
+  },
+  {
+    "line": 386,
+    "text": "That's not dangerous, is it?"
+  },
+  {
+    "line": 387,
+    "text": "It's a tiny blue-and-white flower, kind of like chicory, that grows tucked beneath thick blankets of snow and ice."
+  },
+  {
+    "line": 388,
+    "text": "Eh? How?"
+  },
+  {
+    "line": 389,
+    "text": "For folks living in freezing climates, brewing a hot cup from its roots is a beloved way to unwind."
+  },
+  {
+    "line": 390,
+    "text": "One Han City doesn't grow the native plant, of course, but I think I can recreate a pretty close match with what I have on hand."
+  },
+  {
+    "line": 394,
+    "text": "A short while later."
+  },
+  {
+    "line": 395,
+    "text": "A pleasant aroma wafts over – reminiscent of roasted cocoa, yet richer and more complex."
+  },
+  {
+    "line": 396,
+    "text": "Even as an improvised blend made with local ingredients, it carries the unmistakable, hearty warmth of the distant Northland."
+  },
+  {
+    "line": 397,
+    "text": "What a lovely aroma."
+  },
+  {
+    "line": 398,
+    "text": "Had you been born in the Northland, Miss Manager, your name would surely have been etched into the Decretum as a legend."
+  },
+  {
+    "line": 399,
+    "text": "E-eh?! Isn't that laying it on a bit thick?!"
+  },
+  {
+    "line": 401,
+    "text": "Ananke takes a tentative sip, and a look of pure bliss washes over her face."
+  },
+  {
+    "line": 402,
+    "text": "Delicious."
+  },
+  {
+    "line": 403,
+    "text": "Warmth radiates from my very core – like new life stirring beneath a blanket of snow."
+  },
+  {
+    "line": 404,
+    "text": "It is decided. I shall draft an official encyclical designating this cafe a sacred site of pilgrimage for the entire Church..."
+  },
+  {
+    "line": 406,
+    "text": "Her proclamation is as eccentric as ever, yet right now, Ananke feels closer to an ordinary girl than I've ever seen her."
+  },
+  {
+    "line": 407,
+    "text": "Even the untouchable Star of the northern night sky can cradle a warm mug and smile like anyone else."
+  },
+  {
+    "line": 408,
+    "text": "Maybe now she's finally starting to get it."
+  },
+  {
+    "line": 409,
+    "text": "Thank you, {var:player_nickname}."
+  },
+  {
+    "line": 410,
+    "text": "Under your guidance, I have come to understand so much that was once foreign to me."
+  },
+  {
+    "line": 411,
+    "text": "Back in the Northland, I was blind to the fact that beyond the bitter cold, these small, everyday warmth-filled moments were quietly sustaining my spirit all along."
+  },
+  {
+    "line": 412,
+    "text": "As a token of my gratitude, I shall issue an encyclical calling upon the Church to inscribe your name among the Saints..."
+  },
+  {
+    "line": 413,
+    "text": "That is completely unnecessary!"
+  },
+  {
+    "line": 414,
+    "text": "The thought alone is more than enough, really."
+  },
+  {
+    "line": 415,
+    "text": "Then I shall offer another form of gratitude."
+  },
+  {
+    "line": 416,
+    "text": "Won't you sample a taste of my homeland as well, {var:player_nickname}?"
+  },
+  {
+    "line": 417,
+    "text": "Ananke holds her hot drink out to me, gazing up with bright, expectant eyes."
+  },
+  {
+    "line": 418,
+    "text": "Wait... you want me to... drink straight from yours?"
+  },
+  {
+    "line": 419,
+    "text": "Asking Reina to brew a separate cup right now would be rude on every conceivable level... right?"
+  },
+  {
+    "line": 420,
+    "text": "(Take a cautious, tiny sip)"
+  },
+  {
+    "line": 421,
+    "text": "(Throw caution to the wind and take a huge gulp)"
+  },
+  {
+    "line": 422,
+    "text": "Pffgh–?!"
+  },
+  {
+    "line": 423,
+    "text": "..."
+  },
+  {
+    "line": 424,
+    "text": "Huh? Wh-what's wrong?!"
+  },
+  {
+    "line": 425,
+    "text": "{var:player_nickname}, can you still hear my voice?"
+  },
+  {
+    "line": 426,
+    "text": "{var:player_nickname}...?"
+  },
+  {
+    "line": 427,
+    "text": "My entire consciousness is swallowed whole by a bitterness so absolute it drags my very soul into an abyss."
+  },
+  {
+    "line": 428,
+    "text": "Ananke?"
+  },
+  {
+    "line": 429,
+    "text": "{var:player_nickname}."
+  },
+  {
+    "line": 430,
+    "text": "O favored of the Divine, and beloved of the Star..."
+  },
+  {
+    "line": 431,
+    "text": "The appointed hour has not yet come."
+  },
+  {
+    "line": 432,
+    "text": "Continue, as you have done, to guide \"her\" path."
+  },
+  {
+    "line": 433,
+    "text": "For you are the lightless light, and you shall set the tapestry of all creation astir."
+  },
+  {
+    "line": 434,
+    "text": "Is this... a dream?"
+  },
+  {
+    "line": 435,
+    "text": "The soul-crushing bitterness has vanished, leaving behind a lingering, delicate sweetness on my tongue – vivid and undeniably real."
+  },
+  {
+    "line": 436,
+    "text": "What on earth is this sensation...?"
+  },
+  {
+    "line": 437,
+    "text": "Urgh..."
+  },
+  {
+    "line": 438,
+    "text": "Ah! {var:player_nickname}, you have awakened at last."
+  },
+  {
+    "line": 439,
+    "text": "...Thank goodness."
+  },
+  {
+    "line": 442,
+    "text": "Forgive me. It was my own unscripted deviation from fate's course that caused you to..."
+  },
+  {
+    "line": 443,
+    "text": "\"Within the halls of revelry called Eternity, partake of a dreamlike repose\" – that was the future I foresaw, yet I ruined it."
+  },
+  {
+    "line": 444,
+    "text": "So that's what \"dream\" and \"repose\" meant..."
+  },
+  {
+    "line": 445,
+    "text": "Actually... it's totally fine."
+  },
+  {
+    "line": 446,
+    "text": "Eh?"
+  },
+  {
+    "line": 447,
+    "text": "Because I just dreamed about you."
+  },
+  {
+    "line": 448,
+    "text": "Because I feel completely recharged!"
+  },
+  {
+    "line": 449,
+    "text": "Is that so... I did not foresee that."
+  },
+  {
+    "line": 450,
+    "text": "Still, if I \"look\" at it the way you taught me last time, I think I understand."
+  },
+  {
+    "line": 451,
+    "text": "(Seriously though, this drink works like magic.)"
+  },
+  {
+    "line": 452,
+    "text": "It feels like I just came out of a brief, hyper-efficient deep sleep."
+  },
+  {
+    "line": 453,
+    "text": "Once you get past the initial shock, the aftertaste is actually pretty great."
+  },
+  {
+    "line": 454,
+    "text": "I'd love to try authentic chikorai someday."
+  },
+  {
+    "line": 455,
+    "text": "About that –"
+  },
+  {
+    "line": 456,
+    "text": "– I have already foreseen it."
+  },
+  {
+    "line": 457,
+    "text": "Oh?"
+  },
+  {
+    "line": 458,
+    "text": "Mmm, while you were snoozing away, Miss Ananke and I had a nice little chat."
+  },
+  {
+    "line": 459,
+    "text": "She agreed to use her personal connections to put me in touch with an herb merchant who can import genuine chikorai seeds."
+  },
+  {
+    "line": 461,
+    "text": "We can spend more time like this, {var:player_nickname} – relaxing together over a warm drink."
+  },
+  {
+    "line": 462,
+    "text": "Although Ananke and I still haven't quite agreed on what it means to \"relax\"..."
+  },
+  {
+    "line": 463,
+    "text": "For now, it's more than enough to replace her coldness with a little warmth, one cup at a time."
+  },
+  {
+    "line": 471,
+    "text": "Ananke and I head into town. As we pass the spot where we caused a minor commotion last time..."
+  },
+  {
+    "line": 472,
+    "text": "Valued guests, allow me to introduce the \"Flesh Is Weak\" smart massage chair!"
+  },
+  {
+    "line": 473,
+    "text": "Our exclusive \"Mechanical Ascension\" mode is specially calibrated for souls in need of spiritual rejuvenation!"
+  },
+  {
+    "line": 474,
+    "text": "How is the pressure, dear guest? Just say the word if you need me to dial it back!"
+  },
+  {
+    "line": 475,
+    "text": "Though it looks like the user over here has zero need to turn down the intensity."
+  },
+  {
+    "line": 476,
+    "text": "Surely you aren't frailer than that delicate little maiden beside you, dear guest."
+  },
+  {
+    "line": 477,
+    "text": "You wouldn't lose to her, would you?"
+  },
+  {
+    "line": 478,
+    "text": "Command confirmed! Happy to oblige!"
+  },
+  {
+    "line": 479,
+    "text": "Thank you for trying our service! Please leave a five-star review if you enjoyed your experience!"
+  },
+  {
+    "line": 480,
+    "text": "Ananke and I arrive at the amusement park.//n//nPerhaps having learned from our last outing,//n//nshe has securely stowed away her pouch and belongings beforehand."
+  },
+  {
+    "line": 481,
+    "text": "Waaaaaaaah–!"
+  },
+  {
+    "line": 482,
+    "text": "Let me off! I take it back!"
+  },
+  {
+    "line": 483,
+    "text": "Wait... does that translate to \"grabbing coffee at Éternité\"?"
+  },
+  {
+    "line": 484,
+    "text": "Ooh, a classic Northland staple! Say no more. I've got just the thing!"
+  },
+  {
+    "line": 485,
+    "text": "Give me just a moment. I'll whip it right up for you."
+  },
+  {
+    "line": 487,
+    "text": "Thanks for waiting! Please enjoy!"
+  },
+  {
+    "line": 488,
+    "text": "Never mind all that, go ahead and take a sip! I need a genuine local's critique so I can tweak the recipe."
+  },
+  {
+    "line": 489,
+    "text": "E-e-eh?!"
+  },
+  {
+    "line": 490,
+    "text": "Phew... Passing out cold like that nearly gave us all a heart attack..."
+  },
+  {
+    "line": 491,
+    "text": "Before long, we'll have enough authentic chikorai to keep you stocked for an entire year!"
+  },
+  {
+    "line": 494,
+    "text": "After enduring an agonizingly long meditation session with Ananke, I swear our hands are practically frozen together by the end."
+  },
+  {
+    "line": 495,
+    "text": "Last time, after I broadened my horizons with you, an inexplicable serenity settled over my mind."
+  },
+  {
+    "line": 496,
+    "text": "As for how this newfound devotion to \"science\" eventually leads Ananke down the dark path of heretical cooking – well, that is another fate left unrevealed by prophecy."
+  },
+  {
+    "line": 497,
+    "text": "♪"
+  },
+  {
+    "line": 498,
+    "text": "If your breathing and pulse hadn't stayed completely steady, Miss Ananke would have performed a divine healing rite right then and there."
+  }
+]

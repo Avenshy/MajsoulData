@@ -39,8 +39,8 @@
   },
   {
     "id": 100003,
-    "icon": "",
-    "icon_jpg": "",
+    "icon": null,
+    "icon_jpg": null,
     "name": {
       "chs": "人民币",
       "chs_t": "人民幣",
@@ -66,6 +66,18 @@
       "jp": "着せ替え衣装と交換するためのアイテム",
       "en": "A currency used to purchase outfits",
       "kr": "스킨 상점 전용 화폐, 아름다운 옷을 구매하여 원하는 캐릭터에게 선물할 수 있다."
+    }
+  },
+  {
+    "id": 100005,
+    "icon": null,
+    "icon_jpg": null,
+    "name": {
+      "chs": "信仰",
+      "chs_t": "信仰",
+      "jp": "信仰",
+      "en": "Faith",
+      "kr": "신앙"
     }
   },
   {

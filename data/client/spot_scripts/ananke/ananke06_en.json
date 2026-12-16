@@ -1,0 +1,970 @@
+[
+  {
+    "line": 256,
+    "text": "player"
+  },
+  {
+    "line": 511,
+    "text": "6. Twin Stars of Destiny"
+  },
+  {
+    "line": 512,
+    "text": "After sampling all sorts of Northland dishes with Ananke, I've started to get a real feel for what she likes."
+  },
+  {
+    "line": 513,
+    "text": "Maybe it's finally time she got a taste of my own cooking."
+  },
+  {
+    "line": 514,
+    "text": "I went all out picking up the best ingredients I could find, even heading down to the docks at dawn for seafood fresh off the boats. That's sure to catch her by surprise."
+  },
+  {
+    "line": 515,
+    "text": "News"
+  },
+  {
+    "line": 516,
+    "text": "Here's the news on the hour. Algal blooms have spread off our coast after sudden changes in water temperature. Schools of golden-eyed barracuda have also been observed in the area. Local ecologists are urging residents to..."
+  },
+  {
+    "line": 517,
+    "text": "Is it that late already?"
+  },
+  {
+    "line": 518,
+    "text": "I haven't even prepped the seafood yet. Ugh..."
+  },
+  {
+    "line": 519,
+    "text": "???"
+  },
+  {
+    "line": 520,
+    "text": "Knock, knock."
+  },
+  {
+    "line": 521,
+    "text": "Just then, a steady knock sounds at the door."
+  },
+  {
+    "line": 522,
+    "text": "Odd. Who could that be at this hour?"
+  },
+  {
+    "line": 523,
+    "text": "Ananke?!"
+  },
+  {
+    "line": 524,
+    "text": "Wait, I don't think I even told you about..."
+  },
+  {
+    "line": 525,
+    "text": "Ananke"
+  },
+  {
+    "line": 526,
+    "text": "{var:player_nickname}, it is fate that brings us together at this exact hour."
+  },
+  {
+    "line": 527,
+    "text": "Don't tell me you already guessed – no, foresaw this?"
+  },
+  {
+    "line": 528,
+    "text": "Yes. While I deeply regret this \"ending,\" you need not be afraid. No matter what happens, I will stay right by your side."
+  },
+  {
+    "line": 529,
+    "text": "Trying to pull off a surprise for the future-seeing Saint of the Star, of all people, really is a losing battle..."
+  },
+  {
+    "line": 530,
+    "text": "More importantly, is there anything you wish for me to do for you?"
+  },
+  {
+    "line": 531,
+    "text": "In the name of Ananke, the Saint of the Star, I will do everything in my power to grant whatever you ask."
+  },
+  {
+    "line": 533,
+    "text": "Nothing in particular..."
+  },
+  {
+    "line": 535,
+    "text": "Actually, I wanted to invite you to dinner."
+  },
+  {
+    "line": 536,
+    "text": "Understood. In that case, please allow me to cook for you."
+  },
+  {
+    "line": 537,
+    "text": "You're the type to cook for yourself?"
+  },
+  {
+    "line": 538,
+    "text": "No. Back at the Tower of Stars, Siel always took care of my daily needs."
+  },
+  {
+    "line": 539,
+    "text": "Have no fear, however. Before coming here, I foresaw the future of someone skilled in the culinary arts to learn how to cook. I am thoroughly prepared."
+  },
+  {
+    "line": 540,
+    "text": "Well, if you insist..."
+  },
+  {
+    "line": 541,
+    "text": "All right, then..."
+  },
+  {
+    "line": 542,
+    "text": "Having Ananke, one of the Three Saints of the Church of the Holy Decretum, cook for me... Word of this getting back to the Northland would probably cause an uproar."
+  },
+  {
+    "line": 543,
+    "text": "Still, seeing how dead set she is on this, turning her down flat feels a bit harsh."
+  },
+  {
+    "line": 544,
+    "text": "Anyway, all the ingredients are right here. Let's do this together."
+  },
+  {
+    "line": 545,
+    "text": "...I shall do my utmost."
+  },
+  {
+    "line": 546,
+    "text": "Ananke works with grave focus and crisp precision, though the way she grips and swings those kitchen utensils reminds me of a certain old friend..."
+  },
+  {
+    "line": 547,
+    "text": "Mind if I ask who this culinary master you studied was?"
+  },
+  {
+    "line": 548,
+    "text": "Eve Krist. Even back in the Northland, I heard Siel speak of her and her unforgettable slicing technique."
+  },
+  {
+    "line": 549,
+    "text": "Everyone at the monastery says that knife work is the soul of cooking. Naturally, that makes her a culinary master of the highest caliber."
+  },
+  {
+    "line": 550,
+    "text": "Hm? Judging by that look on your face, have I misunderstood something?"
+  },
+  {
+    "line": 551,
+    "text": "Her \"knife work\" is certainly unforgettable."
+  },
+  {
+    "line": 552,
+    "text": "I've got a bad feeling about this..."
+  },
+  {
+    "line": 553,
+    "text": "Worry not. I shall strive to replicate the essence of her blade work."
+  },
+  {
+    "line": 554,
+    "text": "Ah... a \"feeling.\" Could it be that you sense it too?"
+  },
+  {
+    "line": 555,
+    "text": "Yes. I will not let you leave with any regrets."
+  },
+  {
+    "line": 556,
+    "text": "Ananke's been acting off for a while now, almost like she's hiding something. And on top of that..."
+  },
+  {
+    "line": 557,
+    "text": "Why do you look so sad?"
+  },
+  {
+    "line": 558,
+    "text": "...I cannot say."
+  },
+  {
+    "line": 559,
+    "text": "Whatever leaves the lips of the Star is taken as a divine oracle – an unalterable decree of the future."
+  },
+  {
+    "line": 560,
+    "text": "Yet this time, I... despise that future."
+  },
+  {
+    "line": 561,
+    "text": "Ananke?"
+  },
+  {
+    "line": 562,
+    "text": "O Divine, why of all things did You show me this?"
+  },
+  {
+    "line": 563,
+    "text": "Earlier that day..."
+  },
+  {
+    "line": 564,
+    "text": "A cold stone slab, dim candlelight, wreaths of pure white flowers, and bowed monks murmuring prayers."
+  },
+  {
+    "line": 565,
+    "text": "A weeping \"me,\" and a \"you\" who will never answer again."
+  },
+  {
+    "line": 566,
+    "text": "(Why did I see {var:player_nickname}'s \"end\"?)"
+  },
+  {
+    "line": 567,
+    "text": "It wasn't like this before."
+  },
+  {
+    "line": 568,
+    "text": "{var:player_nickname} is the one cherished by the Divine. The true vision showed him standing beside me in the heart of a sacred hall, bathed in praise and blessings."
+  },
+  {
+    "line": 569,
+    "text": "Why are two completely opposite futures overlapping before my eyes?"
+  },
+  {
+    "line": 570,
+    "text": "I hate this."
+  },
+  {
+    "line": 571,
+    "text": "Kaavi"
+  },
+  {
+    "line": 572,
+    "text": "The High Priestess upright, The Hanged Man reversed, The Tower reversed... Heh, intriguing."
+  },
+  {
+    "line": 573,
+    "text": "\"Though well aware of the looming peril, one clings stubbornly to hollow obsessions, leaving the ice unthawed.\" That lines up completely with your vision, doesn't it?"
+  },
+  {
+    "line": 574,
+    "text": "If you want me to read deeper, it's not beyond my reach, though my fee might be a bit..."
+  },
+  {
+    "line": 575,
+    "text": "Take this as collateral for now."
+  },
+  {
+    "line": 576,
+    "text": "If it helps me glimpse another facet of {var:player_nickname}'s future, I am willing to pay even more."
+  },
+  {
+    "line": 577,
+    "text": "Hold on, you mean that one? The stars barely pointed to anything worse than love trouble. How could it..."
+  },
+  {
+    "line": 578,
+    "text": "...In that case, I'll help you – and that wildcard who always manages to pull off the unexpected."
+  },
+  {
+    "line": 579,
+    "text": "Even if the final outcome cannot be changed, let's turn over the next card of fate."
+  },
+  {
+    "line": 580,
+    "text": "I want to see how all of this plays out, too."
+  },
+  {
+    "line": 581,
+    "text": "The fortune-telling witch turns over the bottom card: The Fool, upright."
+  },
+  {
+    "line": 582,
+    "text": "And what does this catalyst reveal...?"
+  },
+  {
+    "line": 583,
+    "text": "Fu Ji"
+  },
+  {
+    "line": 584,
+    "text": "Oh, so that's why the magpies have been chattering away all morning!"
+  },
+  {
+    "line": 585,
+    "text": "The Saint of the Star from the North has graced my dojo with her presence. What an extraordinary omen."
+  },
+  {
+    "line": 586,
+    "text": "Judging by that look on your face, you've come to ask a favor of me, haven't you?"
+  },
+  {
+    "line": 587,
+    "text": "It concerns {var:player_nickname}'s sunset – the fated hour."
+  },
+  {
+    "line": 588,
+    "text": "I tried to weed out the variables disrupting fate, yet no matter how many times I look, the outcome remains unchanged."
+  },
+  {
+    "line": 589,
+    "text": "{var:player_nickname} once told me I might be turning a blind eye to what is already right in front of me."
+  },
+  {
+    "line": 590,
+    "text": "So I need help to see more."
+  },
+  {
+    "line": 591,
+    "text": "That certainly sounds like something that fated soul would say."
+  },
+  {
+    "line": 592,
+    "text": "Unfortunately, though, this is one thing I can't help you with."
+  },
+  {
+    "line": 593,
+    "text": "Hm?"
+  },
+  {
+    "line": 594,
+    "text": "We may both read fate, but unlike your foresight that gazes upon its \"form,\" my craft reads its \"flow.\""
+  },
+  {
+    "line": 595,
+    "text": "I can trace the currents of destiny and fortune, but I can't just wave a wand and fill in the whole picture for you."
+  },
+  {
+    "line": 596,
+    "text": "..."
+  },
+  {
+    "line": 597,
+    "text": "Hey, don't you want to ask how things will unfold for the two of you?"
+  },
+  {
+    "line": 598,
+    "text": "I..."
+  },
+  {
+    "line": 599,
+    "text": "Yes. Please tell me. I beg of you."
+  },
+  {
+    "line": 600,
+    "text": "My, my. If the Saint of the Star is willing to go this far, I suppose I can give things a little nudge!"
+  },
+  {
+    "line": 601,
+    "text": "It is a tale like the setting sun and evening glow – destined to draw its curtain, yet endlessly beautiful."
+  },
+  {
+    "line": 602,
+    "text": "And of course, just like every tale, {var:player_nickname} will eventually meet an \"end.\""
+  },
+  {
+    "line": 603,
+    "text": "Now you get it, right, Miss Star? Whatever it is you want to do, hurry up and do it before it's too late!"
+  },
+  {
+    "line": 604,
+    "text": "So you foresaw two overlapping visions, with completely opposite outcomes for the future?"
+  },
+  {
+    "line": 605,
+    "text": "Yes."
+  },
+  {
+    "line": 606,
+    "text": "One is a wonderful \"ceremony,\" while the other is a cold, bleak \"end\" meant for me?"
+  },
+  {
+    "line": 607,
+    "text": "Yes."
+  },
+  {
+    "line": 608,
+    "text": "So... you came all this way to be with me just so there wouldn't be any regrets?"
+  },
+  {
+    "line": 609,
+    "text": "I had no wish to say such things, nor did I want you to hear an ill omen from my lips."
+  },
+  {
+    "line": 610,
+    "text": "Had I seen it sooner, we would have had more time to do so much more together."
+  },
+  {
+    "line": 611,
+    "text": "To be the Saint of the Star, yet commit such a sin of pride..."
+  },
+  {
+    "line": 612,
+    "text": "Ananke."
+  },
+  {
+    "line": 613,
+    "text": "This isn't your fault."
+  },
+  {
+    "line": 614,
+    "text": "Thank you for telling me."
+  },
+  {
+    "line": 615,
+    "text": "{var:player_nickname}?"
+  },
+  {
+    "line": 616,
+    "text": "I don't know what's going to happen, but..."
+  },
+  {
+    "line": 617,
+    "text": "Good things always happen when I'm with you."
+  },
+  {
+    "line": 618,
+    "text": "Besides, I wanted to spend today with you anyway."
+  },
+  {
+    "line": 619,
+    "text": "Let's stop worrying about things that haven't even happened yet and eat, okay?"
+  },
+  {
+    "line": 620,
+    "text": "...Yes. Let's eat first."
+  },
+  {
+    "line": 621,
+    "text": "The Northland-style seafood dish Ananke and I made together actually looks the part, at least when it comes to the plating and knife work."
+  },
+  {
+    "line": 622,
+    "text": "Over these past few days, she really has started trying to think like an ordinary person."
+  },
+  {
+    "line": 623,
+    "text": "Come to think of it, in a situation like this, it is better if I \"feed\" you, correct?"
+  },
+  {
+    "line": 624,
+    "text": "Say \"ah\"–"
+  },
+  {
+    "line": 625,
+    "text": "Ananke picks up a piece of golden-eyed barracuda belly drizzled with sauce and holds it up to my lips."
+  },
+  {
+    "line": 626,
+    "text": "Being fussed over like this actually leaves me a little flustered."
+  },
+  {
+    "line": 627,
+    "text": "Ahh – mph?!"
+  },
+  {
+    "line": 628,
+    "text": "A wave of pure bitterness floods my mouth, nearly making me spit the fish right back out in front of her."
+  },
+  {
+    "line": 629,
+    "text": "Once I manage to swallow the urge to do something so rude, a bigger realization hits me."
+  },
+  {
+    "line": 630,
+    "text": "Wait a second, this sauce tastes like..."
+  },
+  {
+    "line": 631,
+    "text": "It is chikorai. I added chikorai."
+  },
+  {
+    "line": 632,
+    "text": "I originally meant to give it to you as a gift, but before I knew it, I had mixed it into the dish..."
+  },
+  {
+    "line": 633,
+    "text": "So that's what it is!"
+  },
+  {
+    "line": 634,
+    "text": "That distinct bitterness rings a bell. Looks like she wasn't kidding when she promised to get her hands on authentic Northland plants."
+  },
+  {
+    "line": 635,
+    "text": "Still, given how aggressively bitter this is, calling it my \"end\" wouldn't feel entirely out of place."
+  },
+  {
+    "line": 636,
+    "text": "Is it not to your taste?"
+  },
+  {
+    "line": 637,
+    "text": "In the Northland, preparing it this way is widely favored... yet you dislike it."
+  },
+  {
+    "line": 638,
+    "text": "Failing to understand you better is not merely pride, but sloth."
+  },
+  {
+    "line": 639,
+    "text": "Such a sin admits no excuse."
+  },
+  {
+    "line": 640,
+    "text": "Ananke picks up the plate, looking ready to dump the whole thing out."
+  },
+  {
+    "line": 641,
+    "text": "Purely from a taste-bud perspective, that would obviously be a massive relief."
+  },
+  {
+    "line": 642,
+    "text": "On an emotional level, though, trampling over all her sincerity doesn't sit right with me."
+  },
+  {
+    "line": 643,
+    "text": "What should I do..."
+  },
+  {
+    "line": 644,
+    "text": "(Stop Ananke and eat the dish as is)"
+  },
+  {
+    "line": 645,
+    "text": "(Toss it out and remake the dish myself)"
+  },
+  {
+    "line": 646,
+    "text": "It's fine. If it's a specialty from your homeland, I have to try that bittersweet flavor for myself."
+  },
+  {
+    "line": 647,
+    "text": "Generations of Northlanders preferred it bitter – surely they had their reasons."
+  },
+  {
+    "line": 648,
+    "text": "My time with Ananke has always brought its share of inexplicable hardships, yet somehow it always ends on a sweet note."
+  },
+  {
+    "line": 649,
+    "text": "Maybe it's just my imagination, but after chewing a bit longer, I find it isn't actually that hard to swallow."
+  },
+  {
+    "line": 650,
+    "text": "The roasted bitterness cuts right through the richness of the fat, the fish is firm and springy, and the chikorai leaves this unique floral sweetness afterward..."
+  },
+  {
+    "line": 651,
+    "text": "Thank you. It's really delicious."
+  },
+  {
+    "line": 652,
+    "text": "...I am glad to hear it."
+  },
+  {
+    "line": 653,
+    "text": "Is there anything else you wish to do next?"
+  },
+  {
+    "line": 654,
+    "text": "Whatever your heart desires, I will make it happen."
+  },
+  {
+    "line": 655,
+    "text": "Even if you put it like that..."
+  },
+  {
+    "line": 656,
+    "text": "An unprecedented wave of relaxation washes over me – half-tipsy, half-asleep, my mind floating weightlessly without a trace of fatigue."
+  },
+  {
+    "line": 657,
+    "text": "Before I know it, my head is resting in Ananke's lap, her hand stroking my hair with the gentle grace of a god tending to her lamb."
+  },
+  {
+    "line": 658,
+    "text": "Wrapped in pure serenity, even my heartbeat seems to slow."
+  },
+  {
+    "line": 659,
+    "text": "The sanctuary, the bouquets, and \"her\" from my dreams surface one by one."
+  },
+  {
+    "line": 660,
+    "text": "(Oh right, Ananke mentioned that she'd adjusted her ascetic training and meditation, so it shouldn't look so grueling anymore.)"
+  },
+  {
+    "line": 661,
+    "text": "(If that's true... joining her for training again to cleanse mind and body actually sounds pretty nice.)"
+  },
+  {
+    "line": 662,
+    "text": "I'm not sure if I ever spoke those thoughts aloud before dream and reality blurred together."
+  },
+  {
+    "line": 663,
+    "text": "What I know for certain is that in that single instant, a warm droplet fell onto my cheek."
+  },
+  {
+    "line": 664,
+    "text": "Is this the fated hour waiting for me?"
+  },
+  {
+    "line": 665,
+    "text": "{var:player_nickname}, dear {var:player_nickname}."
+  },
+  {
+    "line": 666,
+    "text": "You have finally arrived."
+  },
+  {
+    "line": 667,
+    "text": "...?"
+  },
+  {
+    "line": 668,
+    "text": "{var:player_nickname}, can you hear me?"
+  },
+  {
+    "line": 669,
+    "text": "Ananke?! Wait, where am I..."
+  },
+  {
+    "line": 670,
+    "text": "I wake up on a cold stone slab, surrounded by scattered, delicate white petals of an unfamiliar flower."
+  },
+  {
+    "line": 671,
+    "text": "Kind Nun"
+  },
+  {
+    "line": 672,
+    "text": "You're awake! Praise the Divine..."
+  },
+  {
+    "line": 673,
+    "text": "Cautious Monk"
+  },
+  {
+    "line": 675,
+    "text": "What on earth is going on?"
+  },
+  {
+    "line": 676,
+    "text": "I've been blacking out way too often lately..."
+  },
+  {
+    "line": 677,
+    "text": "Do you recall what you ate earlier?"
+  },
+  {
+    "line": 678,
+    "text": "...A seafood dish made with golden-eyed barracuda?"
+  },
+  {
+    "line": 679,
+    "text": "You poor soul, you've been through quite an ordeal."
+  },
+  {
+    "line": 680,
+    "text": "As a matter of fact, the golden-eyed barracuda you ate is native to the Northland and can acquire toxins through its diet."
+  },
+  {
+    "line": 681,
+    "text": "That is to say, it isn't inherently toxic, but at certain stages of its life cycle, its diet and environment can cause it to accumulate substances harmful to humans."
+  },
+  {
+    "line": 682,
+    "text": "Come to think of it, the morning news mentioned..."
+  },
+  {
+    "line": 683,
+    "text": "...Algal blooms have spread off our coast after sudden changes in water temperature. Schools of golden-eyed barracuda have also been observed in the area. Laboratory tests have found toxin levels well above normal in the fish."
+  },
+  {
+    "line": 684,
+    "text": "Local ecologists are urging residents to prepare and cook these fish only under professional guidance to reduce the risk of food poisoning."
+  },
+  {
+    "line": 685,
+    "text": "The city will also work with the Church of the Holy Decretum to introduce safety measures for freshly caught fish, including golden-eyed barracuda. These measures will help keep potentially unsafe seafood off the market and protect public health..."
+  },
+  {
+    "line": 686,
+    "text": "It is fortunate you did not prepare the entire meal on your own."
+  },
+  {
+    "line": 687,
+    "text": "Back in the Northland, to prevent this very danger, people have been serving this fish with toxin-neutralizing chikorai sauce for centuries."
+  },
+  {
+    "line": 688,
+    "text": "So this was the \"end\" Ananke foresaw?"
+  },
+  {
+    "line": 689,
+    "text": "No, actually... this exact scene never appeared in my vision."
+  },
+  {
+    "line": 690,
+    "text": "Had I seen the entire picture beforehand, I never would have let you suffer such torment."
+  },
+  {
+    "line": 691,
+    "text": "Even if it were a divine revelation or a fated conclusion, this is not what you deserve."
+  },
+  {
+    "line": 692,
+    "text": "Lady Star?"
+  },
+  {
+    "line": 693,
+    "text": "Does that mean..."
+  },
+  {
+    "line": 694,
+    "text": "This time, I shall interpret the oracle the way you taught me."
+  },
+  {
+    "line": 695,
+    "text": "If the foretold \"vision of the end\" has already come to pass once, then whatever follows is no longer set in stone."
+  },
+  {
+    "line": 696,
+    "text": "So that's why you arranged the prayer room like this."
+  },
+  {
+    "line": 697,
+    "text": "Without even realizing it, Ananke and I teamed up to outsmart fate itself?"
+  },
+  {
+    "line": 698,
+    "text": "To think the Saint of the Star, who once treated every prophecy as absolute truth, has changed this much."
+  },
+  {
+    "line": 699,
+    "text": "Still, I have one more question."
+  },
+  {
+    "line": 700,
+    "text": "What was up with those two overlapping visions you saw earlier?"
+  },
+  {
+    "line": 701,
+    "text": "Did that other vision come true?"
+  },
+  {
+    "line": 702,
+    "text": "The words are barely out of my mouth when a flicker of hesitation crosses Ananke's face for the first time – even a hint of..."
+  },
+  {
+    "line": 703,
+    "text": "Blushing?"
+  },
+  {
+    "line": 704,
+    "text": "She glances over at the monks and nuns standing respectfully nearby, biting back whatever she was about to say."
+  },
+  {
+    "line": 705,
+    "text": "Fate is absolute. What has been seen shall surely be seen again."
+  },
+  {
+    "line": 706,
+    "text": "I saw a wondrous \"ceremony,\" filled with blessings, meant for the two of us... Therefore, it will come to pass."
+  },
+  {
+    "line": 707,
+    "text": "That future is certain to come true."
+  },
+  {
+    "line": 708,
+    "text": "Ever since becoming the Saint of the Star, I have not dreamed as ordinary people do."
+  },
+  {
+    "line": 709,
+    "text": "Only this once, after staying by your side as you slept, did I reclaim that gift the Divine bestowed upon humanity long ago."
+  },
+  {
+    "line": 710,
+    "text": "The vision I foresaw was my own dream all along."
+  },
+  {
+    "line": 711,
+    "text": "Why I was granted such a dream, and what it truly signifies..."
+  },
+  {
+    "line": 712,
+    "text": "As I am now, I cannot answer."
+  },
+  {
+    "line": 713,
+    "text": "Yet another prophecy has been added to those that cannot be recorded in the Decretum."
+  },
+  {
+    "line": 714,
+    "text": "No matter what, however, I will walk step by step toward that fated hour."
+  },
+  {
+    "line": 715,
+    "text": "Together with \"you.\""
+  },
+  {
+    "line": 716,
+    "text": "Either way, pouring bitter sauce all over fish is way too out there."
+  },
+  {
+    "line": 717,
+    "text": "Ananke really does still have a lot of common sense to learn."
+  },
+  {
+    "line": 718,
+    "text": "Take a rest, Ananke."
+  },
+  {
+    "line": 719,
+    "text": "I'll take over from here and show off my cooking skills a little."
+  },
+  {
+    "line": 720,
+    "text": "I've never worked with this kind of barracuda before, sure, but compared with Ananke – who's always had her meals prepared for her – I'm still feeling pretty confident."
+  },
+  {
+    "line": 721,
+    "text": "A short while later..."
+  },
+  {
+    "line": 722,
+    "text": "It smells wonderful."
+  },
+  {
+    "line": 723,
+    "text": "Even though she says that, Ananke doesn't make a move to touch the fish in front of her."
+  },
+  {
+    "line": 724,
+    "text": "Maybe seeing me throw out her dish left her feeling a little awkward after all."
+  },
+  {
+    "line": 725,
+    "text": "Not knowing what else to do, I keep my head down and mechanically fork food into my mouth to hide my embarrassment."
+  },
+  {
+    "line": 726,
+    "text": "Urgh–!"
+  },
+  {
+    "line": 727,
+    "text": "{var:player_nickname}?"
+  },
+  {
+    "line": 728,
+    "text": "Barely moments after I swallow the fish, a violent cramp twists through my stomach."
+  },
+  {
+    "line": 729,
+    "text": "As Ananke calls out for me in a panic, I lose consciousness all over again."
+  },
+  {
+    "line": 730,
+    "text": "Wait – why did I just think \"all over again\"?"
+  },
+  {
+    "line": 731,
+    "text": "Ngh, it hurts!"
+  },
+  {
+    "line": 732,
+    "text": "Another sharp cramp shoots through my gut, nearly knocking me right back out."
+  },
+  {
+    "line": 733,
+    "text": "What on earth is going on?"
+  },
+  {
+    "line": 734,
+    "text": "Do you recall what you ate earlier?"
+  },
+  {
+    "line": 735,
+    "text": "...A seafood dish made with golden-eyed barracuda?"
+  },
+  {
+    "line": 736,
+    "text": "...Algal blooms have spread off our coast after sudden changes in water temperature. Schools of golden-eyed barracuda have also been observed in the area. Laboratory tests have found toxin levels well above normal in the fish."
+  },
+  {
+    "line": 737,
+    "text": "Local ecologists are urging residents to prepare and cook these fish only under professional guidance to reduce the risk of food poisoning."
+  },
+  {
+    "line": 739,
+    "text": "Ananke..."
+  },
+  {
+    "line": 740,
+    "text": "My stomach still aches, yet seeing Ananke so weighed down with guilt hurts even worse."
+  },
+  {
+    "line": 741,
+    "text": "I am sorry. This is all my fault."
+  },
+  {
+    "line": 742,
+    "text": "To fail to foresee the crucial fate of someone so dear to me... The Divine will never forgive my shortsighted folly..."
+  },
+  {
+    "line": 743,
+    "text": "Lady Star... Sigh, given your lofty station, it is hardly surprising you lack everyday practical knowledge."
+  },
+  {
+    "line": 744,
+    "text": "Back in the Northland, to prevent this very danger, people have been serving this fish with toxin-neutralizing chikorai sauce for centuries."
+  },
+  {
+    "line": 745,
+    "text": "...So that's why."
+  },
+  {
+    "line": 746,
+    "text": "By a cruel twist of fate, if I hadn't turned down Ananke's kindness back then, things might have gone completely differently."
+  },
+  {
+    "line": 747,
+    "text": "Think nothing of it, {var:player_nickname}. I will take full responsibility for this."
+  },
+  {
+    "line": 748,
+    "text": "Hm?"
+  },
+  {
+    "line": 749,
+    "text": "From this day forward, we shall drink chikorai together every single day."
+  },
+  {
+    "line": 751,
+    "text": "And so, in that very moment, fate changed course –"
+  },
+  {
+    "line": 752,
+    "text": "To everyone else, I look like the luckiest person alive, sharing daily tea breaks with the Saint of the Star herself."
+  },
+  {
+    "line": 753,
+    "text": "Only someone who has lived through it knows how bittersweet that really is... literally."
+  },
+  {
+    "line": 756,
+    "text": "Take it slow. The healing miracle worked, though you haven't fully recovered yet."
+  },
+  {
+    "line": 757,
+    "text": "Thank goodness Lady Star brought you here in time, and both the traditional Northland remedy and the healing miracle proved effective."
+  },
+  {
+    "line": 758,
+    "text": "For the sake of your health and your future, every variable that could cause harm must be thoroughly eliminated."
+  }
+]

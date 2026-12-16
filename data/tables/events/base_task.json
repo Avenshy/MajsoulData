@@ -14,7 +14,7 @@
       "chs": "累计荣和（别家放铳自己）1次",
       "chs_t": "累積榮和（別家放銃自己）1次",
       "jp": "対戦で1回ロンあがりする",
-      "en": "Win a game with Ron",
+      "en": "Win a hand by Ron.",
       "kr": "론으로 화료하기 1회"
     }
   },
@@ -37,7 +37,7 @@
       "chs": "累计6局不放铳",
       "chs_t": "累積6局不放銃",
       "jp": "対戦で合計6局放銃しないで最後まで打つ",
-      "en": "Avoid dealing into others' in 6 games",
+      "en": "Complete 6 hands without dealing in.",
       "kr": "방총하지 않고 대국 종료 6회"
     }
   },
@@ -61,7 +61,7 @@
       "chs": "和牌1次，包含役：立直",
       "chs_t": "和牌1次，包含役：立直",
       "jp": "立直を含めて1回あがる",
-      "en": "Yaku: Riichi",
+      "en": "Win 1 hand with Riichi.",
       "kr": "리치로 화료하기 1회"
     }
   },
@@ -85,7 +85,7 @@
       "chs": "和牌3次，包含役：立直",
       "chs_t": "和牌3次，包含役：立直",
       "jp": "立直を含めて3回あがる",
-      "en": "Yaku: Riichi",
+      "en": "Win 3 hands with Riichi.",
       "kr": "리치로 화료하기 3회"
     }
   },
@@ -109,7 +109,7 @@
       "chs": "和牌5次,每次包含役:立直",
       "chs_t": "和牌5次，每次包含役：立直",
       "jp": "立直を含めて5回和了する",
-      "en": "Win 5 games with Riichi",
+      "en": "Win 5 hands with Riichi.",
       "kr": "리치로 화료하기 5회"
     }
   },
@@ -126,7 +126,7 @@
       "chs": "断幺九和牌2次",
       "chs_t": "斷么九和牌2次",
       "jp": "断幺九を含めて2回あがる",
-      "en": "Win 2 games with All Simples",
+      "en": "Win 2 hands with All Simples.",
       "kr": "탕야오로 화료하기 2회"
     }
   },
@@ -143,7 +143,7 @@
       "chs": "和牌4次,每次包含役:断幺九",
       "chs_t": "和牌4次，每次包含役：斷么九",
       "jp": "断幺九を含めて4回和了する",
-      "en": "Win 4 games with All Simples",
+      "en": "Win 4 hands with All Simples.",
       "kr": "탕야오로 화료하기 4회"
     }
   },
@@ -160,7 +160,7 @@
       "chs": "断幺九和牌6次",
       "chs_t": "斷么九和牌6次",
       "jp": "断幺九を含めて6回あがる",
-      "en": "Win 6 games with All Simples",
+      "en": "Win 6 hands with All Simples.",
       "kr": "탕야오로 화료하기 6회"
     }
   },
@@ -177,7 +177,7 @@
       "chs": "平和1次",
       "chs_t": "平和1次",
       "jp": "平和を含めて1回あがる",
-      "en": "Win 1 game with Pinfu",
+      "en": "Win 1 hand with Pinfu.",
       "kr": "핑후로 화료하기 1회"
     }
   },
@@ -194,7 +194,7 @@
       "chs": "平和3次",
       "chs_t": "平和3次",
       "jp": "平和を含めて3回あがる",
-      "en": "Win 3 games with Pinfu",
+      "en": "Win 3 hands with Pinfu.",
       "kr": "핑후로 화료하기 3회"
     }
   },
@@ -211,7 +211,7 @@
       "chs": "平和5次",
       "chs_t": "平和5次",
       "jp": "平和を含めて5回あがる",
-      "en": "Win 5 games with Pinfu",
+      "en": "Win 5 hands with Pinfu.",
       "kr": "핑후로 화료하기 5회"
     }
   },
@@ -229,7 +229,7 @@
       "chs": "和牌1次，包含役:混一色或役:清一色",
       "chs_t": "和牌1次，包含役：混一色或役：清一色",
       "jp": "混一色または清一色を含めて1回和了する",
-      "en": "Win a game with Half Flush or Full Flush",
+      "en": "Win 1 hand with Half Flush or Full Flush.",
       "kr": "혼일색 또는 청일색으로 화료하기 1회"
     }
   },
@@ -247,7 +247,7 @@
       "chs": "混一色或清一色和牌2次",
       "chs_t": "混一色或清一色和牌2次",
       "jp": "混一色または清一色を含めて2回あがる",
-      "en": "Yaku: Half Flush/Full Flush",
+      "en": "Win 2 hands with Half Flush or Full Flush.",
       "kr": "혼일색 또는 청일색으로 화료하기 2회"
     }
   },
@@ -264,7 +264,7 @@
       "chs": "清一色和牌1次",
       "chs_t": "清一色和牌1次",
       "jp": "清一色を含めて1回あがる",
-      "en": "Win 1 game with Full Flush",
+      "en": "Win 1 hand with Full Flush.",
       "kr": "청일색으로 화료하기 1회"
     }
   },
@@ -281,7 +281,7 @@
       "chs": "一杯口和牌1次",
       "chs_t": "一盃口和牌1次",
       "jp": "一盃口を含めて1回あがる",
-      "en": "Win 1 game with Pure Double Sequence",
+      "en": "Win 1 hand with Pure Double Sequence.",
       "kr": "이페코로 화료하기 1회"
     }
   },
@@ -298,7 +298,7 @@
       "chs": "一杯口和牌2次",
       "chs_t": "一盃口和牌2次",
       "jp": "一盃口を含めて2回あがる",
-      "en": "Win 2 games with Pure Double Sequence",
+      "en": "Win 2 hands with Pure Double Sequence.",
       "kr": "이페코로 화료하기 2회"
     }
   },
@@ -315,7 +315,7 @@
       "chs": "二杯口和牌1次",
       "chs_t": "二盃口和牌1次",
       "jp": "二盃口を含めて1回あがる",
-      "en": "Win 1 game with Twice Pure Double Sequence",
+      "en": "Win 1 hand with Twice Pure Double Sequence.",
       "kr": "량페코로 화료하기 1회"
     }
   },
@@ -333,7 +333,7 @@
       "chs": "混全带幺九或纯全带幺九和牌1次",
       "chs_t": "混全帶么九或純全帶么九和牌1次",
       "jp": "混全帯幺九または純全帯幺九を含めて1回あがる",
-      "en": "Win 1 game with Half Outside Hand or Fully Outside Hand",
+      "en": "Win 1 hand with Half Outside Hand or Fully Outside Hand.",
       "kr": "찬타 또는 준찬타로 화료하기 1회"
     }
   },
@@ -351,7 +351,7 @@
       "chs": "混全带幺九或纯全带幺九和牌2次",
       "chs_t": "混全帶么九或純全帶么九和牌2次",
       "jp": "混全帯幺九または純全帯幺九を含めて2回あがる",
-      "en": "Win 2 games with Half Outside Hand or Fully Outside Hand",
+      "en": "Win 2 hands with Half Outside Hand or Fully Outside Hand.",
       "kr": "찬타 또는 준찬타로 화료하기 2회"
     }
   },
@@ -368,7 +368,7 @@
       "chs": "中1次里宝牌",
       "chs_t": "中1次裡寶牌",
       "jp": "裏ドラ（数不問）を含めて1回あがる",
-      "en": "Draw 1 Ura Dora",
+      "en": "Score 1 Ura Dora.",
       "kr": "뒷도라로 화료하기 1회"
     }
   },
@@ -385,7 +385,7 @@
       "chs": "中2次里宝牌",
       "chs_t": "中2次裡寶牌",
       "jp": "裏ドラ（数不問）を含めて2回あがる",
-      "en": "Draw 2 Ura Dora",
+      "en": "Score 2 Ura Dora.",
       "kr": "뒷도라로 화료하기 2회"
     }
   },
@@ -402,7 +402,7 @@
       "chs": "中5次里宝牌",
       "chs_t": "中5次裡寶牌",
       "jp": "裏ドラ（数不問）を含めて5回あがる",
-      "en": "Draw 5 Ura Dora",
+      "en": "Score 5 Ura Dora.",
       "kr": "뒷도라로 화료하기 5회"
     }
   },
@@ -419,7 +419,7 @@
       "chs": "三色同顺和牌1次",
       "chs_t": "三色同順和牌1次",
       "jp": "三色同順を含めて1回あがる",
-      "en": "Win 1 game with Mixed Triple Sequence",
+      "en": "Win 1 hand with Mixed Triple Sequence.",
       "kr": "삼색동순으로 화료하기 1회"
     }
   },
@@ -436,7 +436,7 @@
       "chs": "三色同刻和牌1次",
       "chs_t": "三色同刻和牌1次",
       "jp": "三色同刻を含めて1回あがる",
-      "en": "Win 1 game with Triple Triplets",
+      "en": "Win 1 hand with Triple Triplets.",
       "kr": "삼색동각으로 화료하기 1회"
     }
   },
@@ -453,7 +453,7 @@
       "chs": "和牌1次，包含役:对对和",
       "chs_t": "和牌1次，包含役：對對和",
       "jp": "対々和を含めて1回和了する",
-      "en": "Win a game with All Triplets",
+      "en": "Win 1 hand with All Triplets.",
       "kr": "또이또이로 화료하기 1회"
     }
   },
@@ -472,7 +472,7 @@
       "chs": "立直加断幺加平和和牌1次",
       "chs_t": "立直加斷么加平和和牌1次",
       "jp": "立直、断幺九と平和を含めて1回あがる",
-      "en": "Win 1 game with Riichi + All Simples + Pinfu",
+      "en": "Win 1 hand with Riichi, All Simples, and Pinfu.",
       "kr": "리치, 탕야오와 핑후로 화료하기 1회"
     }
   },
@@ -490,7 +490,7 @@
       "chs": "纯全带幺九加三色同顺和牌1次",
       "chs_t": "純全帶么九加三色同順和牌1次",
       "jp": "三色同順と純全帯幺九を含めて1回あがる",
-      "en": "Win 1 game with Fully Outside Hand + Mixed Triple Sequence",
+      "en": "Win 1 hand with Fully Outside Hand and Mixed Triple Sequence.",
       "kr": "삼색동순과 준찬타로 화료하기 1회"
     }
   },
@@ -510,7 +510,7 @@
       "chs": "役牌:三元牌(白或发或中)和牌1次",
       "chs_t": "役牌：三元牌(白或發或中)和牌1次",
       "jp": "役牌:白・發・中のいずれかを含めて1回あがる",
-      "en": "Yaku: Dragon",
+      "en": "Win 1 hand with a triplet or quad of Dragons (White, Green, or Red).",
       "kr": "역패:백, 발, 중 중 하나로 화료하기 1회"
     }
   },
@@ -528,7 +528,7 @@
       "chs": "[役牌:自风牌]或[役牌:场风牌]和牌1次",
       "chs_t": "[役牌：自風牌]或[役牌：場風牌]和牌1次",
       "jp": "役牌:自風牌・場風牌のいずれかを含めて1回あがる",
-      "en": "Yaku: Seat/Prevalent Wind",
+      "en": "Win 1 hand with a triplet or quad of your Seat Wind or the Prevalent Wind.",
       "kr": "역패: 자풍패, 장풍패 중 하나로 화료하기 1회"
     }
   },
@@ -2273,7 +2273,7 @@
       "chs": "一发或里宝牌和牌1次",
       "chs_t": "一發或裡寶牌和牌1次",
       "jp": "一発・裏ドラのいずれかを含めて1回あがる",
-      "en": "Ura Dora or Yaku: Ippatsu",
+      "en": "Win 1 hand with Ippatsu or at least 1 Ura Dora.",
       "kr": "일발 또는 뒷도라로 화료하기 1회"
     }
   },
@@ -2291,7 +2291,7 @@
       "chs": "门前清自摸或者平和1次",
       "chs_t": "門前清自摸或者平和1次",
       "jp": "門前清自摸和・平和のいずれかを含めて1回あがる",
-      "en": "Fully Concealed Hand/Pinfu",
+      "en": "Win 1 hand with Fully Concealed Hand or Pinfu.",
       "kr": "멘젠쯔모 또는 핑후로 화료하기 1회"
     }
   },
@@ -2308,7 +2308,7 @@
       "chs": "和牌1次，包含役：断幺九",
       "chs_t": "和牌1次，包含役：斷么九",
       "jp": "断幺九を含めて1回あがる",
-      "en": "Yaku: All Simples",
+      "en": "Win 1 hand with All Simples.",
       "kr": "탕야오로 화료하기 1회"
     }
   },
@@ -2327,7 +2327,7 @@
       "chs": "和牌1次，包含：宝牌或红宝牌或里宝牌",
       "chs_t": "和牌1次，包含：寶牌或紅寶牌或裡寶牌",
       "jp": "ドラ・赤ドラ・裏ドラのいずれかを含めて1回あがる",
-      "en": "Win a game with Dora/Red Five/Ura Dora",
+      "en": "Win 1 hand with at least 1 Dora, Red Five, or Ura Dora.",
       "kr": "도라, 적도라, 뒷도라 중 하나로 화료하기 1회"
     }
   },
@@ -2344,7 +2344,7 @@
       "chs": "和牌1次,每次包含役:自风",
       "chs_t": "和牌1次，每次包含役：自風",
       "jp": "自風を含めて1回和了する",
-      "en": "Win a game with Seat Wind",
+      "en": "Win 1 hand with a triplet or quad of your Seat Wind.",
       "kr": "자풍패로 화료하기 1회"
     }
   },
@@ -2361,7 +2361,7 @@
       "chs": "和牌2次,每次包含役:平和",
       "chs_t": "和牌2次，每次包含役：平和",
       "jp": "平和を含めて2回和了する",
-      "en": "Win 2 games with Pinfu",
+      "en": "Win 2 hands with Pinfu.",
       "kr": "핑후로 화료하기 2회"
     }
   },
@@ -2380,7 +2380,7 @@
       "chs": "和牌10次,每次都包含宝牌",
       "chs_t": "和牌10次，每次都包含寶牌",
       "jp": "ドラを含む役で10回和了する",
-      "en": "Win 10 games with at least a Dora",
+      "en": "Win 10 hands, each with at least 1 Dora.",
       "kr": "도라로 화료하기 10회"
     }
   },
@@ -2397,7 +2397,7 @@
       "chs": "和牌2次,每次包含役:门前清自摸和",
       "chs_t": "和牌2次，每次包含役：門前清自摸和",
       "jp": "門前清自摸を含めて2回和了する",
-      "en": "Win 2 games with Fully Concealed Hand",
+      "en": "Win 2 hands with Fully Concealed Hand.",
       "kr": "멘젠쯔모로 화료하기 2회"
     }
   },
@@ -2414,7 +2414,7 @@
       "chs": "和牌2次,每次包含役牌:白",
       "chs_t": "和牌2次，每次包含役牌：白",
       "jp": "白を含めて2回和了する",
-      "en": "Win 2 games with Yakuhai: White",
+      "en": "Win 2 hands with a triplet or quad of White Dragons.",
       "kr": "역패:백으로 화료하기 2회"
     }
   },
@@ -2431,7 +2431,7 @@
       "chs": "和牌5次,每次包含红宝牌",
       "chs_t": "和牌5次，每次包含紅寶牌",
       "jp": "赤ドラを含めて5回和了する",
-      "en": "Win 5 games with at least a Red Five",
+      "en": "Win 5 hands, each with at least 1 Red Five.",
       "kr": "적도라로 화료하기 5회"
     }
   },
@@ -2462,7 +2462,7 @@
       "chs": "和牌10次,每次都包含一番的役",
       "chs_t": "和牌10次，每次都包含一番的役",
       "jp": "一飜の役を含めて10回和了する",
-      "en": "Win 10 games with a Yaku that values 1 Han",
+      "en": "Win 10 hands, each with at least one 1-Han yaku.",
       "kr": "1판 역으로 화료하기 10회"
     }
   },
@@ -2479,7 +2479,7 @@
       "chs": "和牌2次,每次包含役牌:发",
       "chs_t": "和牌2次，每次包含役牌：發",
       "jp": "発を含めて2回和了する",
-      "en": "Win 2 games with Yakuhai: Green",
+      "en": "Win 2 hands with a triplet or quad of Green Dragons.",
       "kr": "역패:발로 화료하기 2회"
     }
   },
@@ -2496,7 +2496,7 @@
       "chs": "和牌1次,包含役:一发",
       "chs_t": "和牌1次，包含役：一發",
       "jp": "一発を含めて1回和了する",
-      "en": "Win a game with Ippatsu",
+      "en": "Win 1 hand with Ippatsu.",
       "kr": "일발로 화료하기 1회"
     }
   },
@@ -2513,7 +2513,7 @@
       "chs": "和牌5次,每次包含里宝牌",
       "chs_t": "和牌5次，每次包含裡寶牌",
       "jp": "裏ドラを含めて5回和了する",
-      "en": "Win 5 games with at least a Ura Dora",
+      "en": "Win 5 hands, each with at least 1 Ura Dora.",
       "kr": "뒷도라로 화료하기 5회"
     }
   },
@@ -2536,7 +2536,7 @@
       "chs": "累计88局不放铳",
       "chs_t": "累計88局不放銃",
       "jp": "対戦で合計88局放銃しないで最後まで打つ",
-      "en": "Avoid dealing into others' in 88 games",
+      "en": "Complete a total of 88 hands without dealing in.",
       "kr": "방총하지 않고 대국 종료 88회"
     }
   },
@@ -2553,7 +2553,7 @@
       "chs": "和牌2次,每次包含役牌:中",
       "chs_t": "和牌2次，每次包含役牌：中",
       "jp": "中を含めて2回和了する",
-      "en": "Win 2 games with Yakuhai: Red",
+      "en": "Win 2 hands with a triplet or quad of Red Dragons.",
       "kr": "역패: 중으로 화료하기 2회"
     }
   },
@@ -2606,7 +2606,7 @@
       "chs": "和牌2次,每次都包含两番或以上的役",
       "chs_t": "和牌2次，每次都包含兩番或以上的役",
       "jp": "二飜または以上の役を含めて2回和了する",
-      "en": "Win 2 games with a Yaku that values 2 Han or above",
+      "en": "Win 2 hands, each with at least one yaku worth 2 Han or more.",
       "kr": "2판 또는 그 이상의 역으로 화료하기 2회"
     }
   },
@@ -2625,7 +2625,7 @@
       "chs": "荣和8次",
       "chs_t": "榮和8次",
       "jp": "対戦で合計8回ロン和了する",
-      "en": "Ron 8 times",
+      "en": "Win 8 hands by Ron.",
       "kr": "론으로 화료 8회"
     }
   },
@@ -2640,7 +2640,7 @@
       "chs": "杂货屋购物2次",
       "chs_t": "雜貨屋購物2次",
       "jp": "雑貨屋でアイテムを2回購入する",
-      "en": "Purchase 2 times from Misc Shop",
+      "en": "Make 2 purchases at the Misc Shop.",
       "kr": "잡화상에서 아이템 구매 2회"
     }
   },
@@ -2657,7 +2657,7 @@
       "chs": "和牌1次,包含役:七对子",
       "chs_t": "和牌1次，包含役：七對子",
       "jp": "七対子を含めて1回和了する",
-      "en": "Win a game with Seven Pairs",
+      "en": "Win 1 hand with Seven Pairs.",
       "kr": "치또이쯔로 화료하기 1회"
     }
   },
@@ -2674,7 +2674,7 @@
       "chs": "和牌1次,包含役:场风",
       "chs_t": "和牌1次，包含役：場風",
       "jp": "場風を含めて1回和了する",
-      "en": "Win a game with Prevalent Wind",
+      "en": "Win 1 hand with a triplet or quad of the Prevalent Wind.",
       "kr": "장풍패로 화료하기 1회"
     }
   },
@@ -2693,7 +2693,7 @@
       "chs": "和牌20次，每次包含宝牌",
       "chs_t": "和牌20次，每次包含寶牌",
       "jp": "ドラを含めて20回和了する",
-      "en": "Win 20 games with at least a Dora",
+      "en": "Win 20 hands, each with at least 1 Dora.",
       "kr": "도라로 화료하기 20회"
     }
   },
@@ -3599,7 +3599,7 @@
       "chs": "燕返",
       "chs_t": "燕返",
       "jp": "燕返し",
-      "en": "Tsubame-gaeshi",
+      "en": "Tsubame Gaeshi",
       "kr": "츠바메가에시"
     }
   },
@@ -3635,7 +3635,7 @@
       "chs": "十二落抬",
       "chs_t": "十二落抬",
       "jp": "十二落抬",
-      "en": "Shiiaruraotai",
+      "en": "Shiiaru Raotai",
       "kr": "십이낙태"
     }
   },
@@ -3707,7 +3707,7 @@
       "chs": "一筒摸月",
       "chs_t": "一筒摸月",
       "jp": "一筒摸月",
-      "en": "Iipinmoyue",
+      "en": "Iipin Mouyue",
       "kr": "일통모월"
     }
   },
@@ -3725,7 +3725,7 @@
       "chs": "九筒捞鱼",
       "chs_t": "九筒撈魚",
       "jp": "九筒撈魚",
-      "en": "Chuupinraoyui",
+      "en": "Chuupin Raoyui",
       "kr": "구통노어"
     }
   },
@@ -3857,7 +3857,7 @@
       "chs": "和牌6次,每次包含役:立直",
       "chs_t": "和牌6次，每次包含役：立直",
       "jp": "立直を含めて6回和了する",
-      "en": "Win 6 games with Riichi",
+      "en": "Win 6 hands with Riichi.",
       "kr": "리치로 화료하기 6회"
     }
   },
@@ -3876,7 +3876,7 @@
       "chs": "和牌10次，每次包含宝牌",
       "chs_t": "和牌10次，每次包含寶牌",
       "jp": "ドラを含めて10回和了する",
-      "en": "Win 10 games with at least a Dora",
+      "en": "Win 10 hands, each with at least 1 Dora.",
       "kr": "도라로 화료하기 10회"
     }
   },
@@ -3893,7 +3893,7 @@
       "chs": "和牌3次,每次包含役:门前清自摸和",
       "chs_t": "和牌3次，每次包含役：門前清自摸和",
       "jp": "門前清自摸を含めて3回和了する",
-      "en": "Win 3 games with Fully Concealed Hand",
+      "en": "Win 3 hands with Fully Concealed Hand.",
       "kr": "멘젠쯔모로 화료하기 3회"
     }
   },
@@ -3913,7 +3913,7 @@
       "chs": "和牌3次,每次包含役牌:三元牌(白或发或中)",
       "chs_t": "和牌3次,每次包含役牌：三元牌(白或發或中)",
       "jp": "役牌:白・發・中のいずれかを含めて3回あがる",
-      "en": "Win 3 games with Yaku: Dragon",
+      "en": "Win 3 hands with a triplet or quad of Dragons (White, Green, or Red).",
       "kr": "역패: 백, 발, 중 중 하나로 화료하기 3회"
     }
   },
@@ -3932,7 +3932,7 @@
       "chs": "在配牌明牌模式中获得第一名或第二名",
       "chs_t": "在配牌明牌模式中獲得第一名或第二名",
       "jp": "配牌公開モードで2位以上を獲得",
-      "en": "Get 1st or 2nd 1 time in Open Hand Match",
+      "en": "Finish an Open Hand Match in 1st or 2nd place.",
       "kr": "배패 공개 모드에서 2위 이상 달성"
     }
   },
@@ -3949,7 +3949,7 @@
       "chs": "和牌2次,每次包含里宝牌",
       "chs_t": "和牌2次，每次包含裡寶牌",
       "jp": "裏ドラを含めて2回和了する",
-      "en": "Win 2 games with at least a Ura Dora",
+      "en": "Win 2 hands, each with at least 1 Ura Dora.",
       "kr": "뒷도라로 화료하기 2회"
     }
   },
@@ -3969,7 +3969,7 @@
       "chs": "累计和牌33次",
       "chs_t": "累計和牌33次",
       "jp": "累計33回和了",
-      "en": "Win 33 games with Ron and Tsumo",
+      "en": "Win a total of 33 hands.",
       "kr": "누적 33회 화료하기"
     }
   },
@@ -3988,7 +3988,7 @@
       "chs": "荣和10次",
       "chs_t": "榮和10次",
       "jp": "対戦で合計10回ロン和了する",
-      "en": "Ron 10 times",
+      "en": "Win 10 hands by Ron.",
       "kr": "론으로 화료하기 10회"
     }
   },
@@ -4001,7 +4001,7 @@
       "chs": "奉纳礼物1次（仓库-礼物-礼品奉纳）",
       "chs_t": "奉納禮物1次（倉庫-禮物-禮品奉納）",
       "jp": "倉庫で贈り物を1回奉納する",
-      "en": "Donate 1 gift (Items - Gift)",
+      "en": "Donate 1 gift (Items - Gift - Donate).",
       "kr": "선물 봉납하기 1회"
     }
   },
@@ -4019,7 +4019,7 @@
       "chs": "和牌2次，包含[役牌:自风牌]或[役牌:场风牌]",
       "chs_t": "和牌2次，包含[役牌：自風牌]或[役牌：場風牌]",
       "jp": "役牌：自風牌・場風牌のいずれかを含めて2回和了する",
-      "en": "Win 2 games with Yaku: Seat/Prevalent Wind",
+      "en": "Win 2 hands with a triplet or quad of your Seat Wind or the Prevalent Wind.",
       "kr": "역패: 자풍패, 장풍패 중 하나로 화료하기 2회"
     }
   },
@@ -4042,7 +4042,7 @@
       "chs": "和牌1次，包含役：自风或场风或三元牌",
       "chs_t": "和牌1次，包含役：自風或場風或三元牌",
       "jp": "役牌：自風牌・場風牌・三元牌のいずれかを含めて1回和了する",
-      "en": "Win 1 game with Seat Wind, Prevalent Wind or Dragons",
+      "en": "Win 1 hand with a triplet or quad of your Seat Wind, the Prevalent Wind, or any Dragon.",
       "kr": "역패: 자풍패, 장풍패, 삼원패 중 하나로 화료하기 1회"
     }
   },
@@ -4061,7 +4061,7 @@
       "chs": "对局获得一次第一或者第二",
       "chs_t": "對局獲得一次第一或者第二",
       "jp": "対戦で2位以上を獲得",
-      "en": "Finish 1 match in 2nd or 1st place",
+      "en": "Finish a match in 1st or 2nd place.",
       "kr": "대국에서 2위 이상 달성"
     }
   },
@@ -4080,7 +4080,7 @@
       "chs": "和牌1次，包含一发或里宝牌或门前清自摸和",
       "chs_t": "和牌1次，包含一發或裡寶牌或門前清自摸和",
       "jp": "一発・裏ドラ・門前清自摸和のいずれかを含めて1回和了する",
-      "en": "Win 1 game with Ippatsu, Ura Dora or Fully Concealed Hand",
+      "en": "Win 1 hand with Ippatsu, at least 1 Ura Dora, or Fully Concealed Hand.",
       "kr": "일발, 뒷도라, 멘젠쯔모 중 하나로 화료하기 1회"
     }
   },
@@ -4133,7 +4133,7 @@
       "chs": "和牌1次，包含两番或以上的役",
       "chs_t": "和牌1次，包含兩番或以上的役",
       "jp": "二飜または以上の役を含めて1回和了する",
-      "en": "Win a game with 2 Han Yaku or above included",
+      "en": "Win 1 hand with at least one yaku worth 2 Han or more.",
       "kr": "2판 또는 그 이상의 역으로 화료하기 1회"
     }
   },
@@ -4151,7 +4151,7 @@
       "chs": "和牌1次，包含断幺九或平和",
       "chs_t": "和牌1次，包含斷么九或平和",
       "jp": "断幺九または平和を含めて1回和了する",
-      "en": "Win 1 game with All Simples or Pinfu",
+      "en": "Win 1 hand with All Simples or Pinfu.",
       "kr": "탕야오 또는 핑후로 화료하기 1회"
     }
   },
@@ -4182,7 +4182,7 @@
       "chs": "和牌2次，每次都包含一番的役",
       "chs_t": "和牌2次，每次都包含一番的役",
       "jp": "一飜の役を含めて2回和了する",
-      "en": "Win 2 games with 1 Han Yaku included",
+      "en": "Win 2 hands, each with at least one 1-Han yaku.",
       "kr": "1판 역으로 화료하기 2회"
     }
   },
@@ -4213,7 +4213,7 @@
       "chs": "和牌8次，每次都包含一番的役",
       "chs_t": "和牌8次，每次都包含一番的役",
       "jp": "一飜の役を含めて8回和了する",
-      "en": "Win 8 games with 1 Han Yaku included",
+      "en": "Win 8 hands, each with at least one 1-Han yaku.",
       "kr": "1판 역으로 화료하기 8회"
     }
   },
@@ -4232,7 +4232,7 @@
       "chs": "在龙之目玉模式中获得第一名或第二名",
       "chs_t": "在龍之目玉模式中獲得第一名或第二名",
       "jp": "龍の割目モードで2位以上を獲得",
-      "en": "Get 1st or 2nd 1 time in Chaotic Wall Break",
+      "en": "Finish a Chaotic Wall Break match in 1st or 2nd place.",
       "kr": "용의 균열 모드에서 2위 이상 달성"
     }
   },
@@ -4252,7 +4252,7 @@
       "chs": "和牌2次,每次包含役牌:三元牌(白或发或中)",
       "chs_t": "和牌2次，每次包含役牌：三元牌(白或發或中)",
       "jp": "役牌：白・發・中のいずれかを含めて2回和了する",
-      "en": "Win 2 games with Yaku: Dragon",
+      "en": "Win 2 hands with a triplet or quad of White, Green, or Red Dragons.",
       "kr": "역패: 백, 발, 중 중 하나로 화료하기 2회"
     }
   },
@@ -4272,7 +4272,7 @@
       "chs": "累计和牌28次",
       "chs_t": "累積和牌28次",
       "jp": "累計28回和了",
-      "en": "Win 28 games with Ron and Tsumo",
+      "en": "Win a total of 28 hands.",
       "kr": "누적 28회 화료하기"
     }
   },
@@ -4290,7 +4290,7 @@
       "chs": "和牌1次,包含役:七对子或役:对对和",
       "chs_t": "和牌1次，包含役：七對子或役:對對和",
       "jp": "七対子、対々和のいずれかを含めて1回和了する",
-      "en": "Win 1 game with Seven Pairs or All Triplets",
+      "en": "Win 1 hand with Seven Pairs or All Triplets.",
       "kr": "치또이쯔 또는 또이또이로 화료하기 1회"
     }
   },
@@ -4307,7 +4307,7 @@
       "chs": "和牌3次,每次包含役:断幺九",
       "chs_t": "和牌3次，每次包含役:斷么九",
       "jp": "断幺九を含めて3回和了する",
-      "en": "Win 3 games with All Simples",
+      "en": "Win 3 hands with All Simples.",
       "kr": "탕야오로 화료하기 3회"
     }
   },
@@ -4324,7 +4324,7 @@
       "chs": "和牌3次,每次包含红宝牌",
       "chs_t": "和牌3次，每次包含紅寶牌",
       "jp": "赤ドラを含めて3回和了する",
-      "en": "Win 3 games with at least a Red Five",
+      "en": "Win 3 hands, each with at least 1 Red Five.",
       "kr": "적도라로 화료하기 3회"
     }
   },
@@ -4355,7 +4355,7 @@
       "chs": "和牌3次,每次都包含一番的役",
       "chs_t": "和牌3次，每次都包含一番的役",
       "jp": "一飜の役を含めて3回和了する",
-      "en": "Win 3 games with 1 Han Yaku included",
+      "en": "Win 3 hands, each with at least one 1-Han yaku.",
       "kr": "1판 역으로 화료하기 3회"
     }
   },
@@ -4372,7 +4372,7 @@
       "chs": "和牌1次,包含役:平和",
       "chs_t": "和牌1次，包含役：平和",
       "jp": "平和を含めて1回和了する",
-      "en": "Win 1 game with Pinfu",
+      "en": "Win 1 hand with Pinfu.",
       "kr": "핑후로 화료하기 1회"
     }
   },
@@ -4389,7 +4389,7 @@
       "chs": "和牌2次,每次包含红宝牌",
       "chs_t": "和牌2次，每次包含紅寶牌",
       "jp": "赤ドラを含めて2回和了する",
-      "en": "Win 2 games with at least a Red Five",
+      "en": "Win 2 hands, each with at least 1 Red Five.",
       "kr": "적도라로 화료하기 2회"
     }
   },
@@ -4406,7 +4406,7 @@
       "chs": "和牌2次,每次包含役:断幺九",
       "chs_t": "和牌2次，每次包含役:斷么九",
       "jp": "断幺九を含めて2回和了する",
-      "en": "Win 2 games with All Simples",
+      "en": "Win 2 hands with All Simples.",
       "kr": "탕야오로 화료하기 2회"
     }
   },
@@ -4425,7 +4425,7 @@
       "chs": "荣和4次",
       "chs_t": "榮和4次",
       "jp": "対戦で合計4回ロン和了する",
-      "en": "Ron 4 times",
+      "en": "Win 4 hands by Ron.",
       "kr": "론으로 화료하기 4회"
     }
   },
@@ -4449,7 +4449,7 @@
       "chs": "和牌3次,每次包含役:立直",
       "chs_t": "和牌3次，每次包含役：立直",
       "jp": "立直を含めて3回和了する",
-      "en": "Win 3 games with Riichi",
+      "en": "Win 3 hands with Riichi.",
       "kr": "리치로 화료하기 3회"
     }
   },
@@ -4467,7 +4467,7 @@
       "chs": "和牌1次,包含[役牌:自风牌]或[役牌:场风牌]",
       "chs_t": "和牌1次，包含[役牌：自風牌]或[役牌：場風牌]",
       "jp": "役牌：自風牌・場風牌のいずれかを含めて1回和了する",
-      "en": "Win 1 game with Yaku: Seat/Prevalent Wind",
+      "en": "Win 1 hand with a triplet or quad of your Seat Wind or the Prevalent Wind.",
       "kr": "역패: 자풍패, 장풍패 중 하나로 화료하기 1회"
     }
   },
@@ -4484,7 +4484,7 @@
       "chs": "和牌1次,包含里宝牌",
       "chs_t": "和牌1次，包含裡寶牌",
       "jp": "裏ドラを含めて1回和了する",
-      "en": "Win 1 game with at least a Ura Dora",
+      "en": "Win 1 hand with at least 1 Ura Dora.",
       "kr": "뒷도라로 화료하기 1회"
     }
   },
@@ -4537,7 +4537,7 @@
       "chs": "和牌1次,包含两番或以上的役",
       "chs_t": "和牌1次，包含兩番或以上的役",
       "jp": "二飜または以上の役を含めて1回和了する",
-      "en": "Win 1 game with a Yaku that values 2 Han or above",
+      "en": "Win 1 hand with at least one yaku worth 2 Han or more.",
       "kr": "2판 또는 그 이상의 역으로 화료하기 1회"
     }
   },
@@ -4554,7 +4554,7 @@
       "chs": "和牌1次,包含役:门前清自摸和",
       "chs_t": "和牌1次，包含役：門前清自摸和",
       "jp": "門前清自摸を含めて1回和了する",
-      "en": "Win 1 game with Fully Concealed Hand",
+      "en": "Win 1 hand with Fully Concealed Hand.",
       "kr": "멘젠쯔모로 화료하기 1회"
     }
   },
@@ -4573,7 +4573,7 @@
       "chs": "和牌4次,每次都包含宝牌",
       "chs_t": "和牌4次，每次都包含寶牌",
       "jp": "ドラを含む役で4回和了する",
-      "en": "Win 4 games with at least a Dora",
+      "en": "Win 4 hands, each with at least 1 Dora.",
       "kr": "도라로 화료하기 4회"
     }
   },
@@ -4593,7 +4593,7 @@
       "chs": "累计和牌8次",
       "chs_t": "累計和牌8次",
       "jp": "累計8回和了",
-      "en": "Win 8 games with Ron and Tsumo",
+      "en": "Win a total of 8 hands.",
       "kr": "누적 8회 화료하기"
     }
   },
@@ -4613,7 +4613,7 @@
       "chs": "和牌1次,包含役牌:三元牌(白或发或中)",
       "chs_t": "和牌1次，包含役牌：三元牌(白或發或中)",
       "jp": "役牌：白・發・中のいずれかを含めて1回和了する",
-      "en": "Win 1 game with Yaku: Dragon",
+      "en": "Win 1 hand with a triplet or quad of White, Green, or Red Dragons.",
       "kr": "역패: 백, 발, 중 중 하나로 화료하기 1회"
     }
   },
@@ -4636,7 +4636,7 @@
       "chs": "累计8局不放铳",
       "chs_t": "累計8局不放銃",
       "jp": "対戦で合計8局放銃しないで最後まで打つ",
-      "en": "Avoid dealing into others' in 8 games",
+      "en": "Complete a total of 8 hands without dealing in.",
       "kr": "방총하지 않고 대국 종료 8회"
     }
   },
@@ -5457,7 +5457,7 @@
       "chs": "完成1局对局",
       "chs_t": "完成1局對局",
       "jp": "1局対戦します",
-      "en": "Play 1 match",
+      "en": "Play 1 match.",
       "kr": "대국 1회"
     }
   },
@@ -5475,7 +5475,7 @@
       "chs": "完成2局对局",
       "chs_t": "完成2局對局",
       "jp": "2局対戦します",
-      "en": "Play 2 matches",
+      "en": "Play 2 matches.",
       "kr": "대국 2회"
     }
   },
@@ -5493,7 +5493,7 @@
       "chs": "完成3局对局",
       "chs_t": "完成3局對局",
       "jp": "3局対戦します",
-      "en": "Play 3 matches",
+      "en": "Play 3 matches.",
       "kr": "대국 3회"
     }
   },
@@ -5511,7 +5511,7 @@
       "chs": "完成4局对局",
       "chs_t": "完成4局對局",
       "jp": "4局対戦します",
-      "en": "Play 4 matches",
+      "en": "Play 4 matches.",
       "kr": "대국 4회"
     }
   },
@@ -5529,7 +5529,7 @@
       "chs": "完成5局对局",
       "chs_t": "完成5局對局",
       "jp": "5局対戦します",
-      "en": "Play 5 matches",
+      "en": "Play 5 matches.",
       "kr": "대국 5회"
     }
   },
@@ -5548,7 +5548,7 @@
       "chs": "获得前三名1次",
       "chs_t": "獲得前三名1次",
       "jp": "最終順位三位以上を1回達成します",
-      "en": "Achieve top 3 places 1 time",
+      "en": "Finish in the top 3 in 1 match.",
       "kr": "최종 순위 3위 이상 달성 1회"
     }
   },
@@ -5567,7 +5567,7 @@
       "chs": "获得前三名2次",
       "chs_t": "獲得前三名2次",
       "jp": "最終順位三位以上を2回達成します",
-      "en": "Achieve top 3 places 2 times",
+      "en": "Finish in the top 3 in 2 matches.",
       "kr": "최종 순위 3위 이상 달성 2회"
     }
   },
@@ -5586,7 +5586,7 @@
       "chs": "获得前三名3次",
       "chs_t": "獲得前三名3次",
       "jp": "最終順位三位以上を3回達成します",
-      "en": "Achieve top 3 places 3 times",
+      "en": "Finish in the top 3 in 3 matches.",
       "kr": "최종 순위 3위 이상 달성 3회"
     }
   },
@@ -5605,7 +5605,7 @@
       "chs": "获得前三名4次",
       "chs_t": "獲得前三名4次",
       "jp": "最終順位三位以上を4回達成します",
-      "en": "Achieve top 3 places 4 times",
+      "en": "Finish in the top 3 in 4 matches.",
       "kr": "최종 순위 3위 이상 달성 4회"
     }
   },
@@ -5624,7 +5624,7 @@
       "chs": "获得前三名5次",
       "chs_t": "獲得前三名5次",
       "jp": "最終順位三位以上を5回達成します",
-      "en": "Achieve top 3 places 5 times",
+      "en": "Finish in the top 3 in 5 matches.",
       "kr": "최종 순위 3위 이상 달성 5회"
     }
   },
@@ -5643,7 +5643,7 @@
       "chs": "获得前二名1次",
       "chs_t": "獲得前二名1次",
       "jp": "最終順位二位以上を1回達成します",
-      "en": "Achieve top 2 places 1 time",
+      "en": "Finish in the top 2 in 1 match.",
       "kr": "최종 순위 2위 이상 달성 1회"
     }
   },
@@ -5662,7 +5662,7 @@
       "chs": "获得前二名2次",
       "chs_t": "獲得前二名2次",
       "jp": "最終順位二位以上を2回達成します",
-      "en": "Achieve top 2 places 2 times",
+      "en": "Finish in the top 2 in 2 matches.",
       "kr": "최종 순위 2위 이상 달성 2회"
     }
   },
@@ -5681,7 +5681,7 @@
       "chs": "获得前二名3次",
       "chs_t": "獲得前二名3次",
       "jp": "最終順位二位以上を3回達成します",
-      "en": "Achieve top 2 places 3 times",
+      "en": "Finish in the top 2 in 3 matches.",
       "kr": "최종 순위 2위 이상 달성 3회"
     }
   },
@@ -5700,7 +5700,7 @@
       "chs": "获得前二名4次",
       "chs_t": "獲得前二名4次",
       "jp": "最終順位二位以上を4回達成します",
-      "en": "Achieve top 2 places 4 times",
+      "en": "Finish in the top 2 in 4 matches.",
       "kr": "최종 순위 2위 이상 달성 4회"
     }
   },
@@ -5719,7 +5719,7 @@
       "chs": "获得前二名5次",
       "chs_t": "獲得前二名5次",
       "jp": "最終順位二位以上を5回達成します",
-      "en": "Achieve top 2 places 5 times",
+      "en": "Finish in the top 2 in 5 matches.",
       "kr": "최종 순위 2위 이상 달성 5회"
     }
   },
@@ -5738,7 +5738,7 @@
       "chs": "获得第一名1次",
       "chs_t": "獲得第一名1次",
       "jp": "最終順位一位以上を1回達成します",
-      "en": "Achieve 1st place 1 time",
+      "en": "Finish 1st in 1 match.",
       "kr": "최종 순위 1위 달성 1회"
     }
   },
@@ -5757,7 +5757,7 @@
       "chs": "获得第一名2次",
       "chs_t": "獲得第一名2次",
       "jp": "最終順位一位以上を2回達成します",
-      "en": "Achieve 1st place 2 times",
+      "en": "Finish 1st in 2 matches.",
       "kr": "최종 순위 1위 달성 2회"
     }
   },
@@ -5776,7 +5776,7 @@
       "chs": "获得第一名3次",
       "chs_t": "獲得第一名3次",
       "jp": "最終順位一位以上を3回達成します",
-      "en": "Achieve 1st place 3 times",
+      "en": "Finish 1st in 3 matches.",
       "kr": "최종 순위 1위 달성 3회"
     }
   },
@@ -5795,7 +5795,7 @@
       "chs": "终局时25000点以上1次",
       "chs_t": "終局時25000點以上1次",
       "jp": "最終得点25000点以上を1回達成します",
-      "en": "Complete a game with at least 25000 points 1 time",
+      "en": "Finish 1 match with at least 25,000 points.",
       "kr": "최종 점수 25000점 이상 1회 달성"
     }
   },
@@ -5814,7 +5814,7 @@
       "chs": "终局时25000点以上2次",
       "chs_t": "終局時25000點以上2次",
       "jp": "最終得点25000点以上を2回達成します",
-      "en": "Complete a game with at least 25000 points 2 times",
+      "en": "Finish 2 matches with at least 25,000 points.",
       "kr": "최종 점수 25000점 이상 2회 달성"
     }
   },
@@ -5833,7 +5833,7 @@
       "chs": "终局时25000点以上3次",
       "chs_t": "終局時25000點以上3次",
       "jp": "最終得点25000点以上を3回達成します",
-      "en": "Complete a game with at least 25000 points 3 times",
+      "en": "Finish 3 matches with at least 25,000 points.",
       "kr": "최종 점수 25000점 이상 3회 달성"
     }
   },
@@ -5852,7 +5852,7 @@
       "chs": "终局时25000点以上4次",
       "chs_t": "終局時25000點以上4次",
       "jp": "最終得点25000点以上を4回達成します",
-      "en": "Complete a game with at least 25000 points 4 times",
+      "en": "Finish 4 matches with at least 25,000 points.",
       "kr": "최종 점수 25000점 이상 4회 달성"
     }
   },
@@ -5871,7 +5871,7 @@
       "chs": "终局时25000点以上5次",
       "chs_t": "終局時25000點以上5次",
       "jp": "最終得点25000点以上を5回達成します",
-      "en": "Complete a game with at least 25000 points 5 times",
+      "en": "Finish 5 matches with at least 25,000 points.",
       "kr": "최종 점수 25000점 이상 5회 달성"
     }
   },
@@ -5890,7 +5890,7 @@
       "chs": "终局时30000点以上1次",
       "chs_t": "終局時30000點以上1次",
       "jp": "最終得点30000点以上を1回達成します",
-      "en": "Complete a game with at least 30000 points 1 time",
+      "en": "Finish 1 match with at least 30,000 points.",
       "kr": "최종 점수 30000점 이상 1회 달성"
     }
   },
@@ -5909,7 +5909,7 @@
       "chs": "终局时30000点以上2次",
       "chs_t": "終局時30000點以上2次",
       "jp": "最終得点30000点以上を2回達成します",
-      "en": "Complete a game with at least 30000 points 2 times",
+      "en": "Finish 2 matches with at least 30,000 points.",
       "kr": "최종 점수 30000점 이상 2회 달성"
     }
   },
@@ -5928,7 +5928,7 @@
       "chs": "终局时30000点以上3次",
       "chs_t": "終局時30000點以上3次",
       "jp": "最終得点30000点以上を3回達成します",
-      "en": "Complete a game with at least 30000 points 3 times",
+      "en": "Finish 3 matches with at least 30,000 points.",
       "kr": "최종 점수 30000점 이상 3회 달성"
     }
   },
@@ -5947,7 +5947,7 @@
       "chs": "终局时30000点以上4次",
       "chs_t": "終局時30000點以上4次",
       "jp": "最終得点30000点以上を4回達成します",
-      "en": "Complete a game with at least 30000 points 4 times",
+      "en": "Finish 4 matches with at least 30,000 points.",
       "kr": "최종 점수 30000점 이상 4회 달성"
     }
   },
@@ -5966,7 +5966,7 @@
       "chs": "终局时30000点以上5次",
       "chs_t": "終局時30000點以上5次",
       "jp": "最終得点30000点以上を5回達成します",
-      "en": "Complete a game with at least 30000 points 5 times",
+      "en": "Finish 5 matches with at least 30,000 points.",
       "kr": "최종 점수 30000점 이상 5회 달성"
     }
   },
@@ -5985,7 +5985,7 @@
       "chs": "终局时35000点以上1次",
       "chs_t": "終局時35000點以上1次",
       "jp": "最終得点35000点以上を1回達成します",
-      "en": "Complete a game with at least 35000 points 1 time",
+      "en": "Finish 1 match with at least 35,000 points.",
       "kr": "최종 점수 35000점 이상 1회 달성"
     }
   },
@@ -6004,7 +6004,7 @@
       "chs": "终局时35000点以上2次",
       "chs_t": "終局時35000點以上2次",
       "jp": "最終得点35000点以上を2回達成します",
-      "en": "Complete a game with at least 35000 points 2 times",
+      "en": "Finish 2 matches with at least 35,000 points.",
       "kr": "최종 점수 35000점 이상 2회 달성"
     }
   },
@@ -6023,7 +6023,7 @@
       "chs": "终局时35000点以上3次",
       "chs_t": "終局時35000點以上3次",
       "jp": "最終得点35000点以上を3回達成します",
-      "en": "Complete a game with at least 35000 points 3 times",
+      "en": "Finish 3 matches with at least 35,000 points.",
       "kr": "최종 점수 35000점 이상 3회 달성"
     }
   },
@@ -6042,7 +6042,7 @@
       "chs": "终局时40000点以上1次",
       "chs_t": "終局時40000點以上1次",
       "jp": "最終得点40000点以上を1回達成します",
-      "en": "Complete a game with at least 40000 points 1 time",
+      "en": "Finish 1 match with at least 40,000 points.",
       "kr": "최종 점수 40000점 이상 1회 달성"
     }
   },
@@ -6061,7 +6061,7 @@
       "chs": "终局时40000点以上2次",
       "chs_t": "終局時40000點以上2次",
       "jp": "最終得点40000点以上を2回達成します",
-      "en": "Complete a game with at least 40000 points 2 times",
+      "en": "Finish 2 matches with at least 40,000 points.",
       "kr": "최종 점수 40000점 이상 2회 달성"
     }
   },
@@ -6080,7 +6080,7 @@
       "chs": "终局时50000点以上1次",
       "chs_t": "終局時50000點以上1次",
       "jp": "最終得点50000点以上を1回達成します",
-      "en": "Complete a game with at least 50000 points 1 time",
+      "en": "Finish 1 match with at least 50,000 points.",
       "kr": "최종 점수 50000점 이상 1회 달성"
     }
   },
@@ -6098,7 +6098,7 @@
       "chs": "整局不放铳1次",
       "chs_t": "整局不放銃1次",
       "jp": "放銃しないで対局終了を1回達成します",
-      "en": "Complete a game without Deal-in 1 time",
+      "en": "Complete 1 match without dealing in.",
       "kr": "방총하지 않고 대국 종료 1회"
     }
   },
@@ -6116,7 +6116,7 @@
       "chs": "整局不放铳2次",
       "chs_t": "整局不放銃2次",
       "jp": "放銃しないで対局終了を2回達成します",
-      "en": "Complete a game without Deal-in 2 times",
+      "en": "Complete 2 matches without dealing in.",
       "kr": "방총하지 않고 대국 종료 2회"
     }
   },
@@ -6134,7 +6134,7 @@
       "chs": "整局不放铳3次",
       "chs_t": "整局不放銃3次",
       "jp": "放銃しないで対局終了を3回達成します",
-      "en": "Complete a game without Deal-in 3 times",
+      "en": "Complete 3 matches without dealing in.",
       "kr": "방총하지 않고 대국 종료 3회"
     }
   },
@@ -6350,7 +6350,7 @@
       "chs": "总计和牌1次",
       "chs_t": "總計和牌1次",
       "jp": "和了回数1回以上を達成します",
-      "en": "Win 1 time in total",
+      "en": "Win 1 hand in total.",
       "kr": "화료 횟수 1회 이상 달성"
     }
   },
@@ -6368,7 +6368,7 @@
       "chs": "总计和牌2次",
       "chs_t": "總計和牌2次",
       "jp": "和了回数2回以上を達成します",
-      "en": "Win 2 times in total",
+      "en": "Win 2 hands in total.",
       "kr": "화료 횟수 2회 이상 달성"
     }
   },
@@ -6386,7 +6386,7 @@
       "chs": "总计和牌3次",
       "chs_t": "總計和牌3次",
       "jp": "和了回数3回以上を達成します",
-      "en": "Win 3 times in total",
+      "en": "Win 3 hands in total.",
       "kr": "화료 횟수 3회 이상 달성"
     }
   },
@@ -6404,7 +6404,7 @@
       "chs": "总计和牌4次",
       "chs_t": "總計和牌4次",
       "jp": "和了回数4回以上を達成します",
-      "en": "Win 4 times in total",
+      "en": "Win 4 hands in total.",
       "kr": "화료 횟수 4회 이상 달성"
     }
   },
@@ -6422,7 +6422,7 @@
       "chs": "总计和牌5次",
       "chs_t": "總計和牌5次",
       "jp": "和了回数5回以上を達成します",
-      "en": "Win 5 times in total",
+      "en": "Win 5 hands in total.",
       "kr": "화료 횟수 5회 이상 달성"
     }
   },
@@ -6440,7 +6440,7 @@
       "chs": "总计和牌6次",
       "chs_t": "總計和牌6次",
       "jp": "和了回数6回以上を達成します",
-      "en": "Win 6 times in total",
+      "en": "Win 6 hands in total.",
       "kr": "화료 횟수 6회 이상 달성"
     }
   },
@@ -6458,7 +6458,7 @@
       "chs": "总计和牌7次",
       "chs_t": "總計和牌7次",
       "jp": "和了回数7回以上を達成します",
-      "en": "Win 7 times in total",
+      "en": "Win 7 hands in total.",
       "kr": "화료 횟수 7회 이상 달성"
     }
   },
@@ -6476,7 +6476,7 @@
       "chs": "总计和牌8次",
       "chs_t": "總計和牌8次",
       "jp": "和了回数8回以上を達成します",
-      "en": "Win 8 times in total",
+      "en": "Win 8 hands in total.",
       "kr": "화료 횟수 8회 이상 달성"
     }
   },
@@ -6494,7 +6494,7 @@
       "chs": "总计和牌9次",
       "chs_t": "總計和牌9次",
       "jp": "和了回数9回以上を達成します",
-      "en": "Win 9 times in total",
+      "en": "Win 9 hands in total.",
       "kr": "화료 횟수 9회 이상 달성"
     }
   },
@@ -6512,7 +6512,7 @@
       "chs": "总计和牌10次",
       "chs_t": "總計和牌10次",
       "jp": "和了回数10回以上を達成します",
-      "en": "Win 10 times in total",
+      "en": "Win 10 hands in total.",
       "kr": "화료 횟수 10회 이상 달성"
     }
   },
@@ -6534,7 +6534,7 @@
       "chs": "总计使用宝牌1个以上",
       "chs_t": "總計使用寶牌1個以上",
       "jp": "ドラの和了回数1回以上を達成します",
-      "en": "Winning with at least 1 Dora in total",
+      "en": "Accumulate at least 1 Dora across winning hands.",
       "kr": "도라 화료 횟수 1회 이상 달성"
     }
   },
@@ -6556,7 +6556,7 @@
       "chs": "总计使用宝牌2个以上",
       "chs_t": "總計使用寶牌2個以上",
       "jp": "ドラの和了回数2回以上を達成します",
-      "en": "Winning with at least 2 Dora in total",
+      "en": "Accumulate at least 2 Dora across winning hands.",
       "kr": "도라 화료 횟수 2회 이상 달성"
     }
   },
@@ -6578,7 +6578,7 @@
       "chs": "总计使用宝牌3个以上",
       "chs_t": "總計使用寶牌3個以上",
       "jp": "ドラの和了回数3回以上を達成します",
-      "en": "Winning with at least 3 Dora in total",
+      "en": "Accumulate at least 3 Dora across winning hands.",
       "kr": "도라 화료 횟수 3회 이상 달성"
     }
   },
@@ -6600,7 +6600,7 @@
       "chs": "总计使用宝牌4个以上",
       "chs_t": "總計使用寶牌4個以上",
       "jp": "ドラの和了回数4回以上を達成します",
-      "en": "Winning with at least 4 Dora in total",
+      "en": "Accumulate at least 4 Dora across winning hands.",
       "kr": "도라 화료 횟수 4회 이상 달성"
     }
   },
@@ -6622,7 +6622,7 @@
       "chs": "总计使用宝牌5个以上",
       "chs_t": "總計使用寶牌5個以上",
       "jp": "ドラの和了回数5回以上を達成します",
-      "en": "Winning with at least 5 Dora in total",
+      "en": "Accumulate at least 5 Dora across winning hands.",
       "kr": "도라 화료 횟수 5회 이상 달성"
     }
   },
@@ -6644,7 +6644,7 @@
       "chs": "总计使用宝牌6个以上",
       "chs_t": "總計使用寶牌6個以上",
       "jp": "ドラの和了回数6回以上を達成します",
-      "en": "Winning with at least 6 Dora in total",
+      "en": "Accumulate at least 6 Dora across winning hands.",
       "kr": "도라 화료 횟수 6회 이상 달성"
     }
   },
@@ -6666,7 +6666,7 @@
       "chs": "总计使用宝牌7个以上",
       "chs_t": "總計使用寶牌7個以上",
       "jp": "ドラの和了回数7回以上を達成します",
-      "en": "Winning with at least 7 Dora in total",
+      "en": "Accumulate at least 7 Dora across winning hands.",
       "kr": "도라 화료 횟수 7회 이상 달성"
     }
   },
@@ -6688,7 +6688,7 @@
       "chs": "总计使用宝牌8个以上",
       "chs_t": "總計使用寶牌8個以上",
       "jp": "ドラの和了回数8回以上を達成します",
-      "en": "Winning with at least 8 Dora in total",
+      "en": "Accumulate at least 8 Dora across winning hands.",
       "kr": "도라 화료 횟수 8회 이상 달성"
     }
   },
@@ -6710,7 +6710,7 @@
       "chs": "总计使用宝牌9个以上",
       "chs_t": "總計使用寶牌9個以上",
       "jp": "ドラの和了回数9回以上を達成します",
-      "en": "Winning with at least 9 Dora in total",
+      "en": "Accumulate at least 9 Dora across winning hands.",
       "kr": "도라 화료 횟수 9회 이상 달성"
     }
   },
@@ -6732,7 +6732,7 @@
       "chs": "总计使用宝牌10个以上",
       "chs_t": "總計使用寶牌10個以上",
       "jp": "ドラの和了回数10回以上を達成します",
-      "en": "Winning with at least 10 Dora in total",
+      "en": "Accumulate at least 10 Dora across winning hands.",
       "kr": "도라 화료 횟수 10회 이상 달성"
     }
   },
@@ -6756,7 +6756,7 @@
       "chs": "和牌满贯以上1次",
       "chs_t": "和牌滿貫以上1次",
       "jp": "満貫以上を1回以上を達成します",
-      "en": "Win with Mangan or above once",
+      "en": "Win 1 hand worth Mangan or higher.",
       "kr": "만관 이상 1회 달성"
     }
   },
@@ -6780,7 +6780,7 @@
       "chs": "和牌跳满以上1次",
       "chs_t": "和牌跳滿以上1次",
       "jp": "跳満以上を1回以上を達成します",
-      "en": "Win with Haneman or above once",
+      "en": "Win 1 hand worth Haneman or higher.",
       "kr": "하네만 이상 1회 달성"
     }
   },
@@ -6804,7 +6804,7 @@
       "chs": "和牌倍满以上1次",
       "chs_t": "和牌倍滿以上1次",
       "jp": "倍満以上を1回以上を達成します",
-      "en": "Win with Baiman or above once",
+      "en": "Win 1 hand worth Baiman or higher.",
       "kr": "배만 이상 1회 달성"
     }
   },
@@ -6826,7 +6826,7 @@
       "chs": "击飞其他玩家1次",
       "chs_t": "擊飛其他玩家1次",
       "jp": "対局相手をぶっ飛ばすこと1回以上を達成します",
-      "en": "Make other player negative points once",
+      "en": "Reduce another player's score below 0 once.",
       "kr": "상대 토비 1회 이상 달성"
     }
   },
@@ -6845,7 +6845,7 @@
       "chs": "终局时10000点以上1次",
       "chs_t": "終局時10000點以上1次",
       "jp": "最終得点10000点以上を1回達成します",
-      "en": "Complete a game with at least 10000 points 1 time",
+      "en": "Finish 1 match with at least 10,000 points.",
       "kr": "최종 점수 10000점 이상 1회 달성"
     }
   },
@@ -6864,7 +6864,7 @@
       "chs": "终局时10000点以上2次",
       "chs_t": "終局時10000點以上2次",
       "jp": "最終得点10000点以上を2回達成します",
-      "en": "Complete a game with at least 10000 points 2 times",
+      "en": "Finish 2 matches with at least 10,000 points.",
       "kr": "최종 점수 10000점 이상 2회 달성"
     }
   },
@@ -6883,7 +6883,7 @@
       "chs": "终局时10000点以上3次",
       "chs_t": "終局時10000點以上3次",
       "jp": "最終得点10000点以上を3回達成します",
-      "en": "Complete a game with at least 10000 points 3 times",
+      "en": "Finish 3 matches with at least 10,000 points.",
       "kr": "최종 점수 10000점 이상 3회 달성"
     }
   },
@@ -6902,7 +6902,7 @@
       "chs": "终局时10000点以上4次",
       "chs_t": "終局時10000點以上4次",
       "jp": "最終得点10000点以上を4回達成します",
-      "en": "Complete a game with at least 10000 points 4 times",
+      "en": "Finish 4 matches with at least 10,000 points.",
       "kr": "최종 점수 10000점 이상 4회 달성"
     }
   },
@@ -6921,7 +6921,7 @@
       "chs": "终局时10000点以上5次",
       "chs_t": "終局時10000點以上5次",
       "jp": "最終得点10000点以上を5回達成します",
-      "en": "Complete a game with at least 10000 points 5 times",
+      "en": "Finish 5 matches with at least 10,000 points.",
       "kr": "최종 점수 10000점 이상 5회 달성"
     }
   },
@@ -6940,7 +6940,7 @@
       "chs": "终局时15000点以上1次",
       "chs_t": "終局時15000點以上1次",
       "jp": "最終得点15000点以上を1回達成します",
-      "en": "Complete a game with at least 15000 points 1 time",
+      "en": "Finish 1 match with at least 15,000 points.",
       "kr": "최종 점수 15000점 이상 1회 달성"
     }
   },
@@ -6959,7 +6959,7 @@
       "chs": "终局时15000点以上2次",
       "chs_t": "終局時15000點以上2次",
       "jp": "最終得点15000点以上を2回達成します",
-      "en": "Complete a game with at least 15000 points 2 times",
+      "en": "Finish 2 matches with at least 15,000 points.",
       "kr": "최종 점수 15000점 이상 2회 달성"
     }
   },
@@ -6978,7 +6978,7 @@
       "chs": "终局时15000点以上3次",
       "chs_t": "終局時15000點以上3次",
       "jp": "最終得点15000点以上を3回達成します",
-      "en": "Complete a game with at least 15000 points 3 times",
+      "en": "Finish 3 matches with at least 15,000 points.",
       "kr": "최종 점수 15000점 이상 3회 달성"
     }
   },
@@ -6997,7 +6997,7 @@
       "chs": "终局时15000点以上4次",
       "chs_t": "終局時15000點以上4次",
       "jp": "最終得点15000点以上を4回達成します",
-      "en": "Complete a game with at least 15000 points 4 times",
+      "en": "Finish 4 matches with at least 15,000 points.",
       "kr": "최종 점수 15000점 이상 4회 달성"
     }
   },
@@ -7016,7 +7016,7 @@
       "chs": "终局时15000点以上5次",
       "chs_t": "終局時15000點以上5次",
       "jp": "最終得点15000点以上を5回達成します",
-      "en": "Complete a game with at least 15000 points 5 times",
+      "en": "Finish 5 matches with at least 15,000 points.",
       "kr": "최종 점수 15000점 이상 5회 달성"
     }
   },
@@ -7035,7 +7035,7 @@
       "chs": "终局时20000点以上1次",
       "chs_t": "終局時20000點以上1次",
       "jp": "最終得点20000点以上を1回達成します",
-      "en": "Complete a game with at least 20000 points 1 time",
+      "en": "Finish 1 match with at least 20,000 points.",
       "kr": "최종 점수 20000점 이상 1회 달성"
     }
   },
@@ -7054,7 +7054,7 @@
       "chs": "终局时20000点以上2次",
       "chs_t": "終局時20000點以上2次",
       "jp": "最終得点20000点以上を2回達成します",
-      "en": "Complete a game with at least 20000 points 2 times",
+      "en": "Finish 2 matches with at least 20,000 points.",
       "kr": "최종 점수 20000점 이상 2회 달성"
     }
   },
@@ -7073,7 +7073,7 @@
       "chs": "终局时20000点以上3次",
       "chs_t": "終局時20000點以上3次",
       "jp": "最終得点20000点以上を3回達成します",
-      "en": "Complete a game with at least 20000 points 3 times",
+      "en": "Finish 3 matches with at least 20,000 points.",
       "kr": "최종 점수 20000점 이상 3회 달성"
     }
   },
@@ -7092,7 +7092,7 @@
       "chs": "终局时20000点以上4次",
       "chs_t": "終局時20000點以上4次",
       "jp": "最終得点20000点以上を4回達成します",
-      "en": "Complete a game with at least 20000 points 4 times",
+      "en": "Finish 4 matches with at least 20,000 points.",
       "kr": "최종 점수 20000점 이상 4회 달성"
     }
   },
@@ -7111,7 +7111,7 @@
       "chs": "终局时20000点以上5次",
       "chs_t": "終局時20000點以上5次",
       "jp": "最終得点20000点以上を5回達成します",
-      "en": "Complete a game with at least 20000 points 5 times",
+      "en": "Finish 5 matches with at least 20,000 points.",
       "kr": "최종 점수 20000점 이상 5회 달성"
     }
   },
@@ -12342,7 +12342,7 @@
       "chs": "每日登录游戏",
       "chs_t": "每日登錄遊戲",
       "jp": "ゲームにログインする",
-      "en": "Login 1 time.",
+      "en": "Log in to the game.",
       "kr": "매일 로그인"
     }
   },
@@ -21133,7 +21133,7 @@
       "chs": "每日和牌一次（无电脑），总计1天",
       "chs_t": "每日和牌一次（無電腦），總計1天",
       "jp": "累計1日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 1 day.",
+      "en": "Win a hand (with no AI) daily for 1 day.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 1일"
     }
   },
@@ -21151,7 +21151,7 @@
       "chs": "每日和牌一次（无电脑），总计2天",
       "chs_t": "每日和牌一次（無電腦），總計2天",
       "jp": "累計2日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 2 days.",
+      "en": "Win a hand (with no AI) daily for 2 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 2일"
     }
   },
@@ -21169,7 +21169,7 @@
       "chs": "每日和牌一次（无电脑），总计3天",
       "chs_t": "每日和牌一次（無電腦），總計3天",
       "jp": "累計3日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 3 days.",
+      "en": "Win a hand (with no AI) daily for 3 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 3일"
     }
   },
@@ -21187,7 +21187,7 @@
       "chs": "每日和牌一次（无电脑），总计4天",
       "chs_t": "每日和牌一次（無電腦），總計4天",
       "jp": "累計4日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 4 days.",
+      "en": "Win a hand (with no AI) daily for 4 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 4일"
     }
   },
@@ -21205,7 +21205,7 @@
       "chs": "每日和牌一次（无电脑），总计5天",
       "chs_t": "每日和牌一次（無電腦），總計5天",
       "jp": "累計5日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 5 days.",
+      "en": "Win a hand (with no AI) daily for 5 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 5일"
     }
   },
@@ -21223,7 +21223,7 @@
       "chs": "每日和牌一次（无电脑），总计6天",
       "chs_t": "每日和牌一次（無電腦），總計6天",
       "jp": "累計6日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 6 days.",
+      "en": "Win a hand (with no AI) daily for 6 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 6일"
     }
   },
@@ -21241,7 +21241,7 @@
       "chs": "每日和牌一次（无电脑），总计7天",
       "chs_t": "每日和牌一次（無電腦），總計7天",
       "jp": "累計7日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 7 days.",
+      "en": "Win a hand (with no AI) daily for 7 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 7일"
     }
   },
@@ -21259,7 +21259,7 @@
       "chs": "每日和牌一次（无电脑），总计8天",
       "chs_t": "每日和牌一次（無電腦），總計8天",
       "jp": "累計8日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 8 days.",
+      "en": "Win a hand (with no AI) daily for 8 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 8일"
     }
   },
@@ -21277,7 +21277,7 @@
       "chs": "每日和牌一次（无电脑），总计9天",
       "chs_t": "每日和牌一次（無電腦），總計9天",
       "jp": "累計9日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 9 days.",
+      "en": "Win a hand (with no AI) daily for 9 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 9일"
     }
   },
@@ -21295,7 +21295,7 @@
       "chs": "每日和牌一次（无电脑），总计10天",
       "chs_t": "每日和牌一次（無電腦），總計10天",
       "jp": "累計10日、1日1回以上CPUなしの対局で和了する",
-      "en": "Win a game (with no AI) daily for 10 days.",
+      "en": "Win a hand (with no AI) daily for 10 days.",
       "kr": "매일 화료 1회(AI 대국 제외), 누적 10일"
     }
   },
@@ -40493,7 +40493,7 @@
   },
   {
     "id": 23800,
-    "type": 42,
+    "type": 95,
     "target": 15000,
     "param": [
       "30900108"
@@ -40508,7 +40508,7 @@
   },
   {
     "id": 23801,
-    "type": 42,
+    "type": 95,
     "target": 30000,
     "param": [
       "30900108"
@@ -40523,7 +40523,7 @@
   },
   {
     "id": 23802,
-    "type": 42,
+    "type": 95,
     "target": 45000,
     "param": [
       "30900108"
@@ -40538,7 +40538,7 @@
   },
   {
     "id": 23803,
-    "type": 42,
+    "type": 95,
     "target": 60000,
     "param": [
       "30900108"
@@ -40553,7 +40553,7 @@
   },
   {
     "id": 23804,
-    "type": 42,
+    "type": 95,
     "target": 80000,
     "param": [
       "30900108"
@@ -40568,7 +40568,7 @@
   },
   {
     "id": 23805,
-    "type": 42,
+    "type": 95,
     "target": 100000,
     "param": [
       "30900108"
@@ -40583,7 +40583,7 @@
   },
   {
     "id": 23806,
-    "type": 42,
+    "type": 95,
     "target": 120000,
     "param": [
       "30900108"
@@ -40598,7 +40598,7 @@
   },
   {
     "id": 23807,
-    "type": 42,
+    "type": 95,
     "target": 140000,
     "param": [
       "30900108"
@@ -40613,7 +40613,7 @@
   },
   {
     "id": 23808,
-    "type": 42,
+    "type": 95,
     "target": 160000,
     "param": [
       "30900108"
@@ -40628,7 +40628,7 @@
   },
   {
     "id": 23809,
-    "type": 42,
+    "type": 95,
     "target": 180000,
     "param": [
       "30900108"
@@ -40643,7 +40643,7 @@
   },
   {
     "id": 23810,
-    "type": 42,
+    "type": 95,
     "target": 200000,
     "param": [
       "30900108"
@@ -40658,7 +40658,7 @@
   },
   {
     "id": 23811,
-    "type": 42,
+    "type": 95,
     "target": 220000,
     "param": [
       "30900108"
@@ -40673,7 +40673,7 @@
   },
   {
     "id": 23812,
-    "type": 42,
+    "type": 95,
     "target": 240000,
     "param": [
       "30900108"
@@ -40688,7 +40688,7 @@
   },
   {
     "id": 23813,
-    "type": 42,
+    "type": 95,
     "target": 260000,
     "param": [
       "30900108"
@@ -40703,7 +40703,7 @@
   },
   {
     "id": 23814,
-    "type": 42,
+    "type": 95,
     "target": 280000,
     "param": [
       "30900108"
@@ -40718,7 +40718,7 @@
   },
   {
     "id": 23815,
-    "type": 42,
+    "type": 95,
     "target": 300000,
     "param": [
       "30900108"
@@ -40733,7 +40733,7 @@
   },
   {
     "id": 23816,
-    "type": 42,
+    "type": 95,
     "target": 320000,
     "param": [
       "30900108"
@@ -40748,7 +40748,7 @@
   },
   {
     "id": 23817,
-    "type": 42,
+    "type": 95,
     "target": 340000,
     "param": [
       "30900108"
@@ -40763,7 +40763,7 @@
   },
   {
     "id": 23818,
-    "type": 42,
+    "type": 95,
     "target": 360000,
     "param": [
       "30900108"
@@ -40778,7 +40778,7 @@
   },
   {
     "id": 23819,
-    "type": 42,
+    "type": 95,
     "target": 380000,
     "param": [
       "30900108"
@@ -40793,7 +40793,7 @@
   },
   {
     "id": 23820,
-    "type": 42,
+    "type": 95,
     "target": 400000,
     "param": [
       "30900108"
@@ -40808,7 +40808,7 @@
   },
   {
     "id": 23821,
-    "type": 42,
+    "type": 95,
     "target": 420000,
     "param": [
       "30900108"
@@ -40823,7 +40823,7 @@
   },
   {
     "id": 23822,
-    "type": 42,
+    "type": 95,
     "target": 440000,
     "param": [
       "30900108"
@@ -40838,7 +40838,7 @@
   },
   {
     "id": 23823,
-    "type": 42,
+    "type": 95,
     "target": 460000,
     "param": [
       "30900108"
@@ -40853,7 +40853,7 @@
   },
   {
     "id": 23824,
-    "type": 42,
+    "type": 95,
     "target": 480000,
     "param": [
       "30900108"
@@ -40868,7 +40868,7 @@
   },
   {
     "id": 23825,
-    "type": 42,
+    "type": 95,
     "target": 500000,
     "param": [
       "30900108"
@@ -40883,7 +40883,7 @@
   },
   {
     "id": 23826,
-    "type": 42,
+    "type": 95,
     "target": 520000,
     "param": [
       "30900108"
@@ -40898,7 +40898,7 @@
   },
   {
     "id": 23827,
-    "type": 42,
+    "type": 95,
     "target": 540000,
     "param": [
       "30900108"
@@ -40913,7 +40913,7 @@
   },
   {
     "id": 23828,
-    "type": 42,
+    "type": 95,
     "target": 560000,
     "param": [
       "30900108"
@@ -40928,7 +40928,7 @@
   },
   {
     "id": 23829,
-    "type": 42,
+    "type": 95,
     "target": 580000,
     "param": [
       "30900108"
@@ -40943,7 +40943,7 @@
   },
   {
     "id": 23830,
-    "type": 42,
+    "type": 95,
     "target": 600000,
     "param": [
       "30900108"
@@ -40958,7 +40958,7 @@
   },
   {
     "id": 23831,
-    "type": 42,
+    "type": 95,
     "target": 620000,
     "param": [
       "30900108"
@@ -40973,7 +40973,7 @@
   },
   {
     "id": 23832,
-    "type": 42,
+    "type": 95,
     "target": 640000,
     "param": [
       "30900108"
@@ -40988,7 +40988,7 @@
   },
   {
     "id": 23833,
-    "type": 42,
+    "type": 95,
     "target": 660000,
     "param": [
       "30900108"
@@ -41003,7 +41003,7 @@
   },
   {
     "id": 23834,
-    "type": 42,
+    "type": 95,
     "target": 680000,
     "param": [
       "30900108"
@@ -41018,7 +41018,7 @@
   },
   {
     "id": 23835,
-    "type": 42,
+    "type": 95,
     "target": 700000,
     "param": [
       "30900108"
@@ -41033,7 +41033,7 @@
   },
   {
     "id": 23836,
-    "type": 42,
+    "type": 95,
     "target": 720000,
     "param": [
       "30900108"
@@ -41048,7 +41048,7 @@
   },
   {
     "id": 23837,
-    "type": 42,
+    "type": 95,
     "target": 740000,
     "param": [
       "30900108"
@@ -41063,7 +41063,7 @@
   },
   {
     "id": 23838,
-    "type": 42,
+    "type": 95,
     "target": 760000,
     "param": [
       "30900108"
@@ -41078,7 +41078,7 @@
   },
   {
     "id": 23839,
-    "type": 42,
+    "type": 95,
     "target": 780000,
     "param": [
       "30900108"
@@ -41093,7 +41093,7 @@
   },
   {
     "id": 23840,
-    "type": 42,
+    "type": 95,
     "target": 800000,
     "param": [
       "30900108"
@@ -41108,7 +41108,7 @@
   },
   {
     "id": 23841,
-    "type": 42,
+    "type": 95,
     "target": 820000,
     "param": [
       "30900108"
@@ -41123,7 +41123,7 @@
   },
   {
     "id": 23842,
-    "type": 42,
+    "type": 95,
     "target": 850000,
     "param": [
       "30900108"
@@ -41138,7 +41138,7 @@
   },
   {
     "id": 23843,
-    "type": 42,
+    "type": 95,
     "target": 880000,
     "param": [
       "30900108"
@@ -41153,7 +41153,7 @@
   },
   {
     "id": 23844,
-    "type": 42,
+    "type": 95,
     "target": 910000,
     "param": [
       "30900108"
@@ -41168,7 +41168,7 @@
   },
   {
     "id": 23845,
-    "type": 42,
+    "type": 95,
     "target": 940000,
     "param": [
       "30900108"
@@ -41183,7 +41183,7 @@
   },
   {
     "id": 23846,
-    "type": 42,
+    "type": 95,
     "target": 970000,
     "param": [
       "30900108"
@@ -41198,7 +41198,7 @@
   },
   {
     "id": 23847,
-    "type": 42,
+    "type": 95,
     "target": 1000000,
     "param": [
       "30900108"
@@ -41213,7 +41213,7 @@
   },
   {
     "id": 23848,
-    "type": 42,
+    "type": 95,
     "target": 0,
     "param": [
       "30900108"
@@ -41221,7 +41221,7 @@
   },
   {
     "id": 23849,
-    "type": 42,
+    "type": 95,
     "target": 140000,
     "param": [
       "30900108"
@@ -41229,7 +41229,7 @@
   },
   {
     "id": 23850,
-    "type": 42,
+    "type": 95,
     "target": 300000,
     "param": [
       "30900108"
@@ -41237,7 +41237,7 @@
   },
   {
     "id": 23851,
-    "type": 42,
+    "type": 95,
     "target": 460000,
     "param": [
       "30900108"
@@ -41245,7 +41245,7 @@
   },
   {
     "id": 23852,
-    "type": 42,
+    "type": 95,
     "target": 620000,
     "param": [
       "30900108"
@@ -41253,7 +41253,7 @@
   },
   {
     "id": 23853,
-    "type": 42,
+    "type": 95,
     "target": 780000,
     "param": [
       "30900108"
@@ -41261,7 +41261,7 @@
   },
   {
     "id": 23854,
-    "type": 42,
+    "type": 95,
     "target": 1000000,
     "param": [
       "30900108"
@@ -43473,6 +43473,1545 @@
       "jp": "",
       "en": "",
       "kr": ""
+    }
+  },
+  {
+    "id": 25130,
+    "type": 22,
+    "target": 1,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行1场任意对局（无电脑对局）",
+      "chs_t": "累計進行1場任意對局（無電腦對局）",
+      "jp": "累計1回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 1 match in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 1회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25131,
+    "type": 22,
+    "target": 2,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行2场任意对局（无电脑对局）",
+      "chs_t": "累計進行2場任意對局（無電腦對局）",
+      "jp": "累計2回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 2 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 2회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25132,
+    "type": 22,
+    "target": 3,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行3场任意对局（无电脑对局）",
+      "chs_t": "累計進行3場任意對局（無電腦對局）",
+      "jp": "累計3回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 3 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 3회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25133,
+    "type": 22,
+    "target": 4,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行4场任意对局（无电脑对局）",
+      "chs_t": "累計進行4場任意對局（無電腦對局）",
+      "jp": "累計4回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 4 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 4회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25134,
+    "type": 22,
+    "target": 5,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行5场任意对局（无电脑对局）",
+      "chs_t": "累計進行5場任意對局（無電腦對局）",
+      "jp": "累計5回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 5 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 5회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25135,
+    "type": 22,
+    "target": 6,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行6场任意对局（无电脑对局）",
+      "chs_t": "累計進行6場任意對局（無電腦對局）",
+      "jp": "累計6回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 6 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 6회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25136,
+    "type": 22,
+    "target": 7,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行7场任意对局（无电脑对局）",
+      "chs_t": "累計進行7場任意對局（無電腦對局）",
+      "jp": "累計7回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 7 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 7회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25137,
+    "type": 22,
+    "target": 8,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行8场任意对局（无电脑对局）",
+      "chs_t": "累計進行8場任意對局（無電腦對局）",
+      "jp": "累計8回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 8 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 8회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25138,
+    "type": 22,
+    "target": 9,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行9场任意对局（无电脑对局）",
+      "chs_t": "累計進行9場任意對局（無電腦對局）",
+      "jp": "累計9回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 9 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 9회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25139,
+    "type": 22,
+    "target": 10,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行10场任意对局（无电脑对局）",
+      "chs_t": "累計進行10場任意對局（無電腦對局）",
+      "jp": "累計10回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 10 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 10회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25140,
+    "type": 22,
+    "target": 11,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行11场任意对局（无电脑对局）",
+      "chs_t": "累計進行11場任意對局（無電腦對局）",
+      "jp": "累計11回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 11 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 11회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25141,
+    "type": 22,
+    "target": 12,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行12场任意对局（无电脑对局）",
+      "chs_t": "累計進行12場任意對局（無電腦對局）",
+      "jp": "累計12回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 12 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 12회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25142,
+    "type": 22,
+    "target": 13,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行13场任意对局（无电脑对局）",
+      "chs_t": "累計進行13場任意對局（無電腦對局）",
+      "jp": "累計13回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 13 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 13회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25143,
+    "type": 22,
+    "target": 14,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行14场任意对局（无电脑对局）",
+      "chs_t": "累計進行14場任意對局（無電腦對局）",
+      "jp": "累計14回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 14 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 14회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25144,
+    "type": 22,
+    "target": 15,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行15场任意对局（无电脑对局）",
+      "chs_t": "累計進行15場任意對局（無電腦對局）",
+      "jp": "累計15回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 15 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 15회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25145,
+    "type": 22,
+    "target": 16,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行16场任意对局（无电脑对局）",
+      "chs_t": "累計進行16場任意對局（無電腦對局）",
+      "jp": "累計16回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 16 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 16회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25146,
+    "type": 22,
+    "target": 17,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行17场任意对局（无电脑对局）",
+      "chs_t": "累計進行17場任意對局（無電腦對局）",
+      "jp": "累計17回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 17 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 17회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25147,
+    "type": 22,
+    "target": 18,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计进行18场任意对局（无电脑对局）",
+      "chs_t": "累計進行18場任意對局（無電腦對局）",
+      "jp": "累計18回、任意の対局に参加する（CPU戦は対象外）。",
+      "en": "Play 18 matches in any mode (with no AI).",
+      "kr": "임의의 대국 누적 진행 18회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25148,
+    "type": 24,
+    "target": 1,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌1次（无电脑对局）",
+      "chs_t": "累計和牌1次（無電腦對局）",
+      "jp": "累計1回、和了する（CPU戦は対象外）。",
+      "en": "Win 1 hand in any mode (with no AI).",
+      "kr": "누적 화료 1회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25149,
+    "type": 24,
+    "target": 2,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌2次（无电脑对局）",
+      "chs_t": "累計和牌2次（無電腦對局）",
+      "jp": "累計2回、和了する（CPU戦は対象外）。",
+      "en": "Win 2 hands in any mode (with no AI).",
+      "kr": "누적 화료 2회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25150,
+    "type": 24,
+    "target": 3,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌3次（无电脑对局）",
+      "chs_t": "累計和牌3次（無電腦對局）",
+      "jp": "累計3回、和了する（CPU戦は対象外）。",
+      "en": "Win 3 hands in any mode (with no AI).",
+      "kr": "누적 화료 3회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25151,
+    "type": 24,
+    "target": 4,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌4次（无电脑对局）",
+      "chs_t": "累計和牌4次（無電腦對局）",
+      "jp": "累計4回、和了する（CPU戦は対象外）。",
+      "en": "Win 4 hands in any mode (with no AI).",
+      "kr": "누적 화료 4회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25152,
+    "type": 24,
+    "target": 5,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌5次（无电脑对局）",
+      "chs_t": "累計和牌5次（無電腦對局）",
+      "jp": "累計5回、和了する（CPU戦は対象外）。",
+      "en": "Win 5 hands in any mode (with no AI).",
+      "kr": "누적 화료 5회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25153,
+    "type": 24,
+    "target": 6,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌6次（无电脑对局）",
+      "chs_t": "累計和牌6次（無電腦對局）",
+      "jp": "累計6回、和了する（CPU戦は対象外）。",
+      "en": "Win 6 hands in any mode (with no AI).",
+      "kr": "누적 화료 6회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25154,
+    "type": 24,
+    "target": 7,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌7次（无电脑对局）",
+      "chs_t": "累計和牌7次（無電腦對局）",
+      "jp": "累計7回、和了する（CPU戦は対象外）。",
+      "en": "Win 7 hands in any mode (with no AI).",
+      "kr": "누적 화료 7회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25155,
+    "type": 24,
+    "target": 8,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌8次（无电脑对局）",
+      "chs_t": "累計和牌8次（無電腦對局）",
+      "jp": "累計8回、和了する（CPU戦は対象外）。",
+      "en": "Win 8 hands in any mode (with no AI).",
+      "kr": "누적 화료 8회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25156,
+    "type": 24,
+    "target": 9,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌9次（无电脑对局）",
+      "chs_t": "累計和牌9次（無電腦對局）",
+      "jp": "累計9回、和了する（CPU戦は対象外）。",
+      "en": "Win 9 hands in any mode (with no AI).",
+      "kr": "누적 화료 9회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25157,
+    "type": 24,
+    "target": 10,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌10次（无电脑对局）",
+      "chs_t": "累計和牌10次（無電腦對局）",
+      "jp": "累計10回、和了する（CPU戦は対象外）。",
+      "en": "Win 10 hands in any mode (with no AI).",
+      "kr": "누적 화료 10회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25158,
+    "type": 24,
+    "target": 11,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌11次（无电脑对局）",
+      "chs_t": "累計和牌11次（無電腦對局）",
+      "jp": "累計11回、和了する（CPU戦は対象外）。",
+      "en": "Win 11 hands in any mode (with no AI).",
+      "kr": "누적 화료 11회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25159,
+    "type": 24,
+    "target": 12,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌12次（无电脑对局）",
+      "chs_t": "累計和牌12次（無電腦對局）",
+      "jp": "累計12回、和了する（CPU戦は対象外）。",
+      "en": "Win 12 hands in any mode (with no AI).",
+      "kr": "누적 화료 12회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25160,
+    "type": 24,
+    "target": 13,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌13次（无电脑对局）",
+      "chs_t": "累計和牌13次（無電腦對局）",
+      "jp": "累計13回、和了する（CPU戦は対象外）。",
+      "en": "Win 13 hands in any mode (with no AI).",
+      "kr": "누적 화료 13회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25161,
+    "type": 24,
+    "target": 14,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌14次（无电脑对局）",
+      "chs_t": "累計和牌14次（無電腦對局）",
+      "jp": "累計14回、和了する（CPU戦は対象外）。",
+      "en": "Win 14 hands in any mode (with no AI).",
+      "kr": "누적 화료 14회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25162,
+    "type": 24,
+    "target": 15,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌15次（无电脑对局）",
+      "chs_t": "累計和牌15次（無電腦對局）",
+      "jp": "累計15回、和了する（CPU戦は対象外）。",
+      "en": "Win 15 hands in any mode (with no AI).",
+      "kr": "누적 화료 15회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25163,
+    "type": 24,
+    "target": 16,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌16次（无电脑对局）",
+      "chs_t": "累計和牌16次（無電腦對局）",
+      "jp": "累計16回、和了する（CPU戦は対象外）。",
+      "en": "Win 16 hands in any mode (with no AI).",
+      "kr": "누적 화료 16회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25164,
+    "type": 24,
+    "target": 17,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌17次（无电脑对局）",
+      "chs_t": "累計和牌17次（無電腦對局）",
+      "jp": "累計17回、和了する（CPU戦は対象外）。",
+      "en": "Win 17 hands in any mode (with no AI).",
+      "kr": "누적 화료 17회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25165,
+    "type": 24,
+    "target": 18,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "3",
+      "4"
+    ],
+    "desc": {
+      "chs": "累计和牌18次（无电脑对局）",
+      "chs_t": "累計和牌18次（無電腦對局）",
+      "jp": "累計18回、和了する（CPU戦は対象外）。",
+      "en": "Win 18 hands in any mode (with no AI).",
+      "kr": "누적 화료 18회 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25166,
+    "type": 43,
+    "target": 3000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数3000点（无电脑对局）",
+      "chs_t": "累計和牌點數3000點（無電腦對局）",
+      "jp": "累計3000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 3000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 3000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25167,
+    "type": 43,
+    "target": 6000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数6000点（无电脑对局）",
+      "chs_t": "累計和牌點數6000點（無電腦對局）",
+      "jp": "累計6000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 6000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 6000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25168,
+    "type": 43,
+    "target": 9000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数9000点（无电脑对局）",
+      "chs_t": "累計和牌點數9000點（無電腦對局）",
+      "jp": "累計9000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 9000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 9000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25169,
+    "type": 43,
+    "target": 12000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数12000点（无电脑对局）",
+      "chs_t": "累計和牌點數12000點（無電腦對局）",
+      "jp": "累計12000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 12000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 12000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25170,
+    "type": 43,
+    "target": 15000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数15000点（无电脑对局）",
+      "chs_t": "累計和牌點數15000點（無電腦對局）",
+      "jp": "累計15000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 15000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 15000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25171,
+    "type": 43,
+    "target": 18000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数18000点（无电脑对局）",
+      "chs_t": "累計和牌點數18000點（無電腦對局）",
+      "jp": "累計18000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 18000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 18000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25172,
+    "type": 43,
+    "target": 21000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数21000点（无电脑对局）",
+      "chs_t": "累計和牌點數21000點（無電腦對局）",
+      "jp": "累計21000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 21000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 21000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25173,
+    "type": 43,
+    "target": 24000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数24000点（无电脑对局）",
+      "chs_t": "累計和牌點數24000點（無電腦對局）",
+      "jp": "累計24000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 24000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 24000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25174,
+    "type": 43,
+    "target": 27000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数27000点（无电脑对局）",
+      "chs_t": "累計和牌點數27000點（無電腦對局）",
+      "jp": "累計27000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 27000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 27000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25175,
+    "type": 43,
+    "target": 30000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数30000点（无电脑对局）",
+      "chs_t": "累計和牌點數30000點（無電腦對局）",
+      "jp": "累計30000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 30000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 30000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25176,
+    "type": 43,
+    "target": 33000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数33000点（无电脑对局）",
+      "chs_t": "累計和牌點數33000點（無電腦對局）",
+      "jp": "累計33000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 33000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 33000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25177,
+    "type": 43,
+    "target": 36000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数36000点（无电脑对局）",
+      "chs_t": "累計和牌點數36000點（無電腦對局）",
+      "jp": "累計36000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 36000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 36000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25178,
+    "type": 43,
+    "target": 39000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数39000点（无电脑对局）",
+      "chs_t": "累計和牌點數39000點（無電腦對局）",
+      "jp": "累計39000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 39000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 39000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25179,
+    "type": 43,
+    "target": 42000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数42000点（无电脑对局）",
+      "chs_t": "累計和牌點數42000點（無電腦對局）",
+      "jp": "累計42000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 42000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 42000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25180,
+    "type": 43,
+    "target": 45000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数45000点（无电脑对局）",
+      "chs_t": "累計和牌點數45000點（無電腦對局）",
+      "jp": "累計45000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 45000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 45000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25181,
+    "type": 43,
+    "target": 48000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数48000点（无电脑对局）",
+      "chs_t": "累計和牌點數48000點（無電腦對局）",
+      "jp": "累計48000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 48000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 48000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25182,
+    "type": 43,
+    "target": 51000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数51000点（无电脑对局）",
+      "chs_t": "累計和牌點數51000點（無電腦對局）",
+      "jp": "累計51000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 51000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 51000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25183,
+    "type": 43,
+    "target": 54000,
+    "param": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "desc": {
+      "chs": "累计和牌点数54000点（无电脑对局）",
+      "chs_t": "累計和牌點數54000點（無電腦對局）",
+      "jp": "累計54000点和了する。(CPUとの対局は対象外)",
+      "en": "Accumulate 54000 winning points. (Except matches played against AI.)",
+      "kr": "누적 화료 점수 54000점 (AI 대국 제외)"
+    }
+  },
+  {
+    "id": 25184,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120201",
+      "26120202",
+      "26120203"
+    ],
+    "desc": {
+      "chs": "完成第一天所有任务",
+      "chs_t": "完成第一天所有任務",
+      "jp": "1日目のクエストをすべて達成する。",
+      "en": "Complete all Day 1 missions.",
+      "kr": "1일차 임무 완료"
+    }
+  },
+  {
+    "id": 25185,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120205",
+      "26120206",
+      "26120207"
+    ],
+    "desc": {
+      "chs": "完成第二天所有任务",
+      "chs_t": "完成第二天所有任務",
+      "jp": "2日目のクエストをすべて達成する。",
+      "en": "Complete all Day 2 missions.",
+      "kr": "2일차 임무 완료"
+    }
+  },
+  {
+    "id": 25186,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120209",
+      "26120210",
+      "26120211"
+    ],
+    "desc": {
+      "chs": "完成第三天所有任务",
+      "chs_t": "完成第三天所有任務",
+      "jp": "3日目のクエストをすべて達成する。",
+      "en": "Complete all Day 3 missions.",
+      "kr": "3일차 임무 완료"
+    }
+  },
+  {
+    "id": 25187,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120213",
+      "26120214",
+      "26120215"
+    ],
+    "desc": {
+      "chs": "完成第四天所有任务",
+      "chs_t": "完成第四天所有任務",
+      "jp": "4日目のクエストをすべて達成する。",
+      "en": "Complete all Day 4 missions.",
+      "kr": "4일차 임무 완료"
+    }
+  },
+  {
+    "id": 25188,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120217",
+      "26120218",
+      "26120219"
+    ],
+    "desc": {
+      "chs": "完成第五天所有任务",
+      "chs_t": "完成第五天所有任務",
+      "jp": "5日目のクエストをすべて達成する。",
+      "en": "Complete all Day 5 missions.",
+      "kr": "5일차 임무 완료"
+    }
+  },
+  {
+    "id": 25189,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120221",
+      "26120222",
+      "26120223"
+    ],
+    "desc": {
+      "chs": "完成第六天所有任务",
+      "chs_t": "完成第六天所有任務",
+      "jp": "6日目のクエストをすべて達成する。",
+      "en": "Complete all Day 6 missions.",
+      "kr": "6일차 임무 완료"
+    }
+  },
+  {
+    "id": 25190,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120225",
+      "26120226",
+      "26120227"
+    ],
+    "desc": {
+      "chs": "完成第七天所有任务",
+      "chs_t": "完成第七天所有任務",
+      "jp": "7日目のクエストをすべて達成する。",
+      "en": "Complete all Day 7 missions.",
+      "kr": "7일차 임무 완료"
+    }
+  },
+  {
+    "id": 25191,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120229",
+      "26120230",
+      "26120231"
+    ],
+    "desc": {
+      "chs": "完成第八天所有任务",
+      "chs_t": "完成第八天所有任務",
+      "jp": "8日目のクエストをすべて達成する。",
+      "en": "Complete all Day 8 missions.",
+      "kr": "8일차 임무 완료"
+    }
+  },
+  {
+    "id": 25192,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120233",
+      "26120234",
+      "26120235"
+    ],
+    "desc": {
+      "chs": "完成第九天所有任务",
+      "chs_t": "完成第九天所有任務",
+      "jp": "9日目のクエストをすべて達成する。",
+      "en": "Complete all Day 9 missions.",
+      "kr": "9일차 임무 완료"
+    }
+  },
+  {
+    "id": 25193,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120237",
+      "26120238",
+      "26120239"
+    ],
+    "desc": {
+      "chs": "完成第十天所有任务",
+      "chs_t": "完成第十天所有任務",
+      "jp": "10日目のクエストをすべて達成する。",
+      "en": "Complete all Day 10 missions.",
+      "kr": "10일차 임무 완료"
+    }
+  },
+  {
+    "id": 25194,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120241",
+      "26120242",
+      "26120243"
+    ],
+    "desc": {
+      "chs": "完成第十一天所有任务",
+      "chs_t": "完成第十一天所有任務",
+      "jp": "11日目のクエストをすべて達成する。",
+      "en": "Complete all Day 11 missions.",
+      "kr": "11일차 임무 완료"
+    }
+  },
+  {
+    "id": 25195,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120245",
+      "26120246",
+      "26120247"
+    ],
+    "desc": {
+      "chs": "完成第十二天所有任务",
+      "chs_t": "完成第十二天所有任務",
+      "jp": "12日目のクエストをすべて達成する。",
+      "en": "Complete all Day 12 missions.",
+      "kr": "12일차 임무 완료"
+    }
+  },
+  {
+    "id": 25196,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120249",
+      "26120250",
+      "26120251"
+    ],
+    "desc": {
+      "chs": "完成第十三天所有任务",
+      "chs_t": "完成第十三天所有任務",
+      "jp": "13日目のクエストをすべて達成する。",
+      "en": "Complete all Day 13 missions.",
+      "kr": "13일차 임무 완료"
+    }
+  },
+  {
+    "id": 25197,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120253",
+      "26120254",
+      "26120255"
+    ],
+    "desc": {
+      "chs": "完成第十四天所有任务",
+      "chs_t": "完成第十四天所有任務",
+      "jp": "14日目のクエストをすべて達成する。",
+      "en": "Complete all Day 14 missions.",
+      "kr": "14일차 임무 완료"
+    }
+  },
+  {
+    "id": 25198,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120257",
+      "26120258",
+      "26120259"
+    ],
+    "desc": {
+      "chs": "完成第十五天所有任务",
+      "chs_t": "完成第十五天所有任務",
+      "jp": "15日目のクエストをすべて達成する。",
+      "en": "Complete all Day 15 missions.",
+      "kr": "15일차 임무 완료"
+    }
+  },
+  {
+    "id": 25199,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120261",
+      "26120262",
+      "26120263"
+    ],
+    "desc": {
+      "chs": "完成第十六天所有任务",
+      "chs_t": "完成第十六天所有任務",
+      "jp": "16日目のクエストをすべて達成する。",
+      "en": "Complete all Day 16 missions.",
+      "kr": "16일차 임무 완료"
+    }
+  },
+  {
+    "id": 25200,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120265",
+      "26120266",
+      "26120267"
+    ],
+    "desc": {
+      "chs": "完成第十七天所有任务",
+      "chs_t": "完成第十七天所有任務",
+      "jp": "17日目のクエストをすべて達成する。",
+      "en": "Complete all Day 17 missions.",
+      "kr": "17일차 임무 완료"
+    }
+  },
+  {
+    "id": 25201,
+    "type": 78,
+    "target": 3,
+    "param": [
+      "26120269",
+      "26120270",
+      "26120271"
+    ],
+    "desc": {
+      "chs": "完成第十八天所有任务",
+      "chs_t": "完成第十八天所有任務",
+      "jp": "18日目のクエストをすべて達成する。",
+      "en": "Complete all Day 18 missions.",
+      "kr": "18일차 임무 완료"
+    }
+  },
+  {
+    "id": 25202,
+    "type": 29,
+    "target": 1,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25203,
+    "type": 29,
+    "target": 2,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25204,
+    "type": 29,
+    "target": 3,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25205,
+    "type": 29,
+    "target": 4,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25206,
+    "type": 29,
+    "target": 5,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25207,
+    "type": 29,
+    "target": 6,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25208,
+    "type": 29,
+    "target": 7,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25209,
+    "type": 29,
+    "target": 8,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25210,
+    "type": 29,
+    "target": 9,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25211,
+    "type": 29,
+    "target": 10,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25212,
+    "type": 29,
+    "target": 11,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25213,
+    "type": 29,
+    "target": 12,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25214,
+    "type": 29,
+    "target": 13,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25215,
+    "type": 29,
+    "target": 14,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
+    }
+  },
+  {
+    "id": 25216,
+    "type": 29,
+    "target": 15,
+    "param": [
+      "261201"
+    ],
+    "desc": {
+      "chs": "完成圈数",
+      "chs_t": "完成圈數",
+      "jp": "周回数",
+      "en": "Laps Completed",
+      "kr": "완성 라운드 수"
     }
   },
   {
@@ -53280,6 +54819,81 @@
       "chs": "寮舍-角色",
       "chs_t": "解锁A所有传记的结局数",
       "jp": "柚",
+      "en": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": 99193,
+    "type": 66,
+    "target": 1,
+    "param": [
+      "20000132"
+    ],
+    "desc": {
+      "chs": "寮舍-角色",
+      "chs_t": "获得角色",
+      "jp": "阿南刻",
+      "en": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": 99194,
+    "type": 64,
+    "target": 1,
+    "param": [
+      "20000132"
+    ],
+    "desc": {
+      "chs": "寮舍-角色",
+      "chs_t": "与A签订契约",
+      "jp": "阿南刻",
+      "en": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": 99195,
+    "type": 66,
+    "target": 1,
+    "param": [
+      "20000133"
+    ],
+    "desc": {
+      "chs": "寮舍-角色",
+      "chs_t": "获得角色",
+      "jp": "狛良",
+      "en": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": 99196,
+    "type": 64,
+    "target": 1,
+    "param": [
+      "20000133"
+    ],
+    "desc": {
+      "chs": "寮舍-角色",
+      "chs_t": "与A签订契约",
+      "jp": "狛良",
+      "en": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": 99197,
+    "type": 65,
+    "target": 6,
+    "param": [
+      "20000132"
+    ],
+    "desc": {
+      "chs": "寮舍-角色",
+      "chs_t": "解锁A所有传记的结局数",
+      "jp": "阿南刻",
       "en": "",
       "kr": ""
     }

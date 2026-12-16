@@ -1,1 +1,1 @@
-local a={"Summon","Summon"}return a
+local a={"Summon"}return a

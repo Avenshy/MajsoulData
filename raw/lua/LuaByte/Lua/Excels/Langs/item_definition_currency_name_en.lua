@@ -1,1 +1,1 @@
-local a={"Jade","Copper","","Outfit Voucher"}return a
+local a={"Jade","Copper","","Outfit Voucher","Faith"}return a

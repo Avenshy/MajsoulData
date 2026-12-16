@@ -1,0 +1,926 @@
+[
+  {
+    "line": 245,
+    "text": "4. Advent of the Star"
+  },
+  {
+    "line": 246,
+    "text": "Ichihime"
+  },
+  {
+    "line": 248,
+    "text": "Wanjirou"
+  },
+  {
+    "line": 249,
+    "text": "Not this again, woof. You'll never catch up to {var:player_nickname} with peanuts like that."
+  },
+  {
+    "line": 252,
+    "text": "I only meant this as a way to pass the time..."
+  },
+  {
+    "line": 254,
+    "text": "The desserts were just supposed to raise the stakes..."
+  },
+  {
+    "line": 255,
+    "text": "Well, none of that matters to whoever's sitting dead last, nyaa!"
+  },
+  {
+    "line": 257,
+    "text": "???"
+  },
+  {
+    "line": 258,
+    "text": "\"The canine shall prevail.\""
+  },
+  {
+    "line": 259,
+    "text": "\"Yet the confection shall meet the feline's jaws.\""
+  },
+  {
+    "line": 260,
+    "text": "...Such is the future revealed to me by the Divine."
+  },
+  {
+    "line": 263,
+    "text": "player"
+  },
+  {
+    "line": 264,
+    "text": "And what was that prophecy just now...?"
+  },
+  {
+    "line": 266,
+    "text": "Hey, hands off my spoils of victory, woof!"
+  },
+  {
+    "line": 268,
+    "text": "She's not the type to be a sore loser."
+  },
+  {
+    "line": 269,
+    "text": "Don't be so sure..."
+  },
+  {
+    "line": 271,
+    "text": "Well, good luck finding a cat without a sweet tooth."
+  },
+  {
+    "line": 272,
+    "text": "Nyaa?! You really see me as a little pastry thief, Master...?"
+  },
+  {
+    "line": 273,
+    "text": "Ananke"
+  },
+  {
+    "line": 274,
+    "text": "Think nothing of it. A prophecy concerns only what has yet to pass."
+  },
+  {
+    "line": 275,
+    "text": "Once the dust settles on this match, truth will reveal itself."
+  },
+  {
+    "line": 276,
+    "text": "..."
+  },
+  {
+    "line": 277,
+    "text": "When that moment comes, I hope you might grant me a favor."
+  },
+  {
+    "line": 278,
+    "text": "Perplexed by her words, everyone resumes the match regardless."
+  },
+  {
+    "line": 279,
+    "text": "It is the All Last round. The lead remains mine, with Ichihime trailing close behind; Wanjirou just declared Riichi, though he sits hopelessly in the rear."
+  },
+  {
+    "line": 280,
+    "text": "No matter how I look at it, the table bears zero resemblance to Ananke's prophecy."
+  },
+  {
+    "line": 281,
+    "text": "The question now is what to discard next..."
+  },
+  {
+    "line": 282,
+    "text": "Declare Riichi. High risk, high reward."
+  },
+  {
+    "line": 283,
+    "text": "Play it safe and adjust the wait."
+  },
+  {
+    "line": 284,
+    "text": "Riichi."
+  },
+  {
+    "line": 290,
+    "text": "Thanks for paving the way for me, woof."
+  },
+  {
+    "line": 292,
+    "text": "Still, a bet's a bet. I'll go fetch the platter and hand it over fair and square, nyaa."
+  },
+  {
+    "line": 293,
+    "text": "Guess that vision was only half right! It only foresaw my glorious triumph, ahaha!"
+  },
+  {
+    "line": 294,
+    "text": "No. We have not reached the horizon I beheld..."
+  },
+  {
+    "line": 297,
+    "text": "Distracted by her curiosity, Ichihime trips over my foot, sending the entire platter of desserts flying through the air."
+  },
+  {
+    "line": 298,
+    "text": "I'm fine, nyaa... Ah! The desserts!"
+  },
+  {
+    "line": 299,
+    "text": "They're scattered all over the floor, what a tragedy, nyaa! Lick, lick."
+  },
+  {
+    "line": 301,
+    "text": "So Master Ananke was spot-on all along, nyaa?!"
+  },
+  {
+    "line": 302,
+    "text": "Th-that's insane, nyaa! You even saw that coming, nyaa?!"
+  },
+  {
+    "line": 303,
+    "text": "Wait, why are you the one looking bewildered?!"
+  },
+  {
+    "line": 304,
+    "text": "It was not entirely accurate."
+  },
+  {
+    "line": 305,
+    "text": "In the vision granted to me, there was no trace of \"your\" intervention."
+  },
+  {
+    "line": 306,
+    "text": "An existence absent even from the Decretum... You must be the chosen vessel sent to illuminate our path."
+  },
+  {
+    "line": 307,
+    "text": "Are you saying {var:player_nickname} casts no shadow in fate?"
+  },
+  {
+    "line": 308,
+    "text": "No. I am certain I have glimpsed {var:player_nickname} before."
+  },
+  {
+    "line": 310,
+    "text": "Where, then, did the threads diverge?"
+  },
+  {
+    "line": 311,
+    "text": "(If she's reading this much into it, I need to choose my words carefully...)"
+  },
+  {
+    "line": 312,
+    "text": "Because I am a transcendent entity beyond mortal comprehension!"
+  },
+  {
+    "line": 314,
+    "text": "Exactly, what's so weird about that, nyaa? Master enjoys the divine blessing of Mahjong Soul Shrine! Ordinary mortals aren't meant to peek at that, nyaa!"
+  },
+  {
+    "line": 315,
+    "text": "Then {var:player_nickname}'s fate follows a hidden path, shielded by divine grace?"
+  },
+  {
+    "line": 316,
+    "text": "I don't know much about Northland customs, but that sounds about right, nyaa!"
+  },
+  {
+    "line": 317,
+    "text": "I see. Mm..."
+  },
+  {
+    "line": 318,
+    "text": "Then allow me to voice my request."
+  },
+  {
+    "line": 319,
+    "text": "...Master Ananke?"
+  },
+  {
+    "line": 320,
+    "text": "Spare the formalities. \"Ananke\" suffices."
+  },
+  {
+    "line": 321,
+    "text": "{var:player_nickname}, come stay at the monastery in One Han City for a while."
+  },
+  {
+    "line": 322,
+    "text": "Huh?"
+  },
+  {
+    "line": 323,
+    "text": "As the Saint of the Star, I ask this of you in earnest. Please do not refuse."
+  },
+  {
+    "line": 324,
+    "text": "Hey! You're abducting Master, nyaa?!"
+  },
+  {
+    "line": 325,
+    "text": "Doesn't sound like I have much of a choice..."
+  },
+  {
+    "line": 326,
+    "text": "Be at ease. Our congregation will see to your every comfort. Mm."
+  },
+  {
+    "line": 327,
+    "text": "The monastery's \"hospitality\" proves utterly beyond reproach, save for one detail –"
+  },
+  {
+    "line": 328,
+    "text": "Devout Monk"
+  },
+  {
+    "line": 329,
+    "text": "Venerable {var:player_nickname}, we await your sacred teachings."
+  },
+  {
+    "line": 330,
+    "text": "Admiring Nun"
+  },
+  {
+    "line": 332,
+    "text": "Humble Monk"
+  },
+  {
+    "line": 333,
+    "text": "Grant us a glimmer of that celestial brilliance, that it might deliver our wretched souls from this mortal haze..."
+  },
+  {
+    "line": 334,
+    "text": "Everyone"
+  },
+  {
+    "line": 335,
+    "text": "Please begin today's homily, {var:player_nickname}!"
+  },
+  {
+    "line": 336,
+    "text": "{var:player_nickname}?"
+  },
+  {
+    "line": 337,
+    "text": "You are perspiring. Is it too warm in here?"
+  },
+  {
+    "line": 338,
+    "text": "My apologies. The sanctuary here lacks the crisp chill of our northern homeland."
+  },
+  {
+    "line": 339,
+    "text": "Shall I have more ice brought in to cool the room?"
+  },
+  {
+    "line": 340,
+    "text": "(At this rate, there's no way I can just say \"I have no idea what the Divine intends\"...)"
+  },
+  {
+    "line": 341,
+    "text": "Ahem, today's lesson is... \"A hand must have a yaku to win, and to win, one must hold a yaku!\""
+  },
+  {
+    "line": 342,
+    "text": "To win (scribbling)... one must hold (scribbling)... a yaku (scribbling)..."
+  },
+  {
+    "line": 343,
+    "text": "Wait, are you actually writing this down?!"
+  },
+  {
+    "line": 344,
+    "text": "And so begins a month-long \"sojourn\" within the monastery walls."
+  },
+  {
+    "line": 345,
+    "text": "Ananke and her followers attend to my every whim, yet having every casual mutter transcribed like gospel proves agonizing in its own right."
+  },
+  {
+    "line": 346,
+    "text": "How on earth did Ananke endure a life like this for so long...?"
+  },
+  {
+    "line": 349,
+    "text": "Oh! I think I get it now, woof!"
+  },
+  {
+    "line": 350,
+    "text": "It's like my own stroke of luck – you can't actually see it with the naked eye, woof! Your eyes only tell you so much!"
+  },
+  {
+    "line": 351,
+    "text": "Miss Ananke's visions might be true to the letter, but there's a missing link between glimpsing something and actually understanding it!"
+  },
+  {
+    "line": 352,
+    "text": "So what's missing, nyaa?"
+  },
+  {
+    "line": 353,
+    "text": "I'm not entirely sure how to put it into words myself."
+  },
+  {
+    "line": 354,
+    "text": "Maybe the clue lies within the Decretum itself."
+  },
+  {
+    "line": 355,
+    "text": "May I take a look, Ananke?"
+  },
+  {
+    "line": 356,
+    "text": "You are the chosen vessel sent to illuminate our path. A request from you is not to be taken lightly."
+  },
+  {
+    "line": 357,
+    "text": "I take the stone tablet from Ananke's hands. It weighs like solid lead; how she managed to carry it all this way is a mystery in itself."
+  },
+  {
+    "line": 358,
+    "text": "The moment my fingers brush the archaic glyphs chiseled into the stone, an electric jolt pierces straight through my soul."
+  },
+  {
+    "line": 359,
+    "text": "I see homes buried beneath towering drifts of snow; a nun walking out of a grand cathedral without looking back; an unsheathed blade blazing with prismatic light..."
+  },
+  {
+    "line": 360,
+    "text": "And hovering above it all, the cold, blinding trails of distant stars."
+  },
+  {
+    "line": 362,
+    "text": "What am I looking at...?"
+  },
+  {
+    "line": 363,
+    "text": "Fate."
+  },
+  {
+    "line": 364,
+    "text": "Or rather, such destiny as the Divine permits mortal eyes to behold, cast down through starlight."
+  },
+  {
+    "line": 365,
+    "text": "To transcribe and proclaim them faithfully, steering our people toward the righteous path – that is my charge. The duty borne by every Star before me."
+  },
+  {
+    "line": 366,
+    "text": "But they feel... incomplete."
+  },
+  {
+    "line": 367,
+    "text": "Omniscience belongs only to the Divine. Mortals have no claim to it."
+  },
+  {
+    "line": 368,
+    "text": "In the vision you had earlier, you didn't see my intervention either."
+  },
+  {
+    "line": 369,
+    "text": "Is that why you suspect the crux of the issue lies with me?"
+  },
+  {
+    "line": 370,
+    "text": "Yes. As you noted, this city teems with unpredictable variables. And this shrine is where those currents converge."
+  },
+  {
+    "line": 371,
+    "text": "Your very presence introduces fresh turbulence into that weave..."
+  },
+  {
+    "line": 372,
+    "text": "I think I know what you're asking of me."
+  },
+  {
+    "line": 373,
+    "text": "I think I see where the problem lies."
+  },
+  {
+    "line": 374,
+    "text": "Have you foreseen my prayer as well, {var:player_nickname}?"
+  },
+  {
+    "line": 375,
+    "text": "\"May the one entwined with straying threads guide me to part the shroud of fate, and unveil the truth written in the starlight.\""
+  },
+  {
+    "line": 376,
+    "text": "I don't have second sight..."
+  },
+  {
+    "line": 377,
+    "text": "But speaking of stars, there's a place I'd like to take you. It might hold the answer you're looking for."
+  },
+  {
+    "line": 378,
+    "text": "...I am in your debt."
+  },
+  {
+    "line": 379,
+    "text": "With that, Ananke and I step out from Mahjong Soul Shrine."
+  },
+  {
+    "line": 380,
+    "text": "Curious Passerby"
+  },
+  {
+    "line": 381,
+    "text": "That girl over there... isn't that getup suffocating?"
+  },
+  {
+    "line": 382,
+    "text": "Cautious Passerby"
+  },
+  {
+    "line": 383,
+    "text": "Maybe she has some private reason for dressing like that..."
+  },
+  {
+    "line": 384,
+    "text": "Gossipy Passerby"
+  },
+  {
+    "line": 386,
+    "text": "{var:player_nickname}, everyone is staring at us."
+  },
+  {
+    "line": 387,
+    "text": "Is this a manner of observation I should adopt?"
+  },
+  {
+    "line": 388,
+    "text": "Absolutely not!"
+  },
+  {
+    "line": 389,
+    "text": "Just think of it as a casual stroll. Don't overthink it."
+  },
+  {
+    "line": 390,
+    "text": "\"A casual stroll.\" Understood. One moment, please."
+  },
+  {
+    "line": 391,
+    "text": "Ananke shuts her eyes in quiet contemplation, a pristine, ethereal glow wreathing her silhouette –"
+  },
+  {
+    "line": 392,
+    "text": "It is done. Let us proceed."
+  },
+  {
+    "line": 393,
+    "text": "Were you trying to foresee where I'm taking you?"
+  },
+  {
+    "line": 394,
+    "text": "No. Your words require no second-guessing."
+  },
+  {
+    "line": 395,
+    "text": "It is merely... habit."
+  },
+  {
+    "line": 396,
+    "text": "I follow Ananke into the subway station; she carries herself with an odd, quiet resolve."
+  },
+  {
+    "line": 397,
+    "text": "This way. Stay close."
+  },
+  {
+    "line": 398,
+    "text": "You already know the One Han City transit lines?"
+  },
+  {
+    "line": 399,
+    "text": "No. This is my first time riding an underground train. It is quite novel."
+  },
+  {
+    "line": 400,
+    "text": "You could have fooled me with that poker face."
+  },
+  {
+    "line": 401,
+    "text": "Did you scout the route in another vision?"
+  },
+  {
+    "line": 402,
+    "text": "You instructed me to embark on a casual stroll."
+  },
+  {
+    "line": 403,
+    "text": "So I adhered to my custom – following the course charted by the stars and fate..."
+  },
+  {
+    "line": 404,
+    "text": "Even as she speaks, the roar of an approaching train rumbles through the platform."
+  },
+  {
+    "line": 405,
+    "text": "Perfect timing. Pick up the pace and we'll catch it."
+  },
+  {
+    "line": 406,
+    "text": "Ananke?"
+  },
+  {
+    "line": 407,
+    "text": "Yet her pace deliberately slackens. We can only stand and watch as the doors slide shut."
+  },
+  {
+    "line": 408,
+    "text": "That train will be rerouted mid-transit due to emergency maintenance, delaying passengers for at least two hours."
+  },
+  {
+    "line": 409,
+    "text": "You saw that coming too...?"
+  },
+  {
+    "line": 410,
+    "text": "By the way, {var:player_nickname}, your hands, please."
+  },
+  {
+    "line": 412,
+    "text": "Ananke produces an intricately stitched pouch and unceremoniously dumps its contents – cash, credentials, and keepsakes – into my waiting palms."
+  },
+  {
+    "line": 413,
+    "text": "I'll entrust these to you."
+  },
+  {
+    "line": 414,
+    "text": "To me?"
+  },
+  {
+    "line": 415,
+    "text": "Before I can finish the question, she tucks the emptied pouch carefully back into her robes."
+  },
+  {
+    "line": 416,
+    "text": "Please keep them safe for me."
+  },
+  {
+    "line": 417,
+    "text": "The next train is already pulling up, leaving me no choice but to shove her valuables into my pockets."
+  },
+  {
+    "line": 418,
+    "text": "After a smooth transit, we surface at the central park in the heart of One Han City."
+  },
+  {
+    "line": 419,
+    "text": "Right, Ananke. Here are your belongings."
+  },
+  {
+    "line": 420,
+    "text": "Ananke pats her robes, then holds up two empty hands."
+  },
+  {
+    "line": 421,
+    "text": "...As foretold. The pouch is gone."
+  },
+  {
+    "line": 422,
+    "text": "What?!"
+  },
+  {
+    "line": 423,
+    "text": "Perhaps because of the delay caused by the previous train being rerouted, our train was packed wall-to-wall."
+  },
+  {
+    "line": 424,
+    "text": "In a crush like that, an empty pouch slipping away without notice makes complete sense."
+  },
+  {
+    "line": 425,
+    "text": "It does not matter. Because the loss was foreseen, everything save for the doomed pouch was entrusted to you. Nothing of value was lost."
+  },
+  {
+    "line": 426,
+    "text": "How can you say nothing was lost?"
+  },
+  {
+    "line": 427,
+    "text": "That pouch clearly meant something to you!"
+  },
+  {
+    "line": 428,
+    "text": "Remembering how gently she tucked it away before boarding, her cold, detached composure now only grates on me."
+  },
+  {
+    "line": 429,
+    "text": "It is the decree of fate."
+  },
+  {
+    "line": 430,
+    "text": "Every prophecy revealed to me in the celestial sphere has come to pass. Without exception."
+  },
+  {
+    "line": 431,
+    "text": "When the future is etched in stone, struggling against it is an exercise in futility."
+  },
+  {
+    "line": 432,
+    "text": "..."
+  },
+  {
+    "line": 433,
+    "text": "Is something the matter, {var:player_nickname}?"
+  },
+  {
+    "line": 434,
+    "text": "\"Without exception,\" huh..."
+  },
+  {
+    "line": 435,
+    "text": "I had my suspicions, but now I know exactly what's holding you back."
+  },
+  {
+    "line": 436,
+    "text": "Truly the chosen of the Divine – to part the veil from the starry path with such ease."
+  },
+  {
+    "line": 437,
+    "text": "But before any of that, we're doubling back."
+  },
+  {
+    "line": 438,
+    "text": "We'll check every lost-and-found along the line and see if anyone picked up your pouch."
+  },
+  {
+    "line": 439,
+    "text": "Oh."
+  },
+  {
+    "line": 440,
+    "text": "That which is fated to be lost cannot..."
+  },
+  {
+    "line": 441,
+    "text": "Trust me on this, Ananke."
+  },
+  {
+    "line": 442,
+    "text": "...Very well."
+  },
+  {
+    "line": 443,
+    "text": "After a bit of back-and-forth, we finally get hold of someone at the station and reclaim the pouch."
+  },
+  {
+    "line": 444,
+    "text": "The faint, genuine smile that grazes her lips proves the pouch was never just an insignificant loss."
+  },
+  {
+    "line": 445,
+    "text": "It got late on us."
+  },
+  {
+    "line": 446,
+    "text": "Forgive me. The trouble with my pouch unraveled your itinerary."
+  },
+  {
+    "line": 447,
+    "text": "Our schedule took a detour, sure, but this actually works out even better than what I had planned!"
+  },
+  {
+    "line": 448,
+    "text": "What do you mean?"
+  },
+  {
+    "line": 449,
+    "text": "Come with me, Ananke."
+  },
+  {
+    "line": 450,
+    "text": "She lets me take her hand and guide her through the silent, midnight park."
+  },
+  {
+    "line": 451,
+    "text": "Here we are."
+  },
+  {
+    "line": 452,
+    "text": "It is no grand astronomical observatory, but a planetarium dome open to the public."
+  },
+  {
+    "line": 453,
+    "text": "This is what I brought you to see: the \"stars.\""
+  },
+  {
+    "line": 454,
+    "text": "A synthetic vault of heaven, rendered entirely by lenses, projectors, and digital code."
+  },
+  {
+    "line": 455,
+    "text": "Even though the objects end up in the same positions we observe in the real sky, tweaking the baseline parameters can dramatically change how fast they move and what paths they take to get there."
+  },
+  {
+    "line": 456,
+    "text": "I toggle on the educational overlays, switching seamlessly between the 88 modern constellations and the ancient Eastern stellar mansions."
+  },
+  {
+    "line": 457,
+    "text": "See? The same seven stars can form the scoop of a dipper, or outline the tail of a great bear."
+  },
+  {
+    "line": 458,
+    "text": "The broad strokes of fate may be fixed, but the observer always retains the freedom to redraw the constellation with their own choices."
+  },
+  {
+    "line": 459,
+    "text": "In bestowing this sky upon us, the Divine surely intended for us to keep that agency."
+  },
+  {
+    "line": 460,
+    "text": "Suspended between the shimmering digital simulation and the real night sky beyond the window, Ananke stands transfixed."
+  },
+  {
+    "line": 461,
+    "text": "Then, a tear slips silently down her cheek."
+  },
+  {
+    "line": 462,
+    "text": "A sudden pang of worry hits me – did my words cross the line and insult her faith?"
+  },
+  {
+    "line": 463,
+    "text": "I... see it."
+  },
+  {
+    "line": 464,
+    "text": "What do you mean?"
+  },
+  {
+    "line": 465,
+    "text": "At last... I truly see it."
+  },
+  {
+    "line": 466,
+    "text": "This was the final vision granted to me atop the Tower of Stars, right before I departed for One Han City."
+  },
+  {
+    "line": 467,
+    "text": "What I glimpsed back then wasn't some distant epoch... it was here. It was this very moment."
+  },
+  {
+    "line": 468,
+    "text": "Cascading orbits... anchored to their true coordinates, yet tracing inscrutable arcs – a sky entirely beyond the reach of prophecy."
+  },
+  {
+    "line": 469,
+    "text": "For countless years, I turned to the stars searching only for \"answers.\" But never once did I ask myself..."
+  },
+  {
+    "line": 470,
+    "text": "What was the \"question\"?"
+  },
+  {
+    "line": 471,
+    "text": "Thank you, {var:player_nickname}."
+  },
+  {
+    "line": 472,
+    "text": "What?"
+  },
+  {
+    "line": 473,
+    "text": "For the first time in my life, I have seen the \"stars.\""
+  },
+  {
+    "line": 474,
+    "text": "Not as vessels for prophecy, fate, or the future, but as they were before any of it existed."
+  },
+  {
+    "line": 475,
+    "text": "They are breathtaking."
+  },
+  {
+    "line": 476,
+    "text": "Perhaps someone whose waking life has been steeped in prophecy – a life in which the present and future bleed into one – can never see through ordinary eyes."
+  },
+  {
+    "line": 477,
+    "text": "But here, beneath this dome, she has finally begun to gaze upon the world anew."
+  },
+  {
+    "line": 478,
+    "text": "Master? What are you two whispering about, nyaa – whoa, nyaa?!"
+  },
+  {
+    "line": 486,
+    "text": "Ron, nyaa! All Simples, 1000 points!"
+  },
+  {
+    "line": 487,
+    "text": "The desserts are on the line, nyaa! Every single point counts, nyaa!"
+  },
+  {
+    "line": 490,
+    "text": "Don't count me out! The gods have got my back, woof!"
+  },
+  {
+    "line": 491,
+    "text": "Nyaaaa?! Isn't that... Master Ananke, the Saint of the Star from the Northland, nyaa?!"
+  },
+  {
+    "line": 492,
+    "text": "The legendary Saint of the Star who never leaves the Tower of Stars, woof?! What is she doing here? I didn't even hear her approach!"
+  },
+  {
+    "line": 493,
+    "text": "Precognition? Clairvoyance? Talk about a plot twist, woof!"
+  },
+  {
+    "line": 494,
+    "text": "As if, nyaa! The proud priestess of Mahjong Soul Shrine would never stoop so low!"
+  },
+  {
+    "line": 495,
+    "text": "Exactly, nyaa! Your trust means way more to me than even the biggest dessert platter, Master!"
+  },
+  {
+    "line": 496,
+    "text": "Just what I needed, woof! Kan!"
+  },
+  {
+    "line": 497,
+    "text": "Let's see what the dead wall has for me... Ha! After a Kan! Ahahaha!"
+  },
+  {
+    "line": 498,
+    "text": "With the new Dora, the tables have completely turned! I truly am a genius!"
+  },
+  {
+    "line": 499,
+    "text": "A cautious discard, nyaa! But I'll take it anyway – Chii, nyaa!"
+  },
+  {
+    "line": 500,
+    "text": "My turn again... Ahahaha, Lady Luck has finally smiled on me! Tsumo!"
+  },
+  {
+    "line": 501,
+    "text": "Ugh, curse you, nyaa... How did you pull off a comeback from that far behind, nyaa?!"
+  },
+  {
+    "line": 502,
+    "text": "My fault! Are you okay?!"
+  },
+  {
+    "line": 503,
+    "text": "Hold on a second! As weird as that was, the desserts really did end up in her mouth!"
+  },
+  {
+    "line": 504,
+    "text": "In the revelations of the stars, within the heart of the Grand Cathedral, you and I stood bathed in immaculate white petals and sacred hymns..."
+  },
+  {
+    "line": 505,
+    "text": "Maybe you just overlooked me?"
+  },
+  {
+    "line": 506,
+    "text": "To walk beneath a radiant grace hidden even from Lady Ananke... How boundless must the Divine's love be for you!"
+  },
+  {
+    "line": 508,
+    "text": "What do you mean by that?"
+  },
+  {
+    "line": 509,
+    "text": "Oh, you know kids these days. Probably just the latest street fashion!"
+  },
+  {
+    "line": 510,
+    "text": "Huh? Oh, sure."
+  },
+  {
+    "line": 513,
+    "text": "I overlooked you...?"
+  },
+  {
+    "line": 517,
+    "text": "Flickering shadows, fractured fragments. The disparate scenes defy every shred of linear causality, refusing to coalesce into any coherent design."
+  }
+]

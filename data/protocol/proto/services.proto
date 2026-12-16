@@ -64,6 +64,7 @@ service Lobby {
   rpc changeCommonView (.lq.ReqChangeCommonView) returns (.lq.ResCommon);
   rpc changeMainCharacter (.lq.ReqChangeMainCharacter) returns (.lq.ResCommon);
   rpc checkPrivacy (.lq.ReqCheckPrivacy) returns (.lq.ResCommon);
+  rpc chestNewActivitySelect (.lq.ReqChestNewActivitySelect) returns (.lq.ResCommon);
   rpc clientMessage (.lq.ReqClientMessage) returns (.lq.ResCommon);
   rpc combiningRecycleCraft (.lq.ReqCombiningRecycleCraft) returns (.lq.ResCombiningRecycleCraft);
   rpc completeActivityFlipTask (.lq.ReqCompleteActivityTask) returns (.lq.ResCommon);
@@ -77,6 +78,7 @@ service Lobby {
   rpc completeSegmentTaskReward (.lq.ReqCompleteSegmentTaskReward) returns (.lq.ResCompleteSegmentTaskReward);
   rpc completeVillageTask (.lq.ReqCompleteVillageTask) returns (.lq.ResCompleteVillageTask);
   rpc composeShard (.lq.ReqComposeShard) returns (.lq.ResCommon);
+  rpc confirmPeakSeason (.lq.ReqPeakSeasonConfirm) returns (.lq.ResCommon);
   rpc createAlipayAppOrder (.lq.ReqCreateAlipayAppOrder) returns (.lq.ResCreateAlipayAppOrder);
   rpc createAlipayOrder (.lq.ReqCreateAlipayOrder) returns (.lq.ResCreateAlipayOrder);
   rpc createAlipayScanOrder (.lq.ReqCreateAlipayScanOrder) returns (.lq.ResCreateAlipayScanOrder);
@@ -166,6 +168,7 @@ service Lobby {
   rpc fetchChallengeLeaderboard (.lq.ReqChallangeLeaderboard) returns (.lq.ResChallengeLeaderboard);
   rpc fetchChallengeSeason (.lq.ReqCommon) returns (.lq.ResChallengeSeasonInfo);
   rpc fetchCharacterInfo (.lq.ReqCommon) returns (.lq.ResCharacterInfo);
+  rpc fetchChestInfo (.lq.ReqCommon) returns (.lq.ResFetchChestInfo);
   rpc fetchClientValue (.lq.ReqCommon) returns (.lq.ResClientValue);
   rpc fetchCollectedGameRecordList (.lq.ReqCommon) returns (.lq.ResCollectedGameRecordList);
   rpc fetchCommentContent (.lq.ReqFetchCommentContent) returns (.lq.ResFetchCommentContent);
@@ -218,6 +221,7 @@ service Lobby {
   rpc fetchNextGameRecordList (.lq.ReqNextGameRecordList) returns (.lq.ResNextGameRecordList);
   rpc fetchOBToken (.lq.ReqFetchOBToken) returns (.lq.ResFetchOBToken);
   rpc fetchOauth2Info (.lq.ReqFetchOauth2) returns (.lq.ResFetchOauth2);
+  rpc fetchPeakSeasonData (.lq.ReqCommon) returns (.lq.ResPeakSeasonData);
   rpc fetchPhoneLoginBind (.lq.ReqCommon) returns (.lq.ResFetchPhoneLoginBind);
   rpc fetchPlatformProducts (.lq.ReqPlatformBillingProducts) returns (.lq.ResPlatformBillingProducts);
   rpc fetchProgressRewardActivityInfo (.lq.ReqFetchProgressRewardActivityInfo) returns (.lq.ResFetchProgressRewardActivityInfo);
@@ -235,6 +239,8 @@ service Lobby {
   rpc fetchReviveCoinInfo (.lq.ReqCommon) returns (.lq.ResReviveCoinInfo);
   rpc fetchRollingNotice (.lq.ReqFetchRollingNotice) returns (.lq.ResFetchRollingNotice);
   rpc fetchRoom (.lq.ReqCommon) returns (.lq.ResSelfRoom);
+  rpc fetchSeasonInfo (.lq.ReqSeasonInfo) returns (.lq.ResSeasonInfo);
+  rpc fetchSeasonLeaderboard (.lq.ReqSeasonLeaderboard) returns (.lq.ResSeasonLeaderboard);
   rpc fetchSeerInfo (.lq.ReqCommon) returns (.lq.ResFetchSeerInfo);
   rpc fetchSeerReport (.lq.ReqFetchSeerReport) returns (.lq.ResFetchSeerReport);
   rpc fetchSeerReportList (.lq.ReqCommon) returns (.lq.ResFetchSeerReportList);
@@ -399,6 +405,7 @@ service Lobby {
   rpc setHiddenHandsView (.lq.ReqSetHiddenHandsView) returns (.lq.ResSetHiddenHandsView);
   rpc setLoadingImage (.lq.ReqSetLoadingImage) returns (.lq.ResCommon);
   rpc setRandomCharacter (.lq.ReqRandomCharacter) returns (.lq.ResCommon);
+  rpc setRankDisplayPreference (.lq.ReqSetRankDisplayPreference) returns (.lq.ResCommon);
   rpc setVerifiedHidden (.lq.ReqSetVerifiedHidden) returns (.lq.ResCommon);
   rpc setVillageWorker (.lq.ReqSetVillageWorker) returns (.lq.ResSetVillageWorker);
   rpc shootActivityAttackEnemies (.lq.ReqShootActivityAttackEnemies) returns (.lq.ResShootActivityAttackEnemies);

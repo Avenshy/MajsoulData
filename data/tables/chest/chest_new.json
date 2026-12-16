@@ -1,0 +1,13 @@
+[
+  {
+    "activity_id": 261240,
+    "avaliable_chest": [
+      2001,
+      2002
+    ],
+    "up_pool_id": 261201,
+    "new_count": 50,
+    "new_loop_count": 1,
+    "guarantee_pool_id": 261201
+  }
+]

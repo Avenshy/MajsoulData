@@ -1,1 +1,1 @@
-local a={"お祈り","祈願"}return a
+local a={"祈願"}return a

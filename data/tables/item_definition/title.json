@@ -4588,7 +4588,7 @@
     "id": 600173,
     "icon": "deco/title/25jingubei/pic/25jingubei.png",
     "icon_item": "deco/title/25jingubei/pic/25jingubei_item.jpg",
-    "priority": 40112,
+    "priority": 40115,
     "unlock_type": 1,
     "unlock_param": [
       30557076
@@ -4775,6 +4775,146 @@
       "jp": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
       "en": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
       "kr": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号"
+    }
+  },
+  {
+    "id": 600180,
+    "icon": "deco/title/25catfoodbowl/pic/25catfoodbowl.png",
+    "icon_item": "deco/title/25catfoodbowl/pic/25catfoodbowl_item.jpg",
+    "priority": 40122,
+    "unlock_type": 1,
+    "unlock_param": [
+      30557083,
+      0,
+      0,
+      0
+    ],
+    "cross_view": null,
+    "name": {
+      "chs": "Limited Title",
+      "chs_t": "Limited Title",
+      "jp": "Limited Title",
+      "en": "Limited Title",
+      "kr": "Limited Title"
+    },
+    "desc": {
+      "chs": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "chs_t": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "jp": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "en": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+      "kr": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament."
+    }
+  },
+  {
+    "id": 600181,
+    "icon": "deco/title/27mkc/pic/27mkc.png",
+    "icon_item": "deco/title/27mkc/pic/27mkc_item.jpg",
+    "priority": 40123,
+    "unlock_type": 1,
+    "unlock_param": [
+      30557084,
+      0,
+      0,
+      0
+    ],
+    "cross_view": null,
+    "name": {
+      "chs": "MKC 2027 국사무쌍",
+      "chs_t": "MKC 2027 국사무쌍",
+      "jp": "MKC 2027 국사무쌍",
+      "en": "MKC 2027 국사무쌍",
+      "kr": "MKC 2027 국사무쌍"
+    },
+    "desc": {
+      "chs": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "chs_t": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "jp": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "en": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+      "kr": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)"
+    }
+  },
+  {
+    "id": 600182,
+    "icon": "deco/title/24sxz4/pic/24sxz4.png",
+    "icon_item": "deco/title/24sxz4/pic/24sxz4_item.jpg",
+    "priority": 40124,
+    "unlock_type": 1,
+    "unlock_param": [
+      30557085,
+      0,
+      0,
+      0
+    ],
+    "cross_view": null,
+    "name": {
+      "chs": "四象战冠军",
+      "chs_t": "四象戰冠軍",
+      "jp": "四象・白虎",
+      "en": "四象戰冠軍",
+      "kr": "四象戰冠軍"
+    },
+    "desc": {
+      "chs": "赠予四象战冠军",
+      "chs_t": "贈予四象戰冠軍",
+      "jp": "四象戦冬の陣優勝称号",
+      "en": "贈予四象戰冠軍",
+      "kr": "贈予四象戰冠軍"
+    }
+  },
+  {
+    "id": 600183,
+    "icon": "deco/title/2306iw/pic/2306iw.png",
+    "icon_item": "deco/title/2306iw/pic/2306iw_item.jpg",
+    "priority": 40125,
+    "unlock_type": 1,
+    "unlock_param": [
+      30557086,
+      0,
+      0,
+      0
+    ],
+    "cross_view": null,
+    "name": {
+      "chs": "雀魂インビ冬将軍",
+      "chs_t": "雀魂インビ冬将軍",
+      "jp": "雀魂インビ冬将軍",
+      "en": "雀魂インビ冬将軍",
+      "kr": "雀魂インビ冬将軍"
+    },
+    "desc": {
+      "chs": "雀魂インビテーショナル2026冬優勝記念称号",
+      "chs_t": "雀魂インビテーショナル2026冬優勝記念称号",
+      "jp": "雀魂インビテーショナル2026冬優勝記念称号",
+      "en": "雀魂インビテーショナル2026冬優勝記念称号",
+      "kr": "雀魂インビテーショナル2026冬優勝記念称号"
+    }
+  },
+  {
+    "id": 600184,
+    "icon": "deco/title/26caihong1/pic/26caihong1.png",
+    "icon_item": "deco/title/26caihong1/pic/26caihong1_item.jpg",
+    "priority": 40126,
+    "unlock_type": 1,
+    "unlock_param": [
+      30557087,
+      0,
+      0,
+      0
+    ],
+    "cross_view": null,
+    "name": {
+      "chs": "にじLリーグ優勝",
+      "chs_t": "にじLリーグ優勝",
+      "jp": "にじLリーグ優勝",
+      "en": "にじLリーグ優勝",
+      "kr": "にじLリーグ優勝"
+    },
+    "desc": {
+      "chs": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "chs_t": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "jp": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "en": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+      "kr": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号"
     }
   }
 ]

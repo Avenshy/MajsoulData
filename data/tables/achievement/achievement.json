@@ -716,7 +716,7 @@
       "chs": "这个杠不成立！",
       "chs_t": "這個槓不成立！",
       "jp": "その槓成立せず！",
-      "en": "This Kan is not applicable!",
+      "en": "You Can't Kan That!",
       "kr": "그 깡은 성립하지 않아!"
     },
     "desc": {
@@ -1080,7 +1080,7 @@
       "chs": "读起来就是很帅气",
       "chs_t": "讀起來就是很帥氣",
       "jp": "語呂がいい役名その一",
-      "en": "It just Reads Fancy",
+      "en": "It Just Reads Fancy",
       "kr": "어감이 좋은 걸"
     },
     "desc": {
@@ -1106,7 +1106,7 @@
       "chs": "役满失败的补偿",
       "chs_t": "役滿失敗的補償",
       "jp": "役満失敗の慰め",
-      "en": "Compensation of Failing to Reach Yakuman",
+      "en": "Consolation for Missing Yakuman",
       "kr": "역만 실패의 위안"
     },
     "desc": {
@@ -1132,7 +1132,7 @@
       "chs": "没见过的孩子呢",
       "chs_t": "沒見過的孩子呢",
       "jp": "知らない子ですね",
-      "en": "Haven't Met You Before",
+      "en": "Have We Met?",
       "kr": "모르는 아이네요"
     },
     "desc": {
@@ -1626,7 +1626,7 @@
       "chs": "预知命运",
       "chs_t": "預知命運",
       "jp": "運命予知",
-      "en": "Predict the Fate",
+      "en": "Predict Fate",
       "kr": "운명예지"
     },
     "desc": {
@@ -1808,7 +1808,7 @@
       "chs": "只要从左往右打就可以了",
       "chs_t": "只要從左往右打就可以了",
       "jp": "ただひたすら左から切るのみ",
-      "en": "You Can just Play from the Left to the Right",
+      "en": "You Can Just Play from the Left to the Right",
       "kr": "오로지 왼쪽부터 버릴 뿐"
     },
     "desc": {
@@ -1834,7 +1834,7 @@
       "chs": "完全搞不懂在听什么牌",
       "chs_t": "完全搞不懂在聽什麼牌",
       "jp": "いったい何を待っているんだろう",
-      "en": "Completely no Idea which Tile I Need",
+      "en": "Completely No Idea Which Tile I Need",
       "kr": "도대체 뭘 갖고 있는 걸까"
     },
     "desc": {
@@ -3037,7 +3037,7 @@
       "chs": "段位场中，和出役满「四暗刻单骑」",
       "chs_t": "段位場中，和出役滿「四暗刻單騎」",
       "jp": "段位戦の対局で、「四暗刻単騎」を1回和了する",
-      "en": "Achieve Yakuman: [Single-wait Four Concealed Triplets] in Ranked room",
+      "en": "Achieve Yakuman: [Single-Wait Four Concealed Triplets] in Ranked room",
       "kr": "등급전에서 '스안커 단기'로 1회 화료하기."
     }
   },
@@ -3063,7 +3063,7 @@
       "chs": "段位场中，和出役满「国士无双十三面」",
       "chs_t": "段位場中，和出役滿「國士無雙十三面」",
       "jp": "段位戦の対局で、「国士無双十三面待ち」を1回和了する",
-      "en": "Achieve Yakuman: [Thirteen-wait Thirteen Orphans] in Ranked room",
+      "en": "Achieve Yakuman: [Thirteen-Wait Thirteen Orphans] in Ranked room",
       "kr": "등급전에서 '국사무쌍 13면 대기'로 1회 화료하기."
     }
   },
@@ -3245,7 +3245,7 @@
       "chs": "段位场中，荣和10次",
       "chs_t": "段位場中，榮和10次",
       "jp": "段位戦の対局で、ロン和了を10回する",
-      "en": "Win 10 games with Ron in Ranked room",
+      "en": "Win 10 hands by Ron in Ranked Match",
       "kr": "등급전에서 론으로 10회 화료하기."
     }
   },
@@ -3271,7 +3271,7 @@
       "chs": "段位场中，荣和100次",
       "chs_t": "段位場中，榮和100次",
       "jp": "段位戦の対局で、ロン和了を100回する",
-      "en": "Win 100 games with Ron in Ranked room",
+      "en": "Win 100 hands by Ron in Ranked Match",
       "kr": "등급전에서 론으로 100회 화료하기."
     }
   },
@@ -3297,7 +3297,7 @@
       "chs": "段位场中，荣和1000次",
       "chs_t": "段位場中，榮和1000次",
       "jp": "段位戦の対局で、ロン和了を1000回する",
-      "en": "Win 1000 games with Ron in Ranked room",
+      "en": "Win 1000 hands by Ron in Ranked Match",
       "kr": "등급전에서 론으로 1000회 화료하기."
     }
   },
@@ -3323,7 +3323,7 @@
       "chs": "段位场中，荣和5000次",
       "chs_t": "段位場中，榮和5000次",
       "jp": "段位戦の対局で、ロン和了を5000回する",
-      "en": "Win 5000 games with Ron in Ranked room",
+      "en": "Win 5000 hands by Ron in Ranked Match",
       "kr": "등급전에서 론으로 5000회 화료하기."
     }
   },
@@ -3349,7 +3349,7 @@
       "chs": "段位场中，自摸和10次",
       "chs_t": "段位場中，自摸和10次",
       "jp": "段位戦の対局で、ツモ和了を10回する",
-      "en": "Win 10 games with Tsumo in Ranked room",
+      "en": "Win 10 hands by Tsumo in Ranked Match",
       "kr": "등급전에서 쯔모로 10회 화료하기."
     }
   },
@@ -3375,7 +3375,7 @@
       "chs": "段位场中，自摸和100次",
       "chs_t": "段位場中，自摸和100次",
       "jp": "段位戦の対局で、ツモ和了を100回する",
-      "en": "Win 100 games with Tsumo in Ranked room",
+      "en": "Win 100 hands by Tsumo in Ranked Match",
       "kr": "등급전에서 쯔모로 100회 화료하기."
     }
   },
@@ -3401,7 +3401,7 @@
       "chs": "段位场中，自摸和1000次",
       "chs_t": "段位場中，自摸和1000次",
       "jp": "段位戦の対局で、ツモ和了を1000回する",
-      "en": "Win 1000 games with Tsumo in Ranked room",
+      "en": "Win 1000 hands by Tsumo in Ranked Match",
       "kr": "등급전에서 쯔모로 1000회 화료하기."
     }
   },
@@ -3427,7 +3427,7 @@
       "chs": "段位场中，自摸和5000次",
       "chs_t": "段位場中，自摸和5000次",
       "jp": "段位戦の対局で、ツモ和了を5000回する",
-      "en": "Win 5000 games with Tsumo in Ranked room",
+      "en": "Win 5000 hands by Tsumo in Ranked Match",
       "kr": "등급전에서 쯔모로 5000회 화료하기."
     }
   },
@@ -3862,14 +3862,14 @@
       "chs": "东风战-初阵",
       "chs_t": "東風戰-初陣",
       "jp": "東風戦・初陣",
-      "en": "East game - Rookie",
+      "en": "East Game - Rookie",
       "kr": "동풍전 - 초보"
     },
     "desc": {
       "chs": "完成1局段位场东风战（四人东/三人东）",
       "chs_t": "完成1局段位場東風戰（四人東/三人東）",
       "jp": "段位戦・東風で1回対局する（四人東・三人東）",
-      "en": "Complete 1 East game (4-Player East/3-Player East) in Ranked room",
+      "en": "Complete 1 Ranked match in 4-Player East or 3-Player East",
       "kr": "동풍전 등급전 1회 완료하기. (4인 동풍전, 3인 동풍전)"
     }
   },
@@ -3888,14 +3888,14 @@
       "chs": "东风战-独当一面",
       "chs_t": "東風戰-獨當一面",
       "jp": "東風戦・一人前",
-      "en": "East game - Reliable",
+      "en": "East Game - Reliable",
       "kr": "동풍전 - 일인분"
     },
     "desc": {
       "chs": "完成10局段位场东风战（四人东/三人东）",
       "chs_t": "完成10局段位場東風戰（四人東/三人東）",
       "jp": "段位戦・東風で10回対局する（四人東・三人東）",
-      "en": "Complete 10 East games (4-Player East/3-Player East) in Ranked room",
+      "en": "Complete 10 Ranked matches in 4-Player East or 3-Player East",
       "kr": "동풍전 등급전 10회 완료하기. (4인 동풍전, 3인 동풍전)"
     }
   },
@@ -3914,14 +3914,14 @@
       "chs": "东风战-百战练磨",
       "chs_t": "東風戰-百戰練磨",
       "jp": "東風戦・百戦錬磨",
-      "en": "East game - Skilled",
+      "en": "East Game - Skilled",
       "kr": "동풍전 - 백전연마"
     },
     "desc": {
       "chs": "完成100局段位场东风战（四人东/三人东）",
       "chs_t": "完成100局段位場東風戰（四人東/三人東）",
       "jp": "段位戦・東風で100回対局する（四人東・三人東）",
-      "en": "Complete 100 East games (4-Player East/3-Player East) in Ranked room",
+      "en": "Complete 100 Ranked matches in 4-Player East or 3-Player East",
       "kr": "동풍전 등급전 100회 완료하기. (4인 동풍전, 3인 동풍전)"
     }
   },
@@ -3940,14 +3940,14 @@
       "chs": "东风战-千锤百炼",
       "chs_t": "東風戰-千錘百煉",
       "jp": "東風戦・千磨百錬",
-      "en": "East game - Seasoned",
+      "en": "East Game - Seasoned",
       "kr": "동풍전 - 천추백련"
     },
     "desc": {
       "chs": "完成1000局段位场东风战（四人东/三人东）",
       "chs_t": "完成1000局段位場東風戰（四人東/三人東）",
       "jp": "段位戦・東風で1000回対局する（四人東・三人東）",
-      "en": "Complete 1000 East games (4-Player East/3-Player East) in Ranked room",
+      "en": "Complete 1000 Ranked matches in 4-Player East or 3-Player East",
       "kr": "동풍전 등급전 1000회 완료하기. (4인 동풍전, 3인 동풍전)"
     }
   },
@@ -3966,14 +3966,14 @@
       "chs": "东风战-一往无前",
       "chs_t": "東風戰-一往無前",
       "jp": "東風戦・勇往邁進",
-      "en": "East game - Unstoppable",
+      "en": "East Game - Unstoppable",
       "kr": "동풍전 - 용왕매진"
     },
     "desc": {
       "chs": "完成3000局段位场东风战（四人东/三人东）",
       "chs_t": "完成3000局段位場東風戰（四人東/三人東）",
       "jp": "段位戦・東風で3000回対局する（四人東・三人東）",
-      "en": "Complete 3000 East games (4-Player East/3-Player East) in Ranked room",
+      "en": "Complete 3000 Ranked matches in 4-Player East or 3-Player East",
       "kr": "동풍전 등급전 3000회 완료하기. (4인 동풍전, 3인 동풍전)"
     }
   },
@@ -3992,14 +3992,14 @@
       "chs": "半庄战-初阵",
       "chs_t": "半莊戰-初陣",
       "jp": "半荘戦・初陣",
-      "en": "Hanchan game - Rookie",
+      "en": "Hanchan Game - Rookie",
       "kr": "반장전 - 초보"
     },
     "desc": {
       "chs": "完成1局段位场半庄战（四人南/三人南）",
       "chs_t": "完成1局段位場半莊戰（四人南/三人南）",
       "jp": "段位戦・半荘で1回対局する（四人南・三人南）",
-      "en": "Complete 1 Hanchan game (4-Player South/3-Player South) in Ranked room",
+      "en": "Complete 1 Ranked match in 4-Player South or 3-Player South",
       "kr": "반장전 등급전 1회 완료하기. (4인 반장전, 3인 반장전)"
     }
   },
@@ -4018,14 +4018,14 @@
       "chs": "半庄战-独当一面",
       "chs_t": "半莊戰-獨當一面",
       "jp": "半荘戦・一人前",
-      "en": "Hanchan game - Reliable",
+      "en": "Hanchan Game - Reliable",
       "kr": "반장전 - 일인분"
     },
     "desc": {
       "chs": "完成10局段位场半庄战（四人南/三人南）",
       "chs_t": "完成10局段位場半莊戰（四人南/三人南）",
       "jp": "段位戦・半荘で10回対局する（四人南・三人南）",
-      "en": "Complete 10 Hanchan games (4-Player South/3-Player South) in Ranked room",
+      "en": "Complete 10 Ranked matches in 4-Player South or 3-Player South",
       "kr": "반장전 등급전 10회 완료하기. (4인 반장전, 3인 반장전)"
     }
   },
@@ -4044,14 +4044,14 @@
       "chs": "半庄战-百战练磨",
       "chs_t": "半莊戰-百戰練磨",
       "jp": "半荘戦・百戦錬磨",
-      "en": "Hanchan game - Skilled",
+      "en": "Hanchan Game - Skilled",
       "kr": "반장전 - 백전연마"
     },
     "desc": {
       "chs": "完成100局段位场半庄战（四人南/三人南）",
       "chs_t": "完成100局段位場半莊戰（四人南/三人南）",
       "jp": "段位戦・半荘で100回対局する（四人南・三人南）",
-      "en": "Complete 100 Hanchan games (4-Player South/3-Player South) in Ranked room",
+      "en": "Complete 100 Ranked matches in 4-Player South or 3-Player South",
       "kr": "반장전 등급전 100회 완료하기. (4인 반장전, 3인 반장전)"
     }
   },
@@ -4070,14 +4070,14 @@
       "chs": "半庄战-千锤百炼",
       "chs_t": "半莊戰-千錘百煉",
       "jp": "半荘戦・千磨百錬",
-      "en": "Hanchan game - Seasoned",
+      "en": "Hanchan Game - Seasoned",
       "kr": "반장전 - 천추백련"
     },
     "desc": {
       "chs": "完成1000局段位场半庄战（四人南/三人南）",
       "chs_t": "完成1000局段位場半莊戰（四人南/三人南）",
       "jp": "段位戦・半荘で1000回対局する（四人南・三人南）",
-      "en": "Complete 1000 Hanchan games (4-Player South/3-Player South) in Ranked room",
+      "en": "Complete 1000 Ranked matches in 4-Player South or 3-Player South",
       "kr": "반장전 등급전 1000회 완료하기. (4인 반장전, 3인 반장전)"
     }
   },
@@ -4096,14 +4096,14 @@
       "chs": "半庄战-一往无前",
       "chs_t": "半莊戰-一往無前",
       "jp": "半荘戦・勇往邁進",
-      "en": "Hanchan game - Unstoppable",
+      "en": "Hanchan Game - Unstoppable",
       "kr": "반장전 - 용왕매진"
     },
     "desc": {
       "chs": "完成3000局段位场半庄战（四人南/三人南）",
       "chs_t": "完成3000局段位場半莊戰（四人南/三人南）",
       "jp": "段位戦・半荘で3000回対局する（四人南・三人南）",
-      "en": "Complete 3000 Hanchan games (4-Player South/3-Player South) in Ranked room",
+      "en": "Complete 3000 Ranked matches in 4-Player South or 3-Player South",
       "kr": "반장전 등급전 3000회 완료하기. (4인 반장전, 3인 반장전)"
     }
   },
@@ -4122,7 +4122,7 @@
       "chs": "四象-豪快的一位I",
       "chs_t": "四象-豪快的一位I",
       "jp": "四象・豪快な一位Ⅰ",
-      "en": "Four Symbols - No.1 Ⅰ",
+      "en": "Four Symbols - No. 1 Ⅰ",
       "kr": "사상 - 호쾌한 1위 Ⅰ"
     },
     "desc": {
@@ -4148,7 +4148,7 @@
       "chs": "四象-豪快的一位II",
       "chs_t": "四象-豪快的一位II",
       "jp": "四象・豪快な一位Ⅱ",
-      "en": "Four Symbols - No.1 Ⅱ",
+      "en": "Four Symbols - No. 1 Ⅱ",
       "kr": "사상 - 호쾌한 1위 Ⅱ"
     },
     "desc": {
@@ -4174,7 +4174,7 @@
       "chs": "四象-豪快的一位III",
       "chs_t": "四象-豪快的一位III",
       "jp": "四象・豪快な一位Ⅲ",
-      "en": "Four Symbols - No.1 Ⅲ",
+      "en": "Four Symbols - No. 1 Ⅲ",
       "kr": "사상 - 호쾌한 1위 Ⅲ"
     },
     "desc": {
@@ -4408,7 +4408,7 @@
       "chs": "三垣-豪快的一位I",
       "chs_t": "三垣-豪快的一位I",
       "jp": "三垣・豪快な一位Ⅰ",
-      "en": "Three Enclosures - No.1 Ⅰ",
+      "en": "Three Enclosures - No. 1 Ⅰ",
       "kr": "삼원 - 호쾌한 1위 Ⅰ"
     },
     "desc": {
@@ -4434,7 +4434,7 @@
       "chs": "三垣-豪快的一位II",
       "chs_t": "三垣-豪快的一位II",
       "jp": "三垣・豪快な一位Ⅱ",
-      "en": "Three Enclosures - No.1 Ⅱ",
+      "en": "Three Enclosures - No. 1 Ⅱ",
       "kr": "삼원 - 호쾌한 1위 Ⅱ"
     },
     "desc": {
@@ -4460,7 +4460,7 @@
       "chs": "三垣-豪快的一位III",
       "chs_t": "三垣-豪快的一位III",
       "jp": "三垣・豪快な一位Ⅲ",
-      "en": "Three Enclosures - No.1 Ⅲ",
+      "en": "Three Enclosures - No. 1 Ⅲ",
       "kr": "삼원 - 호쾌한 1위 Ⅲ"
     },
     "desc": {
@@ -5370,7 +5370,7 @@
       "chs": "四象-原点的守护者I",
       "chs_t": "四象-原點的守護者I",
       "jp": "四象・原点の守護者Ⅰ",
-      "en": "Four Symbols - guardian of the Goal Ⅰ",
+      "en": "Four Symbols - Guardian of the Goal Ⅰ",
       "kr": "사상 - 원점의 수호자 Ⅰ"
     },
     "desc": {
@@ -5396,7 +5396,7 @@
       "chs": "四象-原点的守护者II",
       "chs_t": "四象-原點的守護者II",
       "jp": "四象・原点の守護者Ⅱ",
-      "en": "Four Symbols - guardian of the Goal Ⅱ",
+      "en": "Four Symbols - Guardian of the Goal Ⅱ",
       "kr": "사상 - 원점의 수호자 Ⅱ"
     },
     "desc": {
@@ -5422,7 +5422,7 @@
       "chs": "四象-原点的守护者III",
       "chs_t": "四象-原點的守護者III",
       "jp": "四象・原点の守護者Ⅲ",
-      "en": "Four Symbols - guardian of the Goal Ⅲ",
+      "en": "Four Symbols - Guardian of the Goal Ⅲ",
       "kr": "사상 - 원점의 수호자 Ⅲ"
     },
     "desc": {
@@ -5448,7 +5448,7 @@
       "chs": "四象-双倍原点的强欲I",
       "chs_t": "四象-雙倍原點的強欲I",
       "jp": "四象・二倍原点の強欲Ⅰ",
-      "en": "Four Symbols - desire of the double Goal Ⅰ",
+      "en": "Four Symbols - Desire of the Double Goal Ⅰ",
       "kr": "사상 - 원점 2배의 욕심 Ⅰ"
     },
     "desc": {
@@ -5474,7 +5474,7 @@
       "chs": "四象-双倍原点的强欲II",
       "chs_t": "四象-雙倍原點的強欲II",
       "jp": "四象・二倍原点の強欲Ⅱ",
-      "en": "Four Symbols - desire of the double Goal Ⅱ",
+      "en": "Four Symbols - Desire of the Double Goal Ⅱ",
       "kr": "사상 - 원점 2배의 욕심 Ⅱ"
     },
     "desc": {
@@ -5500,7 +5500,7 @@
       "chs": "四象-双倍原点的强欲III",
       "chs_t": "四象-雙倍原點的強欲III",
       "jp": "四象・二倍原点の強欲Ⅲ",
-      "en": "Four Symbols - desire of the double Goal Ⅲ",
+      "en": "Four Symbols - Desire of the Double Goal Ⅲ",
       "kr": "사상 - 원점 2배의 욕심 Ⅲ"
     },
     "desc": {
@@ -5526,7 +5526,7 @@
       "chs": "四象-三倍原点的野望I",
       "chs_t": "四象-三倍原點的野望I",
       "jp": "四象・三倍原点の野望Ⅰ",
-      "en": "Four Symbols - ambition of the triple Goal Ⅰ",
+      "en": "Four Symbols - Ambition of the Triple Goal Ⅰ",
       "kr": "사상 - 원점 3배의 욕망Ⅰ"
     },
     "desc": {
@@ -5552,7 +5552,7 @@
       "chs": "四象-三倍原点的野望II",
       "chs_t": "四象-三倍原點的野望II",
       "jp": "四象・三倍原点の野望Ⅱ",
-      "en": "Four Symbols - ambition of the triple Goal Ⅱ",
+      "en": "Four Symbols - Ambition of the Triple Goal Ⅱ",
       "kr": "사상 - 원점 3배의 욕망Ⅱ"
     },
     "desc": {
@@ -5578,7 +5578,7 @@
       "chs": "四象-四倍原点的统治I",
       "chs_t": "四象-四倍原點的統治I",
       "jp": "四象・四倍原点の統治",
-      "en": "Four Symbols - rule of the quadruple Goal Ⅰ",
+      "en": "Four Symbols - Rule of the Quadruple Goal Ⅰ",
       "kr": "사상 - 원점 4배의 지배"
     },
     "desc": {
@@ -5604,7 +5604,7 @@
       "chs": "三垣-原点的守护者I",
       "chs_t": "三垣-原點的守護者I",
       "jp": "三垣・原点の守護者Ⅰ",
-      "en": "Three Enclosures - guardian of the Goal Ⅰ",
+      "en": "Three Enclosures - Guardian of the Goal Ⅰ",
       "kr": "삼원 - 원점의 수호자 Ⅰ"
     },
     "desc": {
@@ -5630,7 +5630,7 @@
       "chs": "三垣-原点的守护者II",
       "chs_t": "三垣-原點的守護者II",
       "jp": "三垣・原点の守護者Ⅱ",
-      "en": "Three Enclosures - guardian of the Goal Ⅱ",
+      "en": "Three Enclosures - Guardian of the Goal Ⅱ",
       "kr": "삼원 - 원점의 수호자 Ⅱ"
     },
     "desc": {
@@ -5656,7 +5656,7 @@
       "chs": "三垣-原点的守护者III",
       "chs_t": "三垣-原點的守護者III",
       "jp": "三垣・原点の守護者Ⅲ",
-      "en": "Three Enclosures - guardian of the Goal Ⅲ",
+      "en": "Three Enclosures - Guardian of the Goal Ⅲ",
       "kr": "삼원 - 원점의 수호자 Ⅲ"
     },
     "desc": {
@@ -5682,7 +5682,7 @@
       "chs": "三垣-双倍原点的强欲I",
       "chs_t": "三垣-雙倍原點的強欲I",
       "jp": "三垣・二倍原点の強欲Ⅰ",
-      "en": "Three Enclosures - desire of the double Goal Ⅰ",
+      "en": "Three Enclosures - Desire of the Double Goal Ⅰ",
       "kr": "삼원 - 원점 2배의 욕심 Ⅰ"
     },
     "desc": {
@@ -5708,7 +5708,7 @@
       "chs": "三垣-双倍原点的强欲II",
       "chs_t": "三垣-雙倍原點的強欲II",
       "jp": "三垣・二倍原点の強欲Ⅱ",
-      "en": "Three Enclosures - desire of the double Goal Ⅱ",
+      "en": "Three Enclosures - Desire of the Double Goal Ⅱ",
       "kr": "삼원 - 원점 2배의 욕심 Ⅱ"
     },
     "desc": {
@@ -5734,7 +5734,7 @@
       "chs": "三垣-双倍原点的强欲III",
       "chs_t": "三垣-雙倍原點的強欲III",
       "jp": "三垣・二倍原点の強欲Ⅲ",
-      "en": "Three Enclosures - desire of the double Goal Ⅲ",
+      "en": "Three Enclosures - Desire of the Double Goal Ⅲ",
       "kr": "삼원 - 원점 2배의 욕심 Ⅲ"
     },
     "desc": {
@@ -5760,7 +5760,7 @@
       "chs": "三垣-三倍原点的野望I",
       "chs_t": "三垣-三倍原點的野望I",
       "jp": "三垣・三倍原点の野望Ⅰ",
-      "en": "Three Enclosures - ambition of the triple Goal Ⅰ",
+      "en": "Three Enclosures - Ambition of the Triple Goal Ⅰ",
       "kr": "삼원 - 원점 3배의 욕망 Ⅰ"
     },
     "desc": {
@@ -5786,7 +5786,7 @@
       "chs": "三垣-三倍原点的野望II",
       "chs_t": "三垣-三倍原點的野望II",
       "jp": "三垣・三倍原点の野望Ⅱ",
-      "en": "Three Enclosures - ambition of the triple Goal Ⅱ",
+      "en": "Three Enclosures - Ambition of the Triple Goal Ⅱ",
       "kr": "삼원 - 원점 3배의 욕망 Ⅱ"
     },
     "desc": {
@@ -5819,7 +5819,7 @@
       "chs": "段位场中，终局点数为0点",
       "chs_t": "段位場中，終局點數為0點",
       "jp": "段位戦の対局で、終局時に所持点数が0点を1回達成する",
-      "en": "Finish with 0 point in the Ranked room",
+      "en": "Finish with 0 points in the Ranked room",
       "kr": "등급전에서 최종 점수 0점 1회 달성하기."
     }
   },
@@ -6020,7 +6020,7 @@
       "chs": "连续登录三日纪念",
       "chs_t": "連續登入三日紀念",
       "jp": "連続ログイン：3日",
-      "en": "In Honor of Logging in for 3 Consecutive Days",
+      "en": "In Honor of Logging In for 3 Consecutive Days",
       "kr": "연속 로그인: 3일"
     },
     "desc": {
@@ -6046,7 +6046,7 @@
       "chs": "连续登录一周纪念",
       "chs_t": "連續登入一周紀念",
       "jp": "連続ログイン：1週間",
-      "en": "In Honor of Logging in for 7 Consecutive Days",
+      "en": "In Honor of Logging In for 7 Consecutive Days",
       "kr": "연속 로그인: 7일"
     },
     "desc": {
@@ -6072,7 +6072,7 @@
       "chs": "连续登录半月纪念",
       "chs_t": "連續登入半月紀念",
       "jp": "連続ログイン：半月",
-      "en": "In Honor of Logging in for 15 Consecutive Days",
+      "en": "In Honor of Logging In for 15 Consecutive Days",
       "kr": "연속 로그인: 15일"
     },
     "desc": {
@@ -6098,7 +6098,7 @@
       "chs": "连续登录一月纪念",
       "chs_t": "連續登入一月紀念",
       "jp": "連続ログイン：1ヶ月",
-      "en": "In Honor of Logging in for 30 Consecutive Days",
+      "en": "In Honor of Logging In for 30 Consecutive Days",
       "kr": "연속 로그인: 1개월"
     },
     "desc": {
@@ -6124,7 +6124,7 @@
       "chs": "连续登录两月纪念",
       "chs_t": "連續登入兩月紀念",
       "jp": "連続ログイン：2ヶ月",
-      "en": "In Honor of Logging in for 60 Consecutive Days",
+      "en": "In Honor of Logging In for 60 Consecutive Days",
       "kr": "연속 로그인: 2개월"
     },
     "desc": {
@@ -6150,7 +6150,7 @@
       "chs": "连续登录一百天纪念",
       "chs_t": "連續登入一百天紀念",
       "jp": "連続ログイン：100日",
-      "en": "In Honor of Logging in for 100 Consecutive Days",
+      "en": "In Honor of Logging In for 100 Consecutive Days",
       "kr": "연속 로그인: 100일"
     },
     "desc": {
@@ -6202,7 +6202,7 @@
       "chs": "累计登录3天纪念",
       "chs_t": "累計登入3天紀念",
       "jp": "累計ログイン：3日",
-      "en": "In Honor of Logging in for 3 Days",
+      "en": "In Honor of Logging In for 3 Days",
       "kr": "누적 로그인: 3일"
     },
     "desc": {
@@ -6228,7 +6228,7 @@
       "chs": "累计登录7天纪念",
       "chs_t": "累計登入7天紀念",
       "jp": "累計ログイン：7日",
-      "en": "In Honor of Logging in for 7 Days",
+      "en": "In Honor of Logging In for 7 Days",
       "kr": "누적 로그인: 7일"
     },
     "desc": {
@@ -6254,7 +6254,7 @@
       "chs": "累计登录15天纪念",
       "chs_t": "累計登入15天紀念",
       "jp": "累計ログイン：15日",
-      "en": "In Honor of Logging in for 15 Days",
+      "en": "In Honor of Logging In for 15 Days",
       "kr": "누적 로그인: 15일"
     },
     "desc": {
@@ -6280,7 +6280,7 @@
       "chs": "累计登录30天纪念",
       "chs_t": "累計登入30天紀念",
       "jp": "累計ログイン：30日",
-      "en": "In Honor of Logging in for 30 Days",
+      "en": "In Honor of Logging In for 30 Days",
       "kr": "누적 로그인: 30일"
     },
     "desc": {
@@ -6306,7 +6306,7 @@
       "chs": "累计登录60天纪念",
       "chs_t": "累計登入60天紀念",
       "jp": "累計ログイン：60日",
-      "en": "In Honor of Logging in for 60 Days",
+      "en": "In Honor of Logging In for 60 Days",
       "kr": "누적 로그인: 60일"
     },
     "desc": {
@@ -6332,7 +6332,7 @@
       "chs": "累计登录100天纪念",
       "chs_t": "累計登入100天紀念",
       "jp": "累計ログイン：100日",
-      "en": "In Honor of Logging in for 100 Days",
+      "en": "In Honor of Logging In for 100 Days",
       "kr": "누적 로그인: 100일"
     },
     "desc": {
@@ -6358,7 +6358,7 @@
       "chs": "累计登录200天纪念",
       "chs_t": "累計登入200天紀念",
       "jp": "累計ログイン：200日",
-      "en": "In Honor of Logging in for 200 Days",
+      "en": "In Honor of Logging In for 200 Days",
       "kr": "누적 로그인: 200일"
     },
     "desc": {
@@ -6384,7 +6384,7 @@
       "chs": "累计登录365天纪念",
       "chs_t": "累計登入365天紀念",
       "jp": "累計ログイン：365日",
-      "en": "In Honor of Logging in for 365 Days",
+      "en": "In Honor of Logging In for 365 Days",
       "kr": "누적 로그인: 365일"
     },
     "desc": {
@@ -6410,7 +6410,7 @@
       "chs": "累计登录730天纪念",
       "chs_t": "累計登入730天紀念",
       "jp": "累計ログイン：730日",
-      "en": "In Honor of Logging in for 730 Days",
+      "en": "In Honor of Logging In for 730 Days",
       "kr": "누적 로그인: 730일"
     },
     "desc": {
@@ -6436,7 +6436,7 @@
       "chs": "累计登录1000天纪念",
       "chs_t": "累計登入1000天紀念",
       "jp": "累計ログイン：1000日",
-      "en": "In Honor of Logging in for 1000 Days",
+      "en": "In Honor of Logging In for 1000 Days",
       "kr": "누적 로그인: 1000일"
     },
     "desc": {
@@ -6462,7 +6462,7 @@
       "chs": "累计登录2000天纪念",
       "chs_t": "累計登入2000天紀念",
       "jp": "累計ログイン：2000日",
-      "en": "In Honor of Logging in for 2000 Days",
+      "en": "In Honor of Logging In for 2000 Days",
       "kr": "누적 로그인: 2000일"
     },
     "desc": {
@@ -6488,7 +6488,7 @@
       "chs": "累计登录3000天纪念",
       "chs_t": "累計登入3000天紀念",
       "jp": "累計ログイン：3000日",
-      "en": "In Honor of Logging in for 3000 Days",
+      "en": "In Honor of Logging In for 3000 Days",
       "kr": "누적 로그인: 3000일"
     },
     "desc": {
@@ -6878,14 +6878,14 @@
       "chs": "孜孜不倦",
       "chs_t": "孜孜不倦",
       "jp": "韋編三絶",
-      "en": "Never too Old to Learn",
+      "en": "Never Too Old to Learn",
       "kr": "위편삼절"
     },
     "desc": {
       "chs": "查看10次牌谱",
       "chs_t": "查看10次牌譜",
       "jp": "任意の牌譜を10回確認する",
-      "en": "View game logs for 10 times",
+      "en": "View game logs 10 times",
       "kr": "패보를 10회 확인하기."
     }
   },
@@ -7788,7 +7788,7 @@
       "chs": "打麻将好快乐！",
       "chs_t": "打麻將好快樂！",
       "jp": "麻雀って、楽しい！",
-      "en": "So much Fun Playing Mahjong!",
+      "en": "So Much Fun Playing Mahjong!",
       "kr": "마작 재밌어!"
     },
     "desc": {
@@ -8256,7 +8256,7 @@
       "chs": "修罗场就是战场",
       "chs_t": "修羅場就是戰場",
       "jp": "修羅場、いわば戦場",
-      "en": "A War is Coming",
+      "en": "A War Is Coming",
       "kr": "수라전은 즉 전장"
     },
     "desc": {
@@ -12890,9 +12890,9 @@
     "desc": {
       "chs": "获得雀士泠星",
       "chs_t": "獲得雀士泠星",
-      "jp": "モフィーを入手する",
-      "en": "Obtain Jyanshi Murphy",
-      "kr": "머피 획득하기."
+      "jp": "レイセイを入手する",
+      "en": "Obtain Jyanshi Reisei",
+      "kr": "레이세이 획득하기."
     }
   },
   {
@@ -12916,9 +12916,9 @@
     "desc": {
       "chs": "与泠星签订契约",
       "chs_t": "與泠星簽訂契約",
-      "jp": "モフィーと契約を結ぶ",
-      "en": "Bond with Murphy",
-      "kr": "머피와(과) 계약 맺기."
+      "jp": "レイセイと契約を結ぶ",
+      "en": "Bond with Reisei",
+      "kr": "레이세이와(과) 계약 맺기."
     }
   },
   {
@@ -12945,6 +12945,136 @@
       "jp": "ゆずの物語のエンディングをすべて解放する",
       "en": "Unlock all endings in Yuzu's Story",
       "kr": "유즈 스토리의 엔딩 모두 오픈."
+    }
+  },
+  {
+    "id": 100505,
+    "rare": 1,
+    "locked": null,
+    "group_id": 10,
+    "sort": 177,
+    "segment_id": null,
+    "base_task": 99193,
+    "reward": null,
+    "hidden": null,
+    "deprecated": null,
+    "name": {
+      "chs": "与阿南刻的邂逅",
+      "chs_t": "與阿南刻的邂逅",
+      "jp": "アナンケーとの出会い",
+      "en": "An Encounter with Ananke",
+      "kr": "아난케와의 만남"
+    },
+    "desc": {
+      "chs": "获得雀士阿南刻",
+      "chs_t": "獲得雀士阿南刻",
+      "jp": "アナンケーを入手する",
+      "en": "Obtain Jyanshi Ananke",
+      "kr": "아난케 획득하기."
+    }
+  },
+  {
+    "id": 100506,
+    "rare": 1,
+    "locked": null,
+    "group_id": 10,
+    "sort": 379,
+    "segment_id": null,
+    "base_task": 99194,
+    "reward": null,
+    "hidden": null,
+    "deprecated": null,
+    "name": {
+      "chs": "阿南刻的契约者",
+      "chs_t": "阿南刻的契約者",
+      "jp": "アナンケーの契約者",
+      "en": "Bonded with Ananke",
+      "kr": "아난케의 계약자"
+    },
+    "desc": {
+      "chs": "与阿南刻签订契约",
+      "chs_t": "與阿南刻簽訂契約",
+      "jp": "アナンケーと契約を結ぶ",
+      "en": "Bond with Ananke",
+      "kr": "아난케와(과) 계약 맺기."
+    }
+  },
+  {
+    "id": 100507,
+    "rare": 1,
+    "locked": null,
+    "group_id": 10,
+    "sort": 178,
+    "segment_id": null,
+    "base_task": 99195,
+    "reward": null,
+    "hidden": null,
+    "deprecated": null,
+    "name": {
+      "chs": "与狛良的邂逅",
+      "chs_t": "與狛良的邂逅",
+      "jp": "狛良との出会い",
+      "en": "An Encounter with Tsukasa",
+      "kr": "코마 츠카사와의 만남"
+    },
+    "desc": {
+      "chs": "获得雀士狛良",
+      "chs_t": "獲得雀士狛良",
+      "jp": "狛良を入手する",
+      "en": "Obtain Jyanshi Tsukasa",
+      "kr": "코마 츠카사 획득하기."
+    }
+  },
+  {
+    "id": 100508,
+    "rare": 1,
+    "locked": null,
+    "group_id": 10,
+    "sort": 380,
+    "segment_id": null,
+    "base_task": 99196,
+    "reward": null,
+    "hidden": null,
+    "deprecated": null,
+    "name": {
+      "chs": "狛良的契约者",
+      "chs_t": "狛良的契約者",
+      "jp": "狛良の契約者",
+      "en": "Bonded with Tsukasa",
+      "kr": "코마 츠카사의 계약자"
+    },
+    "desc": {
+      "chs": "与狛良签订契约",
+      "chs_t": "與狛良簽訂契約",
+      "jp": "狛良と契約を結ぶ",
+      "en": "Bond with Tsukasa",
+      "kr": "코마 츠카사와(과) 계약 맺기."
+    }
+  },
+  {
+    "id": 100509,
+    "rare": 1,
+    "locked": null,
+    "group_id": 10,
+    "sort": 525,
+    "segment_id": null,
+    "base_task": 99197,
+    "reward": "30740025-1",
+    "hidden": null,
+    "deprecated": null,
+    "name": {
+      "chs": "阿南刻的守护者",
+      "chs_t": "阿南刻的守護者",
+      "jp": "アナンケーの守護者",
+      "en": "Protector of Ananke",
+      "kr": "아난케의 수호자"
+    },
+    "desc": {
+      "chs": "解锁阿南刻传记中的所有结局",
+      "chs_t": "解鎖阿南刻傳記中的所有結局",
+      "jp": "アナンケーの物語のエンディングをすべて解放する",
+      "en": "Unlock all endings in Ananke's Story",
+      "kr": "아난케 스토리의 엔딩 모두 오픈."
     }
   },
   {
@@ -13898,14 +14028,14 @@
       "chs": "赤羽-杠上炮",
       "chs_t": "赤羽-槓上炮",
       "jp": "赤血の戦・嶺上放銃",
-      "en": "Bloodshed - Dealing into Win after Kan",
+      "en": "Bloodshed - Discard After Kan",
       "kr": "적혈 - 영상방총"
     },
     "desc": {
       "chs": "在比赛场-赤羽之战中，和出「杠上炮」役种",
       "chs_t": "在比賽場-赤羽之戰中，和出「槓上炮」役種",
       "jp": "大会戦・赤血の戦にて、役「嶺上放銃」を達成する。",
-      "en": "Win with Dealing into Win after Kan in Tournament Match - Bloodshed Skirmish.",
+      "en": "Win with Discard After Kan in Tournament Match - Bloodshed Skirmish.",
       "kr": "대회전-적혈전에서 '영상방총'으로 화료하기."
     }
   },
@@ -14659,7 +14789,7 @@
       "chs": "在比赛场-每周轮换的特殊规则中，和出役满10次",
       "chs_t": "在比賽場-每週輪換的特殊規則中，和出役滿10次",
       "jp": "今週の特殊ルールの対局で、役満を10回和了する（数え役満を含む）",
-      "en": "Achieve Yakuman 10 time in Tournament Match - Weekly Rotation.",
+      "en": "Achieve Yakuman 10 times in Tournament Match - Weekly Rotation.",
       "kr": "대회전-매주 변경에서 역만으로 10회 화료하기."
     }
   },
