@@ -12468,6 +12468,7 @@
 | final_mr | [uint32](#uint32) |  |  |
 | origin_mr_rank | [uint32](#uint32) |  |  |
 | peak_template_id | [uint32](#uint32) |  |  |
+| rank_display_preference | [uint32](#uint32) |  |  |
 
 
 
@@ -23110,6 +23111,7 @@
 | final_mr | [uint32](#uint32) |  |  |
 | origin_mr_rank | [uint32](#uint32) |  |  |
 | peak_template_id | [uint32](#uint32) |  |  |
+| rank_display_preference | [uint32](#uint32) |  |  |
 
 
 

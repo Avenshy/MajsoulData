@@ -2784,6 +2784,7 @@ message ResFetchAccountInfoExtra {
       uint32 final_mr = 11;
       uint32 origin_mr_rank = 12;
       uint32 peak_template_id = 13;
+      uint32 rank_display_preference = 14;
     }
 
     string uuid = 1;

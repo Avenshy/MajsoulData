@@ -21799,6 +21799,15 @@
                       "type": "uint32",
                       "type_code": 13,
                       "raw_type_ref": null
+                    },
+                    {
+                      "name": "rank_display_preference",
+                      "full_name": ".lq.ResFetchAccountInfoExtra.AccountInfoGameRecord.AccountGameResult.rank_display_preference",
+                      "number": 14,
+                      "label": "optional",
+                      "type": "uint32",
+                      "type_code": 13,
+                      "raw_type_ref": null
                     }
                   ],
                   "nested_enums": [],
@@ -47300,6 +47309,15 @@
               "name": "peak_template_id",
               "full_name": ".lq.RecordPlayerResult.peak_template_id",
               "number": 18,
+              "label": "optional",
+              "type": "uint32",
+              "type_code": 13,
+              "raw_type_ref": null
+            },
+            {
+              "name": "rank_display_preference",
+              "full_name": ".lq.RecordPlayerResult.rank_display_preference",
+              "number": 19,
               "label": "optional",
               "type": "uint32",
               "type_code": 13,
@@ -78442,5 +78460,5 @@
   "module_count": 11,
   "message_count": 1679,
   "enum_count": 2,
-  "field_count": 7168
+  "field_count": 7170
 }
